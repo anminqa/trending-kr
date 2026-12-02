@@ -1,226 +1,210 @@
 {
-    "updated":  "2026-12-02T02:51:18.8438596Z",
-    "source":  "Google Trends (KR)",
-    "items":  [
-                  {
-                      "keyword":  "오유진",
-                      "traffic":  "500+",
-                      "started":  "2026-12-02T01:40:00.0000000Z",
-                      "news":  [
-                                   {
-                                       "title":  "오유진, 5년 만에 여자기성전 우승...통산 7번째 타이틀",
-                                       "source":  "YTN",
-                                       "url":  "https://www.ytn.co.kr/_ln/0107_202612020727062094"
-                                   },
-                                   {
-                                       "title":  "대역전극 오유진, 5년 만에 여자기성 복귀…통산 7번째 타이틀",
-                                       "source":  "한겨레",
-                                       "url":  "https://www.hani.co.kr/arti/sports/baduk/1290103.html"
-                                   },
-                                   {
-                                       "title":  "탈환이냐 새 챔피언이냐…오유진·김주아, 결승최종국으로",
-                                       "source":  "사이버오로",
-                                       "url":  "https://www.cyberoro.com/client/main_count.oro?cm_div=TN_1\u0026url=/news/N_news_view.oro?num=532995"
-                                   }
-                               ]
-                  },
-                  {
-                      "keyword":  "이스라엘",
-                      "traffic":  "200+",
-                      "started":  "2026-12-02T01:30:00.0000000Z",
-                      "news":  [
-                                   {
-                                       "title":  "네타냐후 20년 장기집권 끝나나…이스라엘 야권, 연정 합의",
-                                       "source":  "한겨레",
-                                       "url":  "https://www.hani.co.kr/arti/international/international_general/1290090.html"
-                                   },
-                                   {
-                                       "title":  "트럼프 \"이스라엘 새 총리 후보와 이란 문제에서 같은 견해\"(종합)",
-                                       "source":  "연합뉴스",
-                                       "url":  "https://www.yna.co.kr/view/AKR20261202004251071"
-                                   },
-                                   {
-                                       "title":  "이스라엘 아이젠코트, 트럼프 대통령과 통화…네타냐후 축출 \u0027박차\u0027 [이상은의 워싱턴나우]",
-                                       "source":  "한국경제",
-                                       "url":  "https://www.hankyung.com/article/202612023126i"
-                                   }
-                               ]
-                  },
-                  {
-                      "keyword":  "임금피크제",
-                      "traffic":  "100+",
-                      "started":  "2026-12-02T01:30:00.0000000Z",
-                      "news":  [
-                                   {
-                                       "title":  "신한카드, 임금피크제 소송서 최종 승소…금융권 영향은?",
-                                       "source":  "SBS Biz",
-                                       "url":  "https://biz.sbs.co.kr/article/20000350070"
-                                   },
-                                   {
-                                       "title":  "勞 \"65세 앞당겨야\"·使 \"재고용 먼저\"…정년연장 특위 오늘 마지막 회의",
-                                       "source":  "뉴스1",
-                                       "url":  "https://www.news1.kr/economy/trend/6372361"
-                                   },
-                                   {
-                                       "title":  "발언하는 소병훈 더불어민주당 정년연장특별위원회 위원장",
-                                       "source":  "뉴시스",
-                                       "url":  "https://mobile.newsis.com/photo/NISI20261202_0021552519"
-                                   }
-                               ]
-                  },
-                  {
-                      "keyword":  "한국전력공사",
-                      "traffic":  "100+",
-                      "started":  "2026-12-02T01:30:00.0000000Z",
-                      "news":  [
-                                   {
-                                       "title":  "CJ프레시웨이, 지역사회공헌 인정기업 2년 연속 선정",
-                                       "source":  "CJ 뉴스룸",
-                                       "url":  "https://cjnews.cj.net/cj%ED%94%84%EB%A0%88%EC%8B%9C%EC%9B%A8%EC%9D%B4-%EC%A7%80%EC%97%AD%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C-%EC%9D%B8%EC%A0%95%EA%B8%B0%EC%97%85-2%EB%85%84-%EC%97%B0%EC%86%8D-%EC%84%A0%EC%A0%95/"
-                                   },
-                                   {
-                                       "title":  "조폐공사, 지역사회와 함께한 상생 8년 보건복지부 장관표창 수상",
-                                       "source":  "전자신문",
-                                       "url":  "https://www.etnews.com/20261202000074"
-                                   },
-                                   {
-                                       "title":  "벤처기업협회, \u0027창업지원 우수기관\u0027에 기보 등 13곳 선정",
-                                       "source":  "연합뉴스",
-                                       "url":  "https://www.yna.co.kr/view/AKR20261201127200030"
-                                   }
-                               ]
-                  },
-                  {
-                      "keyword":  "공휴일",
-                      "traffic":  "5000+",
-                      "started":  "2026-12-02T01:20:00.0000000Z",
-                      "news":  [
-                                   {
-                                       "title":  "연차 이틀에 9일 쉰다…2027년 공휴일·황금연휴 총정리",
-                                       "source":  "아주경제",
-                                       "url":  "https://www.ajunews.com/view/20261202092434193"
-                                   },
-                                   {
-                                       "title":  "12월 1일 아침 뉴스: 근로자들이 또다시 3일간의 연휴를 맞이하게 되었습니다. 아동 유괴 루머를 유포한 두 사람에게 2,500만 VND의 벌금이 부과되었습니다.",
-                                       "source":  "Vietnam.vn",
-                                       "url":  "https://www.vietnam.vn/ko/tin-sang-1-12-nguoi-lao-dong-lai-sap-nghi-tet-duong-lich-dai-3-ngay-tung-tin-don-bat-coc-tre-em-hai-nguoi-bi-phat-25-trieu-dong"
-                                   },
-                                   {
-                                       "title":  "[생활정보] 2027 설날 2월 6일 토요일, \u0027대체공휴일\u0027로 8일까지 4일 연휴",
-                                       "source":  "위키트리",
-                                       "url":  "https://www.wikitree.co.kr/articles/1179190"
-                                   }
-                               ]
-                  },
-                  {
-                      "keyword":  "철도망",
-                      "traffic":  "500+",
-                      "started":  "2026-12-02T01:20:00.0000000Z",
-                      "news":  [
-                                   {
-                                       "title":  "철도망에 103조 쏟는다…수서~평택 등 병목 3곳 선로 확충",
-                                       "source":  "한국경제",
-                                       "url":  "https://www.hankyung.com/article/202612023773i"
-                                   },
-                                   {
-                                       "title":  "당정, 103조 규모 5차 철도망 계획 확정…비수도권 사업에 60% 배정",
-                                       "source":  "경향신문",
-                                       "url":  "https://www.khan.co.kr/article/202612021128001"
-                                   },
-                                   {
-                                       "title":  "인천 GTX-D Y자·GTX-E 운명은?··· 제5차 국가철도망 공청회 4일 전망",
-                                       "source":  "인천투데이",
-                                       "url":  "https://www.incheontoday.com/news/articleView.html?idxno=327154"
-                                   }
-                               ]
-                  },
-                  {
-                      "keyword":  "청약",
-                      "traffic":  "100+",
-                      "started":  "2026-12-02T01:00:00.0000000Z",
-                      "news":  [
-                                   {
-                                       "title":  "“전역 전 3억!”…군 장기복무 청약통장 사서 반포 신축 ‘꿀꺽’",
-                                       "source":  "KBS 뉴스",
-                                       "url":  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727450"
-                                   },
-                                   {
-                                       "title":  "[에디터픽] \"통장 넘기면 2천 줄게\" 군인 꼬시더니..\u0027419억\u0027 분양권 싹쓸이에 \u0027경악\u0027",
-                                       "source":  "SBS 뉴스",
-                                       "url":  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873556"
-                                   },
-                                   {
-                                       "title":  "군인·다자녀 청약통장 사들여 서울·경기 아파트 무더기 당첨",
-                                       "source":  "조선일보",
-                                       "url":  "https://www.chosun.com/national/national_general/2026/12/02/EC6J7CGIKFBJPBWTYUEZZMYYQ4/"
-                                   }
-                               ]
-                  },
-                  {
-                      "keyword":  "한화생명보험",
-                      "traffic":  "200+",
-                      "started":  "2026-12-02T00:50:00.0000000Z",
-                      "news":  [
-                                   {
-                                       "title":  "한화생명 개인정보 288명 유출... 고객·보험설계사 정보 빠져나가",
-                                       "source":  "보안뉴스",
-                                       "url":  "https://www.boannews.com/news/articleView.html?idxno=147675"
-                                   },
-                                   {
-                                       "title":  "한화생명 해킹으로 고객·설계사 288명 개인정보 유출…“주소·생년월일 등”",
-                                       "source":  "KBS 뉴스",
-                                       "url":  "https://news.kbs.co.kr/news/view.do?ncd=8727179"
-                                   },
-                                   {
-                                       "title":  "한화생명서도 해킹 사고…고객·설계사 288명 정보 유출",
-                                       "source":  "연합뉴스TV",
-                                       "url":  "https://www.yonhapnewstv.co.kr/news/MYH20261202054855WfA"
-                                   }
-                               ]
-                  },
-                  {
-                      "keyword":  "치킨",
-                      "traffic":  "200+",
-                      "started":  "2026-12-02T00:50:00.0000000Z",
-                      "news":  [
-                                   {
-                                       "title":  "“치킨집 아니고 조식집” 식당의 변신은 무죄",
-                                       "source":  "동아일보",
-                                       "url":  "https://www.donga.com/news/Economy/article/all/20261201/135123928/2"
-                                   },
-                                   {
-                                       "title":  "파·마늘에 기름떡볶이까지…치킨업계의 영리한 변신",
-                                       "source":  "테넌트뉴스",
-                                       "url":  "https://tnnews.co.kr/archives/300275"
-                                   },
-                                   {
-                                       "title":  "롯데마트, \u0027꾸덕 닭강정\u0027 출시 두 달 만에 26만개 판매",
-                                       "source":  "연합뉴스",
-                                       "url":  "https://www.yna.co.kr/view/AKR20261130141500030"
-                                   }
-                               ]
-                  },
-                  {
-                      "keyword":  "엔화 환율",
-                      "traffic":  "500+",
-                      "started":  "2026-12-02T00:50:00.0000000Z",
-                      "news":  [
-                                   {
-                                       "title":  "1320원대 안착한 환율…연말 \u002724조 역외송금\u0027 변수될까 [분석+]",
-                                       "source":  "한국경제",
-                                       "url":  "https://www.hankyung.com/article/2026120121136"
-                                   },
-                                   {
-                                       "title":  "[신윤우의 외환분석] 축적된 상승 에너지",
-                                       "source":  "연합인포맥스",
-                                       "url":  "https://news.einfomax.co.kr/news/articleView.html?idxno=4447600"
-                                   },
-                                   {
-                                       "title":  "19년 만에 최저 수준으로 떨어진 엔화 가치",
-                                       "source":  "뉴시스",
-                                       "url":  "https://www.newsis.com/view/NISI20261202_0021552398"
-                                   }
-                               ]
-                  }
-              ]
+  "updated": "2026-12-02T03:45:51.286566+00:00",
+  "source": "Google Trends (KR)",
+  "items": [
+    {
+      "keyword": "주주",
+      "traffic": "1000+",
+      "started": "2026-12-02T02:40:00+00:00",
+      "news": [
+        {
+          "title": "오스코텍, 신동준 전략재무총괄 각자대표이사 추가 선임",
+          "source": "뉴스타운",
+          "url": "https://www.newstown.co.kr/news/articleView.html?idxno=724174"
+        },
+        {
+          "title": "오스코텍, 신동준 전무 대표이사 추가 선임…3인 각자대표 체제",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/science-chosun/bio/2026/12/02/6P53XSM4ZBH5XNUEKWVSKX6DKQ/"
+        },
+        {
+          "title": "김성연 오스코텍 최대주주 “의장·이사에 책임 묻겠다…주총 효력도 법정서 다툴 것”",
+          "source": "팜이데일리",
+          "url": "https://pharm.edaily.co.kr/News/Read?newsId=04578886645674256"
+        }
+      ]
+    },
+    {
+      "keyword": "hd한국조선해양",
+      "traffic": "100+",
+      "started": "2026-12-02T02:40:00+00:00",
+      "news": []
+    },
+    {
+      "keyword": "남도일보",
+      "traffic": "100+",
+      "started": "2026-12-02T02:40:00+00:00",
+      "news": [
+        {
+          "title": "호남 반도체 산단에 필요한 물···전남광주, 하루 30만t ‘하수’로 확보한다",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612011534001"
+        },
+        {
+          "title": "민형배 전남광주시장 \"호남 반도체 붐업에 지역 역량 총결집\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202067500054"
+        },
+        {
+          "title": "전남광주시, 호남권 반도체 클러스터 쌍두마차 '삼성·SK' 밀착 마크…반도체 1·2실 띄운다",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261201000136"
+        }
+      ]
+    },
+    {
+      "keyword": "김혜윤",
+      "traffic": "1000+",
+      "started": "2026-12-02T02:20:00+00:00",
+      "news": [
+        {
+          "title": "굿파트너2 : 박해진×장나라×김혜윤, 이혼에 유리하려고 아이까지 빼돌린 도상우 직접 찾아가 설득",
+          "source": "programs.sbs.co.kr",
+          "url": "https://programs.sbs.co.kr/drama/goodpartner2/clip/88592/OC484456672?div=dramasectionmain_clip"
+        },
+        {
+          "title": "이혼한 이혼 변호사 장나라…가족으로 시선 넓힌 '굿파트너2'",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261129027800005"
+        },
+        {
+          "title": "장나라, 딸 눈물에 결국 분노…지승현 어쩌나 (굿파트너2)",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/ent/article/all/20261201/135122561/1"
+        }
+      ]
+    },
+    {
+      "keyword": "윤석열",
+      "traffic": "1000+",
+      "started": "2026-12-02T02:10:00+00:00",
+      "news": [
+        {
+          "title": "최민희 “신천지 의혹 책임 묻지 않겠다…재발 방지 관심”…공세는 계속",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/politics/politics_general/1290136.html"
+        },
+        {
+          "title": "유시민 \"이 대통령 점점 윤석열 닮아가‥최민희 징계는 숙청\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/politics/article/6870134_36911.html"
+        },
+        {
+          "title": "유시민\"윤리심판원은 개\", 김병주 \"저주의 언어\", 조경태 \"장동혁, 도망갔잖아?\" [앵커리포트]",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0101_202612021054521929"
+        }
+      ]
+    },
+    {
+      "keyword": "축구 감독",
+      "traffic": "2000+",
+      "started": "2026-12-02T02:00:00+00:00",
+      "news": [
+        {
+          "title": "모레노 운명 이르면 오늘 결정...임시 연장 가능성",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0107_202612020332330697"
+        },
+        {
+          "title": "축구협회 내일 긴급 이사회‥모레노 감독 '임기 연장' 논의",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/sports/article/6869983_36946.html"
+        },
+        {
+          "title": "대한축구협회, 2일 긴급 이사회 소집...남자대표팀 감독 관련 안건 심의→유승민 대한체육회장도 방문 예정",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/world-football/2026/12/01/GMZDAY3EGM4TCZDBHA2WGOJUMU/"
+        }
+      ]
+    },
+    {
+      "keyword": "xrp",
+      "traffic": "500+",
+      "started": "2026-12-02T01:50:00+00:00",
+      "news": [
+        {
+          "title": "Ripple and Stellar outlook: XRP and XLM recovery gathers pace as selling pressure fades",
+          "source": "FXStreet",
+          "url": "https://www.fxstreet.com/cryptocurrencies/news/ripple-and-stellar-outlook-xrp-and-xlm-recovery-gathers-pace-as-selling-pressure-fades-202612010343"
+        },
+        {
+          "title": "Top Altcoins Price Forecast: Signs of a bullish recovery emerge for Ripple, Cardano and Solana",
+          "source": "www.tmgm.com",
+          "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/top-altcoins-price-forecast-ripple-cardano-and-solana-hint-at-a-bullish-comeback-202612010449"
+        },
+        {
+          "title": "XRP Price Prediction – Is a Crash Below $0.80 Before December 31, 2026 Imminent?",
+          "source": "Cryptonews.net",
+          "url": "https://cryptonews.net/news/analytics/33835482/"
+        }
+      ]
+    },
+    {
+      "keyword": "구걸",
+      "traffic": "200+",
+      "started": "2026-12-02T01:50:00+00:00",
+      "news": [
+        {
+          "title": "백화점 장식품 깬 11살 아들에 “네가 갚아”…길거리 구걸시킨 엄마",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Inter/article/all/20261201/135126244/2"
+        },
+        {
+          "title": "\"배상해야 해요, 삼촌 이모 도와주세요\"…길바닥 앉은 11세, 시킨 건 엄마였다",
+          "source": "아시아경제",
+          "url": "https://view.asiae.co.kr/article/2026120208310110638"
+        },
+        {
+          "title": "“깨뜨린 너가 돈 갚아”…11살 아들 길거리서 구걸 시킨 30대 엄마 ‘경악’",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/world/12222662"
+        }
+      ]
+    },
+    {
+      "keyword": "위장 결혼",
+      "traffic": "100+",
+      "started": "2026-12-02T01:50:00+00:00",
+      "news": [
+        {
+          "title": "이혼 후 68세 장모와 혼인신고…우크라 기괴한 결혼 수백건, 왜",
+          "source": "중앙일보",
+          "url": "https://www.joongang.co.kr/article/25483072"
+        },
+        {
+          "title": "\"징집 피하려 장모와 혼인 신고\"…길 가던 남성 차량에 '쿵' 강제 징집",
+          "source": "MBN",
+          "url": "https://mbn.co.kr/vod/programView/1434980"
+        },
+        {
+          "title": "\"아내와 이혼하고 장모와 재혼\"…전쟁 피하려는 우크라 남성들 '기막힌 꼼수'",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/world/2026/11/30/2026113015560498128"
+        }
+      ]
+    },
+    {
+      "keyword": "오유진",
+      "traffic": "500+",
+      "started": "2026-12-02T01:40:00+00:00",
+      "news": [
+        {
+          "title": "오유진, 5년 만에 여자기성전 우승...통산 7번째 타이틀",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0107_202612020727062094"
+        },
+        {
+          "title": "바둑 오유진, 5년 만에 여자기성전 정상…통산 7번째 우승",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261202_0003892063"
+        },
+        {
+          "title": "탈환이냐 새 챔피언이냐…오유진·김주아, 결승최종국으로",
+          "source": "사이버오로",
+          "url": "https://www.cyberoro.com/client/main_count.oro?cm_div=TN_1&url=/news/N_news_view.oro?num=532995"
+        }
+      ]
+    }
+  ]
 }
