@@ -1,0 +1,50 @@
+# 매일 오전 9시(한국 시간) 무렵 구글 트렌드 급상승 검색어를 새로 받아 GitHub Pages 에 올린다.
+name: 실검 갱신
+
+on:
+  schedule:
+    - cron: "47 23 * * *"   # UTC 23:47 = 한국 시간 08:47 (GitHub 예약 실행은 보통 몇~수십 분 늦게 시작됨)
+  workflow_dispatch:         # Actions 탭에서 '지금 실행' 버튼으로 수동 갱신
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 급상승 검색어 받기
+        run: python3 fetch.py trends.json
+
+      - name: trends.json 기록 남기기
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add trends.json
+          git diff --cached --quiet || git commit -m "검색어 갱신 $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
+
+      - name: 사이트 파일 모으기
+        run: |
+          mkdir -p _site
+          cp index.html trends.json _site/
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4

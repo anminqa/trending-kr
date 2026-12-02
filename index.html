@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>지금 뜨는 검색어</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Instrument+Sans:wght@400;600&family=Noto+Sans+KR:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 신문 그래픽 데스크처럼 단정하고 빠르게. 1위가 무엇인지 1초 안에.
+   IDEA: 예전 포털의 순위 전광판, 한 줄씩 굴러가는 롤링 티커 + 순위표.
+   PICTURE: 1위 키워드를 거대한 버밀리언 면 위에 크게, 옆에 검색량 막대 순위표.
+   COLOUR and TYPE: 흰 바탕·검정·버밀리언 #ff4a1c 하나. Sofia Sans Condensed 숫자 + Noto Sans KR.
+   LAYOUT: 상단 롤링 티커 띠, 1위 히어로 면이 화면 가장자리까지, 아래 2~10위 행 목록과 뉴스 펼치기. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#111111,#f3eeeb);--mute:light-dark(#5d5d5d,#a89f9a);--line:light-dark(#e4e4e4,#2c2421);--red:light-dark(#ff4a1c,#ff5a2e);--onred:#fff;--soft:light-dark(#fff1ec,#2a1712)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans","Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.num{font-family:"Sofia Sans Condensed","Noto Sans KR",sans-serif;font-weight:800;font-variant-numeric:tabular-nums}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+
+.ticker{background:var(--ink);color:var(--bg);padding:0 max(5vw,16px)}
+.ticker .wrap{display:flex;align-items:center;gap:16px;height:52px}
+.ticker b{font-weight:600;font-size:14px;white-space:nowrap}
+.roll{flex:1;height:52px;overflow:hidden;position:relative}
+.roll button{all:unset;cursor:pointer;position:absolute;inset:0;display:flex;align-items:center;gap:12px;font-size:17px;transition:transform .5s ease,opacity .5s ease}
+.roll button .num{color:var(--red);font-size:22px;width:1.4em}
+.roll button.out{transform:translateY(-100%);opacity:0}
+.roll button.in{transform:translateY(100%);opacity:0}
+.stamp{font-size:13px;opacity:.75;white-space:nowrap}
+
+.hero{background:var(--red);color:var(--onred);padding:clamp(28px,5vw,72px) max(5vw,16px);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:end}
+.big1{position:absolute;right:-2vw;bottom:-.24em;font-size:clamp(220px,38vw,520px);line-height:1;opacity:.16;pointer-events:none}
+.hero h1{margin:0 0 6px;font-size:15px;font-weight:600;opacity:.9}
+.kw1{font-family:"Noto Sans KR",sans-serif;font-weight:800;font-size:clamp(40px,7vw,84px);line-height:1.05;margin:0;text-wrap:balance;overflow-wrap:anywhere}
+.meta1{margin-top:14px;font-size:17px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.meta1 .num{font-size:30px;line-height:1}
+.news1{list-style:none;margin:0;padding:0;display:grid;gap:10px;position:relative}
+.news1 a{display:block;background:rgba(0,0,0,.16);padding:14px 16px;text-decoration:none;line-height:1.4}
+.news1 a:hover{background:rgba(0,0,0,.28)}
+.news1 small,.news small{display:block;font-size:13px;opacity:.8;margin-top:4px}
+
+.head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.head h2{margin:0;font-size:32px;line-height:1.05;font-family:"Noto Sans KR",sans-serif;font-weight:800}
+.head p{margin:0;color:var(--mute);font-size:14px}
+ol.list{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.row{border-bottom:1px solid var(--line)}
+.row>button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:56px minmax(0,1.4fr) minmax(0,1fr) 88px 28px;align-items:center;gap:16px;min-height:64px;padding:10px 4px}
+.row>button:hover{background:var(--soft)}
+.rk{font-size:34px;line-height:1;color:var(--red)}
+.kw{font-size:19px;font-weight:600;overflow-wrap:anywhere}
+.since{display:block;font-size:13px;color:var(--mute);font-weight:400}
+.bar{height:14px;background:var(--line)}
+.bar i{display:block;height:100%;background:var(--ink)}
+.tr{text-align:right;font-size:22px;white-space:nowrap}
+.chev{transition:transform .2s;color:var(--mute);text-align:center}
+.row.open .chev{transform:rotate(180deg)}
+.news{display:none;list-style:none;margin:0;padding:0 4px 16px 76px;gap:8px}
+.row.open .news{display:grid}
+.news a{display:block;padding:10px 14px;background:var(--soft);text-decoration:none;line-height:1.4}
+.news a:hover{text-decoration:underline}
+.empty{padding:40px 0;color:var(--mute)}
+footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+footer p{margin:0 0 6px;max-width:70ch}
+
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){
+  .row>button{grid-template-columns:40px minmax(0,1fr) 64px 20px;gap:10px}
+  .bar{display:none}.rk{font-size:28px}.tr{font-size:18px}
+  .news{padding-left:4px}.stamp{display:none}
+}
+@media(prefers-reduced-motion:reduce){.roll button,.chev{transition:none}}
+</style>
+</head>
+<body>
+<div class="ticker"><div class="wrap">
+  <b>실시간 급상승</b>
+  <div class="roll" id="roll" aria-live="off"></div>
+  <span class="stamp" id="stamp">불러오는 중…</span>
+</div></div>
+
+<section class="hero" id="hero">
+  <span class="big1 num" aria-hidden="true">1</span>
+  <div class="wrap">
+    <div>
+      <h1>지금 한국에서 가장 많이 급상승한 검색어</h1>
+      <p class="kw1" id="kw1">불러오는 중…</p>
+      <div class="meta1" id="meta1"></div>
+    </div>
+    <ul class="news1" id="news1"></ul>
+  </div>
+</section>
+
+<main class="band"><div class="wrap">
+  <div class="head">
+    <h2>급상승 검색어 순위</h2>
+    <p id="updated"></p>
+  </div>
+  <ol class="list" id="list"><li class="empty">데이터를 불러오는 중입니다.</li></ol>
+</div></main>
+
+<footer class="band"><div class="wrap">
+  <p>데이터: 구글 트렌드 한국 '인기 급상승 검색어'. 검색량은 구글이 공개한 대략적인 값(예: 500+)이며, 네이버 등 다른 포털의 순위와는 다릅니다.</p>
+  <p>순위는 매일 오전 9시 무렵 자동으로 갱신되며, 위에 적힌 '마지막 갱신' 시점 기준입니다. 키워드를 누르면 관련 뉴스가 펼쳐집니다.</p>
+</div></footer>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl = u => /^https?:\/\//i.test(u || '') ? esc(u) : '#';
+const toNum = t => { const m = String(t).replace(/,/g,'').match(/([\d.]+)\s*([KkMm만천]?)/); if (!m) return 0; const k = {K:1e3,k:1e3,M:1e6,m:1e6,'만':1e4,'천':1e3}[m[2]] || 1; return parseFloat(m[1]) * k; };
+const ago = iso => { const d = (Date.now() - new Date(iso)) / 60000; if (!isFinite(d)) return ''; if (d < 1) return '방금'; if (d < 60) return Math.round(d) + '분 전'; if (d < 1440) return Math.round(d/60) + '시간 전'; return Math.round(d/1440) + '일 전'; };
+const fmt = iso => { const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleString('ko-KR',{month:'long',day:'numeric',hour:'2-digit',minute:'2-digit'}); };
+const newsHtml = n => `<li><a href="${safeUrl(n.url)}" target="_blank" rel="noopener">${esc(n.title)}<small>${esc(n.source)}</small></a></li>`;
+
+let items = [], tick = 0, timer = null;
+
+function render(data) {
+  items = Array.isArray(data.items) ? data.items : [];
+  $('stamp').textContent = fmt(data.updated) + ' 기준';
+  $('updated').textContent = '마지막 갱신 ' + fmt(data.updated) + ' · ' + ago(data.updated);
+  if (!items.length) { $('list').innerHTML = '<li class="empty">지금은 급상승 검색어가 없습니다.</li>'; $('kw1').textContent = '—'; return; }
+
+  const top = items[0];
+  $('kw1').textContent = top.keyword;
+  $('meta1').innerHTML = `<span><span class="num">${esc(top.traffic)}</span> 검색</span><span>${esc(ago(top.started))} 급상승 시작</span>`;
+  $('news1').innerHTML = (top.news || []).slice(0, 3).map(newsHtml).join('');
+
+  const max = Math.max(...items.map(i => toNum(i.traffic)), 1);
+  $('list').innerHTML = items.map((it, i) => `
+    <li class="row" id="r${i}">
+      <button type="button" aria-expanded="false" aria-controls="n${i}">
+        <span class="rk num">${i + 1}</span>
+        <span class="kw">${esc(it.keyword)}<span class="since">${esc(ago(it.started))} 시작</span></span>
+        <span class="bar" aria-hidden="true"><i style="width:${Math.max(3, toNum(it.traffic) / max * 100).toFixed(1)}%"></i></span>
+        <span class="tr num">${esc(it.traffic)}</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <ul class="news" id="n${i}">${(it.news || []).map(newsHtml).join('') || '<li class="since">관련 뉴스가 없습니다.</li>'}</ul>
+    </li>`).join('');
+
+  startRoll();
+}
+
+function openRow(i, scroll) {
+  const r = $('r' + i); if (!r) return;
+  const on = !r.classList.contains('open') || scroll;
+  r.classList.toggle('open', on);
+  r.querySelector('button').setAttribute('aria-expanded', on);
+  if (scroll) r.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center'});
+}
+
+function rollItem(i, cls) {
+  const b = document.createElement('button');
+  b.type = 'button'; if (cls) b.className = cls;
+  b.innerHTML = `<span class="num">${i + 1}</span><span>${esc(items[i].keyword)}</span>`;
+  b.addEventListener('click', () => openRow(i, true));
+  return b;
+}
+
+function startRoll() {
+  const roll = $('roll');
+  roll.replaceChildren(rollItem(0));
+  clearInterval(timer);
+  if (items.length < 2) return;
+  timer = setInterval(() => {
+    const cur = roll.lastElementChild;
+    tick = (tick + 1) % items.length;
+    const nx = rollItem(tick, 'in');
+    roll.appendChild(nx);
+    requestAnimationFrame(() => requestAnimationFrame(() => { nx.classList.remove('in'); cur.classList.add('out'); }));
+    setTimeout(() => cur.remove(), 600);
+  }, 3000);
+}
+
+$('list').addEventListener('click', e => {
+  const b = e.target.closest('.row > button'); if (!b) return;
+  openRow(+b.parentElement.id.slice(1), false);
+});
+
+fetch('trends.json', {cache: 'no-store'})
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(render)
+  .catch(() => { $('list').innerHTML = '<li class="empty">데이터를 불러오지 못했습니다. 잠시 후 새로고침해 주세요.</li>'; $('kw1').textContent = '—'; $('stamp').textContent = ''; });
+}
+</script>
+</body>
+</html>
