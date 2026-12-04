@@ -1,219 +1,224 @@
 {
-  "updated": "2026-12-03T01:37:48.943223+00:00",
+  "updated": "2026-12-04T01:43:54.729932+00:00",
   "source": "Google Trends (KR)",
   "items": [
     {
-      "keyword": "파크원 화재",
+      "keyword": "교통량",
       "traffic": "100+",
-      "started": "2026-12-03T00:10:00+00:00",
+      "started": "2026-12-04T00:40:00+00:00",
       "news": [
         {
-          "title": "여의도 파크원 건물 화재...\"지하 흡연장에서 발화\"",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_ln/0103_202612030415000740"
+          "title": "교통량 감소 몰라…제주시 13억 ‘깜깜이 감면’",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=849577"
         },
         {
-          "title": "서울 여의도 초고층빌딩 지하서 화재…밤사이 사건·사고",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8728864"
+          "title": "인천 남동근린공원 주차장, 250억원 들였는데 불법 주차 그대로",
+          "source": "경기일보",
+          "url": "https://www.kyeonggi.com/article/20261201580570"
         },
         {
-          "title": "여의도 고층빌딩서 불‥대형 로펌 대표 구속",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6870525_37012.html"
+          "title": "공영주차장은 텅텅…도로 위는 주차 차량 ‘빼곡’",
+          "source": "전북도민일보",
+          "url": "https://www.domin.co.kr/news/articleView.html?idxno=1577714"
         }
       ]
     },
     {
-      "keyword": "ive renegade",
-      "traffic": "200+",
-      "started": "2026-12-03T00:00:00+00:00",
-      "news": [
-        {
-          "title": "IVE Releases New Song 'Renegade' in PUBG Collaboration",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/02/OZ6Q7C4JUVHHXK4WX2TNMMFKV4/"
-        },
-        {
-          "title": "Krafton's 'PUBG' teams up with IVE for new song, unveils music project 'The Squad'",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/en/tech/2026/11/25/2026112510055992206"
-        },
-        {
-          "title": "IVE to Release New PUBG Collaboration Song ‘Renegade’ Today (the 2nd)",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/en/musics/12223864"
-        }
-      ]
-    },
-    {
-      "keyword": "필라데피아 대 덴버",
-      "traffic": "1000+",
-      "started": "2026-12-02T23:50:00+00:00",
-      "news": [
-        {
-          "title": "Sixers' Joel Embiid, Jaylen Brown out, LeBron James doubtful against Nuggets",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50666420/sixers-joel-embiid-jaylen-brown-lebron-james-doubtful-nuggets"
-        },
-        {
-          "title": "Denver Nuggets vs. Philadelphia 76ers Live NBA Updates, Scores and Highlights",
-          "source": "Bleacher Report",
-          "url": "https://bleacherreport.com/liveblogs/25540541-denver-nuggets-vs-philadelphia-76ers-live-nba-updates-scores-and-highlights"
-        },
-        {
-          "title": "LeBron, Embiid, Barlow, all out for Sixers-Nuggets",
-          "source": "Liberty Ballers",
-          "url": "https://www.libertyballers.com/76ers-injury-report/103208/lebron-james-doubtful-joel-embiid-out-for-sixers-nuggets-nikola-jokic"
-        }
-      ]
-    },
-    {
-      "keyword": "비건뉴스",
+      "keyword": "미군",
       "traffic": "500+",
-      "started": "2026-12-02T23:50:00+00:00",
+      "started": "2026-12-04T00:30:00+00:00",
       "news": [
         {
-          "title": "'토스 행운퀴즈' 정답 바로 공개 (12월 3일)",
-          "source": "위키트리",
-          "url": "https://m.wikitree.co.kr/articles/1179905?utm_source=wikitree&utm_medium=recommanded&utm_campaign=click"
+          "title": "철수하는 미군 설득… 8인치 포와 30년치 노하우 얻어냈다",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/international/2026/12/04/4EDNVJFO4NAZHNPLORERX3ZYNE/"
         },
         {
-          "title": "토스 행운퀴즈 'MOUM 이벤트' 정답…11월 26일",
-          "source": "게임톡",
-          "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=113415"
+          "title": "\"엔비디아칩으로 훈련한 中위성, 이란 美기지 공격에 활용\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261204015600091"
         },
         {
-          "title": "12월 3일 토스 행운퀴즈 정답…신한 슈퍼SOL 게임 이벤트 경품은?",
-          "source": "비건뉴스",
-          "url": "https://www.vegannews.co.kr/news/article.html?no=415493"
-        }
-      ]
-    },
-    {
-      "keyword": "apple",
-      "traffic": "100+",
-      "started": "2026-12-02T23:30:00+00:00",
-      "news": [
-        {
-          "title": "Apple Faces Shortages of iPhone Duo Screens and Other Repair Parts Amid Cracks",
-          "source": "Bloomberg.com",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/apple-faces-shortages-of-iphone-duo-screens-and-other-repair-parts-amid-cracks"
-        },
-        {
-          "title": "Apple retail stores face iPhone Duo parts shortages, Bloomberg News reports",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/apple-retail-stores-face-iphone-duo-parts-shortages-bloomberg-news-reports-2026-12-02/"
-        },
-        {
-          "title": "The iPhone Duo might have more hinge issues",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs"
-        }
-      ]
-    },
-    {
-      "keyword": "삼성그룹",
-      "traffic": "5000+",
-      "started": "2026-12-02T23:20:00+00:00",
-      "news": [
-        {
-          "title": "\"이러다 부장 못 달라\"…삼성 임직원들 주말에도 몰리는 곳",
+          "title": "\"메모리 공급난 2028년까지 간다\"…사스포칼립소 비껴간 스노우플레이크[박신영의 개장전 요것만]",
           "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026120254931"
-        },
-        {
-          "title": "[단독]삼성전자 DX, ‘경영효율화-대형 M&A’ 투트랙 체질 개선",
-          "source": "동아비즈니스리뷰",
-          "url": "https://dbr.donga.com/kfocus/view/article_no/4062"
-        },
-        {
-          "title": "[초점] 영업익 88% 급감한 삼성전자 DX…‘1만명 감축·대형 M&A’ 벼랑 끝 판갈이 By 알파경제 alphabiz",
-          "source": "Investing.com 한국어",
-          "url": "https://kr.investing.com/news/stock-market-news/article-2195612"
+          "url": "https://www.hankyung.com/article/202612048544i"
         }
       ]
     },
     {
-      "keyword": "정년연장",
-      "traffic": "500+",
-      "started": "2026-12-02T23:20:00+00:00",
+      "keyword": "엔화",
+      "traffic": "2000+",
+      "started": "2026-12-04T00:30:00+00:00",
       "news": [
         {
-          "title": "與 ‘69년생부터 정년 단계적 연장, 73년생 65세 보장’ 오늘 발의",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Society/article/all/20261202/135133796/2"
+          "title": "美-日 개입 기대감은 실망으로…엔화 왜 더 약해졌나",
+          "source": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447984"
         },
         {
-          "title": "‘단계적 정년연장’ 통과땐⋯ 68년생부터 재고용, 73년생은 정년 65세",
-          "source": "국민일보",
-          "url": "https://www.kmib.co.kr/article/20261202502325"
-        },
-        {
-          "title": "‘재고용 원칙’ 허문 여당 정년연장법안",
-          "source": "매일노동뉴스",
-          "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238049"
-        }
-      ]
-    },
-    {
-      "keyword": "무엇이든 물어보살",
-      "traffic": "100+",
-      "started": "2026-12-02T23:10:00+00:00",
-      "news": [
-        {
-          "title": "'빚 20억' 목장소녀 공개구혼에 782명 우르르...\"괜찮은 사람 많아\"",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/01/2026120110562368554"
-        },
-        {
-          "title": "27세 목장 운영자 “20억 빚 떠안고 공개구혼”…지원자만 782명",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Culture/article/all/20261201/135123152/2"
-        },
-        {
-          "title": "'빚 20억' 고백에도 782명 쇄도…27세 女 공개구혼에 '술렁'",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612011208396353"
-        }
-      ]
-    },
-    {
-      "keyword": "별자리",
-      "traffic": "1000+",
-      "started": "2026-12-02T23:00:00+00:00",
-      "news": [
-        {
-          "title": "[오늘의 운세] 2026년 12월 03일 별자리 운세",
-          "source": "YTN",
-          "url": "https://m.ytn.co.kr/news_view.amp.php?param=0121_202612030000000002"
-        },
-        {
-          "title": "[오늘의 운세] 12월 3일 목요일 (음력 10월 25일 辛亥)",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/national/national_general/2026/12/02/JDDTUSXHMRCLDDSIDX3BJUCXCE/"
-        },
-        {
-          "title": "[녹유 오늘의 운세] 95년생 어떤 위치인지 되짚어봐요",
+          "title": "iM證 \"19년 만에 최저 엔·원 환율…800원선마저 위협할 수도\"",
           "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261128_0003887252"
+          "url": "https://www.newsis.com/view/NISX20261204_0003895417"
+        },
+        {
+          "title": "19년 만의 '엔저'에 엇갈린 선택…예금 늘고 주식 줄고",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1210926"
         }
       ]
     },
     {
-      "keyword": "구룡마을",
-      "traffic": "5000+",
-      "started": "2026-12-02T22:50:00+00:00",
+      "keyword": "100 일 의 거짓말",
+      "traffic": "100+",
+      "started": "2026-12-04T00:20:00+00:00",
       "news": [
         {
-          "title": "법원 “구룡마을 판잣집은 ‘비주택’…이주대책 대상 아냐”",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Society/article/all/20261203/135135333/1"
+          "title": "'100일의 거짓말' 명남이 박정연, 차기작은 '그린라이트'…청춘 로맨스",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/entertain/broadcast-tv/6376067"
         },
         {
-          "title": "[단독]법원 “구룡마을 판잣집은 비주택, 분양권 공급 대상 아냐” 첫 판결",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612030600021"
+          "title": "[단독] '100일의 거짓말' 박정연, 최현욱과 '그린라이트'..초고속 차기작 확정 '주연 도약'",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/02/MU3DQMBWG5QTEZRSMQ4DQNBVGM/"
+        },
+        {
+          "title": "‘백거짓’ 김명남 여운도 안 가셨는데…박정연, 이번에는 ‘그린라이트’ 90대 로맨스",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612040836003"
+        }
+      ]
+    },
+    {
+      "keyword": "롯데글로벌로지스",
+      "traffic": "200+",
+      "started": "2026-12-03T23:20:00+00:00",
+      "news": [
+        {
+          "title": "이퀄베이스가 개발하는 여주 벤츠 BTS 물류센터 .. 롯데글로벌로지스도 공동 투자",
+          "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+          "url": "https://seoulpi.io/article/00624963187155152896"
+        },
+        {
+          "title": "코람코 \"수도권 물류센터, 우량 상온자산 중심으로 공실률 하락\"",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/stock/2026/12/03/2026120309200979656"
+        },
+        {
+          "title": "물류센터에 1조원 쏟는 코람코…곧 '덕평 물류센터' 새 주인",
+          "source": "마켓인",
+          "url": "https://marketin.edaily.co.kr/News/Read?newsId=03585046645674912"
+        }
+      ]
+    },
+    {
+      "keyword": "유조선",
+      "traffic": "200+",
+      "started": "2026-12-03T23:10:00+00:00",
+      "news": [
+        {
+          "title": "그리스 캐피탈탱커스, 초대형 유조선 14척 확보…15억달러 투자",
+          "source": "해사신문",
+          "url": "http://www.haesanews.com/news/articleView.html?idxno=153576"
+        },
+        {
+          "title": "Capital Tankers, 계열사의 신조 탱커 14척 인수",
+          "source": "해운의소리",
+          "url": "https://www.shippingvoice.kr/news/articleView.html?idxno=12006"
+        },
+        {
+          "title": "유가 급등은 예고편? 유럽發 ‘이것’ 대란, 올겨울 한국 경제 비상",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/economy/money/2026/12/04/4FM4SP5TQJGWTO5ZQF4U2ZZG2U/"
+        }
+      ]
+    },
+    {
+      "keyword": "jtbc",
+      "traffic": "200+",
+      "started": "2026-12-03T23:00:00+00:00",
+      "news": [
+        {
+          "title": "JTBC's 'Divine Orb' Production Presentation Held",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/03/STW7K44PTJCVZDUITDXCLPBCEQ/"
+        },
+        {
+          "title": "Ahn Bo-hyun and Lee Sung-min Team Up in 'Sacred Jewel' for Year-End TV",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/en/broadcasting-service/12225201"
+        },
+        {
+          "title": "Ha Yoon-kyung Strikes a Lively Bead Pose at Drama Event",
+          "source": "스포츠조선",
+          "url": "https://www.sportschosun.com/en/celebrity/2026-12-03/202612030100022540001400"
+        }
+      ]
+    },
+    {
+      "keyword": "서울 지하철 5호선",
+      "traffic": "1000+",
+      "started": "2026-12-03T22:50:00+00:00",
+      "news": [
+        {
+          "title": "이기형 김포시장, 홍지선 국토부장관 만나 \"4대 핵심 건의 수용\" 촉구",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/policy/2026/12/04/2026120409181680492"
+        },
+        {
+          "title": "서울 2호선 신정지선 김포 연장, 제5차 국가철도망·광역교통계획 반영… ‘신정기지 7만 평 개발·골드라인 숨통’ 동력",
+          "source": "브릿지경제",
+          "url": "https://www.viva100.com/article/20261204500218"
+        },
+        {
+          "title": "[단독] ‘서울지하철 5호선 김포 직결하라’…김포아라 공공주택지구로 B/C값 충분",
+          "source": "경기일보",
+          "url": "https://www.kyeonggi.com/article/20261203580304"
+        }
+      ]
+    },
+    {
+      "keyword": "도박",
+      "traffic": "200+",
+      "started": "2026-12-03T22:50:00+00:00",
+      "news": [
+        {
+          "title": "中 기존법 묶었을 뿐인데…韓카지노주만 '과민 반응'",
+          "source": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447691"
+        },
+        {
+          "title": "중국 도박 규제 국내 호텔업계 ‘불똥’…업계 “다른 국가보다 과잉반응“",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261202/135129181/1"
+        },
+        {
+          "title": "롯데관광개발 19% 폭락…“中 카지노 규제 불확실”",
+          "source": "마켓인",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01784326645674584"
+        }
+      ]
+    },
+    {
+      "keyword": "차두리",
+      "traffic": "200+",
+      "started": "2026-12-03T22:50:00+00:00",
+      "news": [
+        {
+          "title": "이랜드 첫 승격이냐, 대구의 복귀냐…5일 K리그1 직행 걸고 격돌",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261203101000007"
+        },
+        {
+          "title": "준 PO 탈락에도 박수갈채... '차두리볼' 단 2년 만에 K리그2 뒤흔들었다",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/04/2026120221074231349"
+        },
+        {
+          "title": "화성FC, 프로 2년 만에 준PO 진출",
+          "source": "인천일보",
+          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338462"
         }
       ]
     }
