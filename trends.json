@@ -1,224 +1,192 @@
 {
-  "updated": "2026-12-04T01:43:54.729932+00:00",
+  "updated": "2026-12-05T00:40:29.872999+00:00",
   "source": "Google Trends (KR)",
   "items": [
     {
-      "keyword": "교통량",
+      "keyword": "마약",
       "traffic": "100+",
-      "started": "2026-12-04T00:40:00+00:00",
+      "started": "2026-12-04T23:30:00+00:00",
       "news": [
         {
-          "title": "교통량 감소 몰라…제주시 13억 ‘깜깜이 감면’",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=849577"
+          "title": "제이브이엠, 식약처 기준 맞춰 '마약보관함' 전면 재설계…내년 상반기 출시",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261204000268"
         },
         {
-          "title": "인천 남동근린공원 주차장, 250억원 들였는데 불법 주차 그대로",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261201580570"
-        },
-        {
-          "title": "공영주차장은 텅텅…도로 위는 주차 차량 ‘빼곡’",
-          "source": "전북도민일보",
-          "url": "https://www.domin.co.kr/news/articleView.html?idxno=1577714"
-        }
-      ]
-    },
-    {
-      "keyword": "미군",
-      "traffic": "500+",
-      "started": "2026-12-04T00:30:00+00:00",
-      "news": [
-        {
-          "title": "철수하는 미군 설득… 8인치 포와 30년치 노하우 얻어냈다",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/international/2026/12/04/4EDNVJFO4NAZHNPLORERX3ZYNE/"
-        },
-        {
-          "title": "\"엔비디아칩으로 훈련한 中위성, 이란 美기지 공격에 활용\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261204015600091"
-        },
-        {
-          "title": "\"메모리 공급난 2028년까지 간다\"…사스포칼립소 비껴간 스노우플레이크[박신영의 개장전 요것만]",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612048544i"
-        }
-      ]
-    },
-    {
-      "keyword": "엔화",
-      "traffic": "2000+",
-      "started": "2026-12-04T00:30:00+00:00",
-      "news": [
-        {
-          "title": "美-日 개입 기대감은 실망으로…엔화 왜 더 약해졌나",
-          "source": "연합인포맥스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447984"
-        },
-        {
-          "title": "iM證 \"19년 만에 최저 엔·원 환율…800원선마저 위협할 수도\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261204_0003895417"
-        },
-        {
-          "title": "19년 만의 '엔저'에 엇갈린 선택…예금 늘고 주식 줄고",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1210926"
-        }
-      ]
-    },
-    {
-      "keyword": "100 일 의 거짓말",
-      "traffic": "100+",
-      "started": "2026-12-04T00:20:00+00:00",
-      "news": [
-        {
-          "title": "'100일의 거짓말' 명남이 박정연, 차기작은 '그린라이트'…청춘 로맨스",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/entertain/broadcast-tv/6376067"
-        },
-        {
-          "title": "[단독] '100일의 거짓말' 박정연, 최현욱과 '그린라이트'..초고속 차기작 확정 '주연 도약'",
+          "title": "제이브이엠, 마약류 스마트 보관함 내년 상반기 출시",
           "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/02/MU3DQMBWG5QTEZRSMQ4DQNBVGM/"
+          "url": "https://biz.chosun.com/science-chosun/bio/2026/12/04/NSCCFGNZRJBATGXORZUUWC6RY4/"
         },
         {
-          "title": "‘백거짓’ 김명남 여운도 안 가셨는데…박정연, 이번에는 ‘그린라이트’ 90대 로맨스",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612040836003"
+          "title": "제이브이엠, 스마트 마약보관함 내년 상반기 출시…디지털·수동 이중 잠금",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20122900"
         }
       ]
     },
     {
-      "keyword": "롯데글로벌로지스",
-      "traffic": "200+",
-      "started": "2026-12-03T23:20:00+00:00",
-      "news": [
-        {
-          "title": "이퀄베이스가 개발하는 여주 벤츠 BTS 물류센터 .. 롯데글로벌로지스도 공동 투자",
-          "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
-          "url": "https://seoulpi.io/article/00624963187155152896"
-        },
-        {
-          "title": "코람코 \"수도권 물류센터, 우량 상온자산 중심으로 공실률 하락\"",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/stock/2026/12/03/2026120309200979656"
-        },
-        {
-          "title": "물류센터에 1조원 쏟는 코람코…곧 '덕평 물류센터' 새 주인",
-          "source": "마켓인",
-          "url": "https://marketin.edaily.co.kr/News/Read?newsId=03585046645674912"
-        }
-      ]
-    },
-    {
-      "keyword": "유조선",
-      "traffic": "200+",
-      "started": "2026-12-03T23:10:00+00:00",
-      "news": [
-        {
-          "title": "그리스 캐피탈탱커스, 초대형 유조선 14척 확보…15억달러 투자",
-          "source": "해사신문",
-          "url": "http://www.haesanews.com/news/articleView.html?idxno=153576"
-        },
-        {
-          "title": "Capital Tankers, 계열사의 신조 탱커 14척 인수",
-          "source": "해운의소리",
-          "url": "https://www.shippingvoice.kr/news/articleView.html?idxno=12006"
-        },
-        {
-          "title": "유가 급등은 예고편? 유럽發 ‘이것’ 대란, 올겨울 한국 경제 비상",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/economy/money/2026/12/04/4FM4SP5TQJGWTO5ZQF4U2ZZG2U/"
-        }
-      ]
-    },
-    {
-      "keyword": "jtbc",
-      "traffic": "200+",
-      "started": "2026-12-03T23:00:00+00:00",
-      "news": [
-        {
-          "title": "JTBC's 'Divine Orb' Production Presentation Held",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/03/STW7K44PTJCVZDUITDXCLPBCEQ/"
-        },
-        {
-          "title": "Ahn Bo-hyun and Lee Sung-min Team Up in 'Sacred Jewel' for Year-End TV",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/en/broadcasting-service/12225201"
-        },
-        {
-          "title": "Ha Yoon-kyung Strikes a Lively Bead Pose at Drama Event",
-          "source": "스포츠조선",
-          "url": "https://www.sportschosun.com/en/celebrity/2026-12-03/202612030100022540001400"
-        }
-      ]
-    },
-    {
-      "keyword": "서울 지하철 5호선",
+      "keyword": "인공지능",
       "traffic": "1000+",
-      "started": "2026-12-03T22:50:00+00:00",
+      "started": "2026-12-04T23:20:00+00:00",
       "news": [
         {
-          "title": "이기형 김포시장, 홍지선 국토부장관 만나 \"4대 핵심 건의 수용\" 촉구",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/policy/2026/12/04/2026120409181680492"
-        },
-        {
-          "title": "서울 2호선 신정지선 김포 연장, 제5차 국가철도망·광역교통계획 반영… ‘신정기지 7만 평 개발·골드라인 숨통’ 동력",
-          "source": "브릿지경제",
-          "url": "https://www.viva100.com/article/20261204500218"
-        },
-        {
-          "title": "[단독] ‘서울지하철 5호선 김포 직결하라’…김포아라 공공주택지구로 B/C값 충분",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261203580304"
-        }
-      ]
-    },
-    {
-      "keyword": "도박",
-      "traffic": "200+",
-      "started": "2026-12-03T22:50:00+00:00",
-      "news": [
-        {
-          "title": "中 기존법 묶었을 뿐인데…韓카지노주만 '과민 반응'",
-          "source": "연합인포맥스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447691"
-        },
-        {
-          "title": "중국 도박 규제 국내 호텔업계 ‘불똥’…업계 “다른 국가보다 과잉반응“",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Economy/article/all/20261202/135129181/1"
-        },
-        {
-          "title": "롯데관광개발 19% 폭락…“中 카지노 규제 불확실”",
-          "source": "마켓인",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01784326645674584"
-        }
-      ]
-    },
-    {
-      "keyword": "차두리",
-      "traffic": "200+",
-      "started": "2026-12-03T22:50:00+00:00",
-      "news": [
-        {
-          "title": "이랜드 첫 승격이냐, 대구의 복귀냐…5일 K리그1 직행 걸고 격돌",
+          "title": "앤트로픽·오픈AI, 中해커에 취약…\"모델가중치 탈취 방어 미흡\"",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261203101000007"
+          "url": "https://www.yna.co.kr/view/AKR20261205019800009"
         },
         {
-          "title": "준 PO 탈락에도 박수갈채... '차두리볼' 단 2년 만에 K리그2 뒤흔들었다",
+          "title": "FT \"앤스로픽·오픈AI, 중국 등 국가 해킹에 취약\"",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261205000020"
+        },
+        {
+          "title": "앤트로픽·오픈AI, 유럽서 AI 안전성 조사 직면…글로벌 매출 3% 과징금 가능성",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=850016"
+        }
+      ]
+    },
+    {
+      "keyword": "서울지하철",
+      "traffic": "200+",
+      "started": "2026-12-04T23:20:00+00:00",
+      "news": []
+    },
+    {
+      "keyword": "업비트",
+      "traffic": "500+",
+      "started": "2026-12-04T23:10:00+00:00",
+      "news": [
+        {
+          "title": "[서울데이터랩]비트코인 12% 급락에도 거래대금 1위…지캐시·스타크넷·알고랜드는 강세",
+          "source": "서울신문",
+          "url": "https://www.seoul.co.kr/news/2026/12/04/20261204500138"
+        },
+        {
+          "title": "비트코인(BTC) 11.44% 내린 6,369만4,000원…업비트 304개 중 285개 하락",
+          "source": "코인리더스",
+          "url": "https://www.coinreaders.com/276093"
+        },
+        {
+          "title": "비트코인·리플 XRP 하락…국내 코인 거래대금 135% 급증",
+          "source": "톱스타뉴스",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16292859"
+        }
+      ]
+    },
+    {
+      "keyword": "일본",
+      "traffic": "500+",
+      "started": "2026-12-04T23:10:00+00:00",
+      "news": [
+        {
+          "title": "\"이젠 일본이 각오해야\"…한국에 추월당한 뒤 나온 자성 목소리",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=03227526645675240&mediaCodeNo=257"
+        },
+        {
+          "title": "50년 전 韓경제 무시하던 日…자국 언론도 “이제 파트너로 받아들일 각오해야”",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261204000310"
+        },
+        {
+          "title": "日언론 \"韓은 한일경제공동체 주창하는데…뒤쳐진 日, 각오 시험대\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261204_0003896463"
+        }
+      ]
+    },
+    {
+      "keyword": "코인니스",
+      "traffic": "100+",
+      "started": "2026-12-04T23:00:00+00:00",
+      "news": []
+    },
+    {
+      "keyword": "우승",
+      "traffic": "2000+",
+      "started": "2026-12-04T22:50:00+00:00",
+      "news": [
+        {
+          "title": "조명우도 꺾었다…고교생 김현우, 당구 한국오픈 우승",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261204162830eWB"
+        },
+        {
+          "title": "김현우, 세계 2위 조명우 제치고 한국오픈 캐롬 초대 우승",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=849937"
+        },
+        {
+          "title": "“최연소 당구천재 등장” 김현우 한국오픈3쿠션 정상…16세8개월20일 전국대회 최연소 우승",
+          "source": "mkbn.mk.co.kr",
+          "url": "https://mkbn.mk.co.kr/news/sports/12225645"
+        }
+      ]
+    },
+    {
+      "keyword": "국민주권",
+      "traffic": "200+",
+      "started": "2026-12-04T22:50:00+00:00",
+      "news": [
+        {
+          "title": "윤석열, '국민주권의 날' 제정에 \"참 잘 만들었다\"‥또 계엄 정당화",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/6870953_36918.html"
+        },
+        {
+          "title": "옥중 윤석열 \"국민주권의 날, 그거참 잘 만들었다\"…감히?",
+          "source": "JTBC",
+          "url": "https://news.jtbc.co.kr/article/NB12331360"
+        },
+        {
+          "title": "[사설]내란 2주년에 반성은커녕 ‘대적 세력 다스려달라’는 윤석열의 미망",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612041900011"
+        }
+      ]
+    },
+    {
+      "keyword": "vix",
+      "traffic": "200+",
+      "started": "2026-12-04T22:50:00+00:00",
+      "news": [
+        {
+          "title": "Fear Index Plunges at Historic Speed, Santa Rally Hopes Rise",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/english/market-money-en/2026/12/03/YLWQ3IEY3JAL7H5FTW3QAJUXFM/"
+        },
+        {
+          "title": "VIX Rebounds as Futures Signal Market Risks Through 2027",
+          "source": "cwibc.co.id",
+          "url": "https://cwibc.co.id/en/vix-futures-market-risks-2027"
+        },
+        {
+          "title": "Into the inferno: Can stocks break out of purgatory?",
+          "source": "Fox Business",
+          "url": "https://www.foxbusiness.com/video/6409289629112"
+        }
+      ]
+    },
+    {
+      "keyword": "김호령",
+      "traffic": "10000+",
+      "started": "2026-12-04T22:40:00+00:00",
+      "news": [
+        {
+          "title": "[태평로] MLB에서 외면당한 300억 야구 스타들",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/opinion/taepyeongro/2026/12/04/UIZY2F2AX5F35JI34SE6WQYLEU/"
+        },
+        {
+          "title": "포스팅 실패를 기회로 바꾸는 길···노시환, 단장과 만나고 감독과 통화했다",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612041423003"
+        },
+        {
+          "title": "\"최소 휴스턴과 피츠버그는 관심 있었다\".. 노시환, MLB 도전 멈췄지만 가능성은 확인",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/04/2026120221074231349"
-        },
-        {
-          "title": "화성FC, 프로 2년 만에 준PO 진출",
-          "source": "인천일보",
-          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338462"
+          "url": "https://www.mt.co.kr/sports/2026/12/03/202612022225778475O"
         }
       ]
     }
