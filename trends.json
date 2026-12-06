@@ -1,192 +1,224 @@
 {
-  "updated": "2026-12-05T00:40:29.872999+00:00",
+  "updated": "2026-12-06T00:25:51.562274+00:00",
   "source": "Google Trends (KR)",
   "items": [
     {
-      "keyword": "마약",
-      "traffic": "100+",
-      "started": "2026-12-04T23:30:00+00:00",
-      "news": [
-        {
-          "title": "제이브이엠, 식약처 기준 맞춰 '마약보관함' 전면 재설계…내년 상반기 출시",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261204000268"
-        },
-        {
-          "title": "제이브이엠, 마약류 스마트 보관함 내년 상반기 출시",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/science-chosun/bio/2026/12/04/NSCCFGNZRJBATGXORZUUWC6RY4/"
-        },
-        {
-          "title": "제이브이엠, 스마트 마약보관함 내년 상반기 출시…디지털·수동 이중 잠금",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20122900"
-        }
-      ]
-    },
-    {
-      "keyword": "인공지능",
+      "keyword": "송해",
       "traffic": "1000+",
-      "started": "2026-12-04T23:20:00+00:00",
+      "started": "2026-12-05T23:00:00+00:00",
       "news": [
         {
-          "title": "앤트로픽·오픈AI, 中해커에 취약…\"모델가중치 탈취 방어 미흡\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261205019800009"
-        },
-        {
-          "title": "FT \"앤스로픽·오픈AI, 중국 등 국가 해킹에 취약\"",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261205000020"
-        },
-        {
-          "title": "앤트로픽·오픈AI, 유럽서 AI 안전성 조사 직면…글로벌 매출 3% 과징금 가능성",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=850016"
-        }
-      ]
-    },
-    {
-      "keyword": "서울지하철",
-      "traffic": "200+",
-      "started": "2026-12-04T23:20:00+00:00",
-      "news": []
-    },
-    {
-      "keyword": "업비트",
-      "traffic": "500+",
-      "started": "2026-12-04T23:10:00+00:00",
-      "news": [
-        {
-          "title": "[서울데이터랩]비트코인 12% 급락에도 거래대금 1위…지캐시·스타크넷·알고랜드는 강세",
-          "source": "서울신문",
-          "url": "https://www.seoul.co.kr/news/2026/12/04/20261204500138"
-        },
-        {
-          "title": "비트코인(BTC) 11.44% 내린 6,369만4,000원…업비트 304개 중 285개 하락",
-          "source": "코인리더스",
-          "url": "https://www.coinreaders.com/276093"
-        },
-        {
-          "title": "비트코인·리플 XRP 하락…국내 코인 거래대금 135% 급증",
-          "source": "톱스타뉴스",
-          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16292859"
-        }
-      ]
-    },
-    {
-      "keyword": "일본",
-      "traffic": "500+",
-      "started": "2026-12-04T23:10:00+00:00",
-      "news": [
-        {
-          "title": "\"이젠 일본이 각오해야\"…한국에 추월당한 뒤 나온 자성 목소리",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=03227526645675240&mediaCodeNo=257"
-        },
-        {
-          "title": "50년 전 韓경제 무시하던 日…자국 언론도 “이제 파트너로 받아들일 각오해야”",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261204000310"
-        },
-        {
-          "title": "日언론 \"韓은 한일경제공동체 주창하는데…뒤쳐진 日, 각오 시험대\"",
+          "title": "송해나, 건물주 아버지 공개…\"아빠가 만든 것\"",
           "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261204_0003896463"
+          "url": "https://www.newsis.com/view/NISX20261205_0003897153"
+        },
+        {
+          "title": "송해나, 백화점 임원 출신 父 공개..알고 보니 건물주+유튜버 (‘보통의해나’)",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/05/GFRTOM3BGUZTIZDFME2TGYRVHE/"
+        },
+        {
+          "title": "송해나, 이 정도 집안이었어?…`백화점 임원` 출신 父, 알고 보니 건물주까지 [마데핫리뷰]",
+          "source": "마이데일리",
+          "url": "https://mydaily.co.kr/page/view/2026120522211548541"
         }
       ]
     },
     {
-      "keyword": "코인니스",
-      "traffic": "100+",
-      "started": "2026-12-04T23:00:00+00:00",
-      "news": []
-    },
-    {
-      "keyword": "우승",
-      "traffic": "2000+",
-      "started": "2026-12-04T22:50:00+00:00",
-      "news": [
-        {
-          "title": "조명우도 꺾었다…고교생 김현우, 당구 한국오픈 우승",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261204162830eWB"
-        },
-        {
-          "title": "김현우, 세계 2위 조명우 제치고 한국오픈 캐롬 초대 우승",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=849937"
-        },
-        {
-          "title": "“최연소 당구천재 등장” 김현우 한국오픈3쿠션 정상…16세8개월20일 전국대회 최연소 우승",
-          "source": "mkbn.mk.co.kr",
-          "url": "https://mkbn.mk.co.kr/news/sports/12225645"
-        }
-      ]
-    },
-    {
-      "keyword": "국민주권",
+      "keyword": "제주국제공항",
       "traffic": "200+",
-      "started": "2026-12-04T22:50:00+00:00",
+      "started": "2026-12-05T23:00:00+00:00",
       "news": [
         {
-          "title": "윤석열, '국민주권의 날' 제정에 \"참 잘 만들었다\"‥또 계엄 정당화",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/society/article/6870953_36918.html"
+          "title": "오후부터 다시 강한 바람...강풍·우박 피해 잇따라",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0103_202612060846387468"
         },
         {
-          "title": "옥중 윤석열 \"국민주권의 날, 그거참 잘 만들었다\"…감히?",
-          "source": "JTBC",
-          "url": "https://news.jtbc.co.kr/article/NB12331360"
+          "title": "제주 강풍에 간판 떨어지고 나무 쓰러져…52편 결항(종합)",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261206004451056"
         },
         {
-          "title": "[사설]내란 2주년에 반성은커녕 ‘대적 세력 다스려달라’는 윤석열의 미망",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612041900011"
+          "title": "전국 덮친 12월 폭우...미끄러짐 교통사고에 도로 통제, 밤사이 추가 피해 우려(종합)",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/local/daegu-gyeongbuk/6377272"
         }
       ]
     },
     {
-      "keyword": "vix",
+      "keyword": "fc barcelona vs rc celta de vigo standings",
       "traffic": "200+",
-      "started": "2026-12-04T22:50:00+00:00",
+      "started": "2026-12-05T22:50:00+00:00",
       "news": [
         {
-          "title": "Fear Index Plunges at Historic Speed, Santa Rally Hopes Rise",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/english/market-money-en/2026/12/03/YLWQ3IEY3JAL7H5FTW3QAJUXFM/"
+          "title": "Barcelona 4-1 Celta Vigo: Raphinha hits 100th goal as Barca stretch La Liga lead",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cwdr1z4162p2t"
         },
         {
-          "title": "VIX Rebounds as Futures Signal Market Risks Through 2027",
-          "source": "cwibc.co.id",
-          "url": "https://cwibc.co.id/en/vix-futures-market-risks-2027"
+          "title": "'We are the best team in the world' | Adeyemi after Barca's dominant win vs. Celta Vigo | ESPN FC",
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50696729/we-best-team-world-adeyemi-barca-dominant-win-vs-celta-vigo-espn-fc"
         },
         {
-          "title": "Into the inferno: Can stocks break out of purgatory?",
-          "source": "Fox Business",
-          "url": "https://www.foxbusiness.com/video/6409289629112"
+          "title": "The squad to face Celta",
+          "source": "FC Barcelona",
+          "url": "https://www.fcbarcelona.com/en/football/first-team/news/4618794/the-squad-to-face-celta"
         }
       ]
     },
     {
-      "keyword": "김호령",
-      "traffic": "10000+",
-      "started": "2026-12-04T22:40:00+00:00",
+      "keyword": "콩",
+      "traffic": "200+",
+      "started": "2026-12-05T22:50:00+00:00",
       "news": [
         {
-          "title": "[태평로] MLB에서 외면당한 300억 야구 스타들",
+          "title": "“26만평 콩 농사 폭삭 망했수다”…이천 대월농협, 농가 어려움 해소책 ‘절실’",
+          "source": "중부일보",
+          "url": "https://www.joongboo.com/news/articleView.html?idxno=363744360"
+        },
+        {
+          "title": "콩·시금치도 습해…수확 포기 속출",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8730678"
+        },
+        {
+          "title": "부안군의회, 9323억 추경 가결…'논콩 정부 전량 수매' 촉구",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261203_0003894548"
+        }
+      ]
+    },
+    {
+      "keyword": "배구",
+      "traffic": "1000+",
+      "started": "2026-12-05T22:40:00+00:00",
+      "news": [
+        {
+          "title": "비예나 합류 후 다시 시작된 ‘박철우 매직’",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8731041"
+        },
+        {
+          "title": "우리카드, OK에 진땀승…'돌아온 정지윤' 앞세운 현대건설 완승(종합)",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261205042451007"
+        },
+        {
+          "title": "진짜 상대 우습게 봤나 → 감독 격분! 선수들도 \"이러면 안 된다\" 느꼈는데..",
           "source": "조선일보",
-          "url": "https://www.chosun.com/opinion/taepyeongro/2026/12/04/UIZY2F2AX5F35JI34SE6WQYLEU/"
+          "url": "https://www.chosun.com/sports/volleyball/2026/12/06/GBRWCNZYGZSDSMTCHAYTQYJWMY/"
+        }
+      ]
+    },
+    {
+      "keyword": "天气",
+      "traffic": "1000+",
+      "started": "2026-12-05T22:30:00+00:00",
+      "news": [
+        {
+          "title": "“这下要被困住了吗？”……雨和强风袭击济州岛，预计今天航班运行受阻",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/cn/society/12226775"
         },
         {
-          "title": "포스팅 실패를 기회로 바꾸는 길···노시환, 단장과 만나고 감독과 통화했다",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612041423003"
+          "title": "[天气]本周末全国将迎强风雨……降雨强弱交替持续至下周中期 - 阿视亚经济",
+          "source": "아시아경제",
+          "url": "https://www.asiae.co.kr/cn/article/2026120513512556914"
         },
         {
-          "title": "\"최소 휴스턴과 피츠버그는 관심 있었다\".. 노시환, MLB 도전 멈췄지만 가능성은 확인",
+          "title": "首都圈罕见冬雨……水原、坡州等地12月单日降水量创历史新高- 阿视亚经济",
+          "source": "아시아경제",
+          "url": "https://www.asiae.co.kr/cn/article/2026120518264135294"
+        }
+      ]
+    },
+    {
+      "keyword": "날씨",
+      "traffic": "100000+",
+      "started": "2026-12-05T22:20:00+00:00",
+      "news": [
+        {
+          "title": "수도권 곳곳 이례적 ‘겨울 폭우’... 12월 하루 강수량 기록 깼다",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/national/transport-environment/2026/12/05/UBK3RUUQ2VGLXDVYEKZ2WXUBIA/"
+        },
+        {
+          "title": "겨울 호우에 '어리둥절'...12월 최고 일강우 기록도",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0115_202612060821374022"
+        },
+        {
+          "title": "[오늘 날씨] 일요일 전국 흐리고 비…시속 70㎞ 강풍 주의해야",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/03/202612022225778475O"
+          "url": "https://www.mt.co.kr/society/2026/12/06/2026120515412636923"
+        }
+      ]
+    },
+    {
+      "keyword": "강남구",
+      "traffic": "1000+",
+      "started": "2026-12-05T22:20:00+00:00",
+      "news": [
+        {
+          "title": "“2022년과는 다르다”…강남 집값 빠져도 대세 하락 아닌 이유",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11636518"
+        },
+        {
+          "title": "\"너무 올랐나\" 서울 집값 떠받친 강북, 매수심리 식는다",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/estate/2026/12/06/2026120415080198991"
+        },
+        {
+          "title": "은퇴자마을·공공임대 확대 소식 속, 서울은 0.02%로 숨 고르기 (11월 5주 부동산)",
+          "source": "네이버페이 머니스토리",
+          "url": "https://story.pay.naver.com/content/4135"
+        }
+      ]
+    },
+    {
+      "keyword": "버크셔 해서웨이",
+      "traffic": "500+",
+      "started": "2026-12-05T22:20:00+00:00",
+      "news": [
+        {
+          "title": "209조원 남긴 버핏, 마지막 길도 조촐했다…고향 오마하서 가족장",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/international/international_general/2026/12/06/ISAIMXGWRRBYZKRTUAPFB7SDTA/"
+        },
+        {
+          "title": "‘선생님’으로 기억될 워런 버핏, 그가 남긴 4가지 수업[딥다이브]",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261204/135143191/1"
+        },
+        {
+          "title": "다들 엔비디아 담을 때 “난 벽돌과 시멘트” … 버핏 시대 마지막 베팅은",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/business/12226318"
+        }
+      ]
+    },
+    {
+      "keyword": "bwf 월드투어 파이널",
+      "traffic": "1000+",
+      "started": "2026-12-05T22:10:00+00:00",
+      "news": [
+        {
+          "title": "배드민턴 월드투어 파이널스 2026: 안세영, B조에서 왕즈이, 미야자키, 인타논 상대 - 경기 일정 및 조별 리그 대진",
+          "source": "Olympic Channel",
+          "url": "https://www.olympics.com/ko/news/team-korea-preview-schedule-badminton-bwf-world-tour-finals-2026"
+        },
+        {
+          "title": "[속보] '71승 1패' 안세영에게 패배 안긴 지구상 유일한 선수와 격돌한다...왕중왕전 조 추첨 완료, 60연승 역사 도전",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/05/202612050859779084O"
+        },
+        {
+          "title": "‘71승’ 안세영, 5승이면 새 역사…60연승 도전",
+          "source": "주간한국",
+          "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7197021"
         }
       ]
     }
