@@ -1,224 +1,192 @@
 {
-  "updated": "2026-12-08T00:33:57.425692+00:00",
+  "updated": "2026-12-09T00:40:31.757820+00:00",
   "source": "Google Trends (KR)",
   "items": [
     {
-      "keyword": "장례",
-      "traffic": "2000+",
-      "started": "2026-12-07T23:30:00+00:00",
-      "news": [
-        {
-          "title": "아버지 무빈소 한다고? “日 무연고자 장례 방식 왜 따르나”",
-          "source": "중앙일보",
-          "url": "https://www.joongang.co.kr/article/25485298"
-        },
-        {
-          "title": "“어머니, 저승에 가둔 느낌” 영정사진 검은 띠 후회한 사연",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261207001034014"
-        },
-        {
-          "title": "장례식 공식 깨졌다…내 마지막도 내 뜻대로 [이코노픽]",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8729540"
-        }
-      ]
-    },
-    {
-      "keyword": "나는 solo",
-      "traffic": "5000+",
-      "started": "2026-12-07T23:10:00+00:00",
-      "news": [
-        {
-          "title": "'나솔' 16기 영자, 전남편 사망 비보…\"사인 추측 삼가 달라\"",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/07/2026120714385068885"
-        },
-        {
-          "title": "“사망 원인 추측 삼가달라”…‘나는 솔로’ 16기 영자, 전남편 부고 전해",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/hot-issues/12227725"
-        },
-        {
-          "title": "'나솔' 16기 영자 전남편 사망..\"사인 추측·함부로 판단하지 마\" 논란 일축[핫피플]",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/07/GZRTINBTMZRTOYZUGYYGGMTEGU/"
-        }
-      ]
-    },
-    {
-      "keyword": "김동현",
-      "traffic": "1000+",
-      "started": "2026-12-07T23:10:00+00:00",
-      "news": [
-        {
-          "title": "서울 집값 95주 만에 하락… 토허제 해제론 고개",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/economy/real_estate/2026/12/08/FNVLCWWQSJAH7BAY7YXWOPF66Q/"
-        },
-        {
-          "title": "압구정 18억 ‘뚝’ 남산타운 19억 신고가 … 94주 상승 멈춘 서울 집값 [손품브리핑]",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/realestate/12227944"
-        },
-        {
-          "title": "서울 아파트 상승거래 비중 48.9%…6개월 만에 절반 아래로",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Economy/article/all/20261207/135154280/1"
-        }
-      ]
-    },
-    {
-      "keyword": "셀트리온",
-      "traffic": "1000+",
-      "started": "2026-12-07T23:10:00+00:00",
-      "news": [
-        {
-          "title": "셀트리온 허쥬마SC 유럽 심사 지속…아코드 제르세팍은 철회 안건",
-          "source": "메디코파마",
-          "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70838"
-        },
-        {
-          "title": "셀트리온 '허쥬마 피하주사 제형' 임상 1상서 동등성 입증",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261207037000017"
-        },
-        {
-          "title": "셀트리온 '허쥬마SC' 허셉틴SC와 약동학적 동등성 확인",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261207000074"
-        }
-      ]
-    },
-    {
-      "keyword": "성유리",
-      "traffic": "2000+",
-      "started": "2026-12-07T23:00:00+00:00",
-      "news": [
-        {
-          "title": "핑클 성유리, '스타일링 설왕설래' 정면돌파…'요정' 넘어 'NOW美'로",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261207_0003897855"
-        },
-        {
-          "title": "‘완전체 핑클’ 21년만에 재결합…“다양한 모습 보여드릴 것”",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Culture/article/all/20261207/135155521/1"
-        },
-        {
-          "title": "\"촌스럽다\" 혹평에 핑클 입 열었다…\"왜 그렇게 생각했냐?\"",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/06/2026120609202718267"
-        }
-      ]
-    },
-    {
-      "keyword": "10억",
+      "keyword": "청송군",
       "traffic": "200+",
-      "started": "2026-12-07T23:00:00+00:00",
-      "news": [
-        {
-          "title": "금융자산 10억이상 부자, 작년 처음 50만명 넘겨… “증시 덕분”",
-          "source": "동아비즈니스리뷰",
-          "url": "https://dbr.donga.com/kfocus/view/article_no/4094"
-        },
-        {
-          "title": "[머니톡스] 영끌 부동산불패 시대 종말…돈이 일하게 하는 자산가들",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261207041100546"
-        },
-        {
-          "title": "인천, 부자 수 20% 늘었어도 경기·부산·대구에 밀렸다",
-          "source": "인천일보",
-          "url": "http://incheonilbo.com/news/articleView.html?idxno=1338676"
-        }
-      ]
+      "started": "2026-12-08T23:20:00+00:00",
+      "news": []
     },
     {
-      "keyword": "광주공항",
-      "traffic": "100+",
-      "started": "2026-12-07T22:50:00+00:00",
-      "news": [
-        {
-          "title": "국회 국방위, ‘광주 군공항 선개발’ 특별법 여당 주도 통과",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8732047"
-        },
-        {
-          "title": "[패트롤]전남광주시-서구-광산구-남구",
-          "source": "에너지경제신문",
-          "url": "https://www.ekn.kr/web/view.php?key=20261208026339935"
-        },
-        {
-          "title": "무안 국가산단 기업 유치 가시화…30개사 1조2000억 투자 의향",
-          "source": "브릿지경제",
-          "url": "https://www.viva100.com/article/20261208500055"
-        }
-      ]
-    },
-    {
-      "keyword": "의왕시",
-      "traffic": "200+",
-      "started": "2026-12-07T22:50:00+00:00",
-      "news": [
-        {
-          "title": "의왕시의회, 출산장려금 최대 1천만원으로 확대",
-          "source": "브릿지경제",
-          "url": "https://www.viva100.com/article/20261207500610"
-        },
-        {
-          "title": "김은영 의왕시의원, 의왕 출산장려금 최대 1,000만원으로 인상",
-          "source": "국제뉴스",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3774328"
-        },
-        {
-          "title": "성주군, 2027년 출생아부터 출산양육지원금 최대 5천240만원",
-          "source": "매일신문",
-          "url": "https://www.imaeil.com/page/view/2026120411380634189"
-        }
-      ]
-    },
-    {
-      "keyword": "가계부채",
-      "traffic": "100+",
-      "started": "2026-12-07T22:50:00+00:00",
-      "news": [
-        {
-          "title": "주담대 위험가중치 : 내년부터 대출 한도·금리가 달라질 수 있어요",
-          "source": "네이버페이 머니스토리",
-          "url": "https://story.pay.naver.com/content/3995"
-        },
-        {
-          "title": "반도체 호황이 낮춘 가계부채 비율⋯\"총량규제 대신 자본규제를\"",
-          "source": "아이뉴스24",
-          "url": "http://www.inews24.com/view/2034683"
-        },
-        {
-          "title": "[IB토마토](2027 은행 규제)②추가 요구자본 최대 10조…대출 문턱 높아지나",
-          "source": "뉴스토마토",
-          "url": "https://www.newstomato.com/readnews.aspx?no=1322815"
-        }
-      ]
-    },
-    {
-      "keyword": "서울중앙지방법원",
+      "keyword": "아성다이소",
       "traffic": "500+",
-      "started": "2026-12-07T22:40:00+00:00",
+      "started": "2026-12-08T23:20:00+00:00",
       "news": [
         {
-          "title": "[단독] ‘조희대 탄핵 반대 결의’에 쓴소리 낸 현직 부장판사 “‘법관동일체’처럼 움직이는 건 정치적 중립의무 위반”",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612071851001"
+          "title": "160만개 팔린 다이소 '대란템'의 정체…올해 가장 많이 팔린 화장품",
+          "source": "주간조선",
+          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60526"
         },
         {
-          "title": "[AM-PM] 민주당, 의총서 조희대 대법원장 탄핵안 논의 外",
+          "title": "재입고 기다려 산 것만 129만건…다이소몰서 뭐가 잘 팔렸나",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261208/135163941/2"
+        },
+        {
+          "title": "'1인당 2개 제한'에도 품절 대란…160만개 팔린 '다이소 대박템' 뭔가 봤더니",
+          "source": "아시아경제",
+          "url": "https://view.asiae.co.kr/article/2026120810225521239"
+        }
+      ]
+    },
+    {
+      "keyword": "5세대 이동 통신",
+      "traffic": "100+",
+      "started": "2026-12-08T23:20:00+00:00",
+      "news": [
+        {
+          "title": "\"LTE 섞어 쓰던 5G 안녕\"…5G 단독모드, 오해와 진실",
+          "source": "지디넷코리아",
+          "url": "https://zdnet.co.kr/view/?no=20261208152554"
+        },
+        {
+          "title": "통신서비스 | 5G SA 전국망 상용화, 2027년 성장은 AI 데이터센터와 보안이 관건",
+          "source": "네이버 프리미엄콘텐츠",
+          "url": "https://contents.premium.naver.com/bilanxlyc/curiousir/contents/261208165534197ww"
+        },
+        {
+          "title": "LG유플러스 5G 슬라이싱, 경기장 넘어 산업 현장으로···기업용 시장 안착 과제",
+          "source": "폴리뉴스 Polinews",
+          "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750246"
+        }
+      ]
+    },
+    {
+      "keyword": "러블리즈",
+      "traffic": "500+",
+      "started": "2026-12-08T23:10:00+00:00",
+      "news": [
+        {
+          "title": "결혼 발표 러블리즈 진, 갑자기 사과 \"비하 의도 없어\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261209_0003901079"
+        },
+        {
+          "title": "러블리즈 진, 결혼 발표 나흘 만에 사과…카리나 언급 때문?",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120819475972384"
+        },
+        {
+          "title": "러블리즈 진, 결혼 발표 4일 만에 갑자기 사과문…카리나 언급 논란 의식",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/entertain/celebrity-topic/6380463"
+        }
+      ]
+    },
+    {
+      "keyword": "thứ hạng của barcelona gặp man city",
+      "traffic": "200+",
+      "started": "2026-12-08T23:10:00+00:00",
+      "news": [
+        {
+          "title": "Barcelona đứng thứ tư, Manchester City chịu sức ép từ nhóm bám đuổi",
+          "source": "شبكة تواصل الإخبارية",
+          "url": "https://twaslnews1.twaslnews.com/9150881/"
+        },
+        {
+          "title": "Hansi Flick bẻ gãy chiến thuật của Man City như thế nào?",
+          "source": "yeuthethao.net.vn",
+          "url": "https://yeuthethao.net.vn/hansi-flick-be-gay-chien-thuat-cua-man-city-nhu-the-nao-d905588.html"
+        },
+        {
+          "title": "Haaland lập cột mốc khó tin trong ngày Man City gục ngã trước Barca",
+          "source": "Thể Thao 247",
+          "url": "https://thethao247.vn/426-haaland-lap-cot-moc-kho-tin-trong-ngay-man-city-guc-nga-truoc-barca-c13-d450060.html"
+        }
+      ]
+    },
+    {
+      "keyword": "모덱서스",
+      "traffic": "500+",
+      "started": "2026-12-08T23:00:00+00:00",
+      "news": [
+        {
+          "title": "삼성전자, 미국 모덱서스 19조원에 인수…\"AI 데이터센터 냉각 사업 강화\"",
           "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261208065537weB"
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261209081658poy"
         },
         {
-          "title": "‘판사 389명’ 속한 국내 최대 법원도 \"부당한 탄핵 반대\"",
+          "title": "[속보] 삼성전자, 미국 데이터센터 냉각업체 모덱서스 19조원에 인수",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612090801001"
+        },
+        {
+          "title": "\"반드시 필요\" 19조 베팅한 삼성…북미 공략 '광폭 행보'",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612098114g"
+        }
+      ]
+    },
+    {
+      "keyword": "이현경",
+      "traffic": "500+",
+      "started": "2026-12-08T22:50:00+00:00",
+      "news": []
+    },
+    {
+      "keyword": "발전소",
+      "traffic": "100+",
+      "started": "2026-12-08T22:50:00+00:00",
+      "news": [
+        {
+          "title": "정부가 3조 보냈는데 \"10조 더 내라\" 시한 못 박은 미국",
           "source": "JTBC",
-          "url": "https://news.jtbc.co.kr/article/NB12331776"
+          "url": "https://news.jtbc.co.kr/article/NB12331963"
+        },
+        {
+          "title": "[속보]정부, ‘대미투자 1호’ 발전소에 미국 10조원 추가 송금 요청받아···이달 중 결정",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612081600001"
+        },
+        {
+          "title": "美, 텍사스 발전사업에 76억弗 요구…정부 \"송금 여부 검토\"(종합)",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261208_0003900802"
+        }
+      ]
+    },
+    {
+      "keyword": "남대문시장",
+      "traffic": "200+",
+      "started": "2026-12-08T22:50:00+00:00",
+      "news": [
+        {
+          "title": "남대문 스카프 아저씨, 구청장에 “스트레스 받았다” 발언…왜?",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11636739"
+        },
+        {
+          "title": "김길성 구청장 \"남대문서 신당까지 '전통시장 관광벨트' 조성\"",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1212646"
+        },
+        {
+          "title": "방문객 증가 남대문시장, '부익부 빈익빈'",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/PYH20261206044900013"
+        }
+      ]
+    },
+    {
+      "keyword": "노화",
+      "traffic": "500+",
+      "started": "2026-12-08T22:40:00+00:00",
+      "news": [
+        {
+          "title": "‘저속노화’위한 단백질 섭취법…“아침 식사가 중요해” [닥터한방]",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8731181"
+        },
+        {
+          "title": "식사량 충분해도 탄수화물·단백질·지방 비율 안 맞으면 노쇠 가능성↑",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02525606645676552&mediaCodeNo=257"
+        },
+        {
+          "title": "\"노인 여성 3명 중 2명 단백질 부족\"…가정의학과 교수가 경고한 근감소증",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261206_0003897512"
         }
       ]
     }
