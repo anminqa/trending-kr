@@ -1,192 +1,224 @@
 {
-  "updated": "2026-12-09T00:40:31.757820+00:00",
+  "updated": "2026-12-10T00:47:07.352776+00:00",
   "source": "Google Trends (KR)",
   "items": [
     {
-      "keyword": "청송군",
-      "traffic": "200+",
-      "started": "2026-12-08T23:20:00+00:00",
-      "news": []
-    },
-    {
-      "keyword": "아성다이소",
-      "traffic": "500+",
-      "started": "2026-12-08T23:20:00+00:00",
+      "keyword": "5호선",
+      "traffic": "1000+",
+      "started": "2026-12-09T23:40:00+00:00",
       "news": [
         {
-          "title": "160만개 팔린 다이소 '대란템'의 정체…올해 가장 많이 팔린 화장품",
-          "source": "주간조선",
-          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60526"
+          "title": "[속보] 서울 지하철 광나루역 선로 연기 발생...일부 구간 운행 중지",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612100851271827_005.html"
         },
         {
-          "title": "재입고 기다려 산 것만 129만건…다이소몰서 뭐가 잘 팔렸나",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Economy/article/all/20261208/135163941/2"
-        },
-        {
-          "title": "'1인당 2개 제한'에도 품절 대란…160만개 팔린 '다이소 대박템' 뭔가 봤더니",
-          "source": "아시아경제",
-          "url": "https://view.asiae.co.kr/article/2026120810225521239"
-        }
-      ]
-    },
-    {
-      "keyword": "5세대 이동 통신",
-      "traffic": "100+",
-      "started": "2026-12-08T23:20:00+00:00",
-      "news": [
-        {
-          "title": "\"LTE 섞어 쓰던 5G 안녕\"…5G 단독모드, 오해와 진실",
-          "source": "지디넷코리아",
-          "url": "https://zdnet.co.kr/view/?no=20261208152554"
-        },
-        {
-          "title": "통신서비스 | 5G SA 전국망 상용화, 2027년 성장은 AI 데이터센터와 보안이 관건",
-          "source": "네이버 프리미엄콘텐츠",
-          "url": "https://contents.premium.naver.com/bilanxlyc/curiousir/contents/261208165534197ww"
-        },
-        {
-          "title": "LG유플러스 5G 슬라이싱, 경기장 넘어 산업 현장으로···기업용 시장 안착 과제",
-          "source": "폴리뉴스 Polinews",
-          "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750246"
-        }
-      ]
-    },
-    {
-      "keyword": "러블리즈",
-      "traffic": "500+",
-      "started": "2026-12-08T23:10:00+00:00",
-      "news": [
-        {
-          "title": "결혼 발표 러블리즈 진, 갑자기 사과 \"비하 의도 없어\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261209_0003901079"
-        },
-        {
-          "title": "러블리즈 진, 결혼 발표 나흘 만에 사과…카리나 언급 때문?",
+          "title": "[속보]서울 지하철 5호선 광나루역 화재로 열차 운행 정지",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120819475972384"
+          "url": "https://www.mt.co.kr/policy/2026/12/10/2026121008315192135"
         },
         {
-          "title": "러블리즈 진, 결혼 발표 4일 만에 갑자기 사과문…카리나 언급 논란 의식",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/entertain/celebrity-topic/6380463"
-        }
-      ]
-    },
-    {
-      "keyword": "thứ hạng của barcelona gặp man city",
-      "traffic": "200+",
-      "started": "2026-12-08T23:10:00+00:00",
-      "news": [
-        {
-          "title": "Barcelona đứng thứ tư, Manchester City chịu sức ép từ nhóm bám đuổi",
-          "source": "شبكة تواصل الإخبارية",
-          "url": "https://twaslnews1.twaslnews.com/9150881/"
-        },
-        {
-          "title": "Hansi Flick bẻ gãy chiến thuật của Man City như thế nào?",
-          "source": "yeuthethao.net.vn",
-          "url": "https://yeuthethao.net.vn/hansi-flick-be-gay-chien-thuat-cua-man-city-nhu-the-nao-d905588.html"
-        },
-        {
-          "title": "Haaland lập cột mốc khó tin trong ngày Man City gục ngã trước Barca",
-          "source": "Thể Thao 247",
-          "url": "https://thethao247.vn/426-haaland-lap-cot-moc-kho-tin-trong-ngay-man-city-guc-nga-truoc-barca-c13-d450060.html"
-        }
-      ]
-    },
-    {
-      "keyword": "모덱서스",
-      "traffic": "500+",
-      "started": "2026-12-08T23:00:00+00:00",
-      "news": [
-        {
-          "title": "삼성전자, 미국 모덱서스 19조원에 인수…\"AI 데이터센터 냉각 사업 강화\"",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261209081658poy"
-        },
-        {
-          "title": "[속보] 삼성전자, 미국 데이터센터 냉각업체 모덱서스 19조원에 인수",
+          "title": "[속보]지하철 5호선 광나루역 선로 사고 발생, 열차운행 지연",
           "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612090801001"
-        },
-        {
-          "title": "\"반드시 필요\" 19조 베팅한 삼성…북미 공략 '광폭 행보'",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612098114g"
+          "url": "https://www.khan.co.kr/article/202612100844001"
         }
       ]
     },
     {
-      "keyword": "이현경",
-      "traffic": "500+",
-      "started": "2026-12-08T22:50:00+00:00",
-      "news": []
-    },
-    {
-      "keyword": "발전소",
-      "traffic": "100+",
-      "started": "2026-12-08T22:50:00+00:00",
-      "news": [
-        {
-          "title": "정부가 3조 보냈는데 \"10조 더 내라\" 시한 못 박은 미국",
-          "source": "JTBC",
-          "url": "https://news.jtbc.co.kr/article/NB12331963"
-        },
-        {
-          "title": "[속보]정부, ‘대미투자 1호’ 발전소에 미국 10조원 추가 송금 요청받아···이달 중 결정",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612081600001"
-        },
-        {
-          "title": "美, 텍사스 발전사업에 76억弗 요구…정부 \"송금 여부 검토\"(종합)",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261208_0003900802"
-        }
-      ]
-    },
-    {
-      "keyword": "남대문시장",
+      "keyword": "전시 작전통제권",
       "traffic": "200+",
-      "started": "2026-12-08T22:50:00+00:00",
+      "started": "2026-12-09T23:40:00+00:00",
       "news": [
         {
-          "title": "남대문 스카프 아저씨, 구청장에 “스트레스 받았다” 발언…왜?",
-          "source": "문화일보",
-          "url": "https://www.munhwa.com/article/11636739"
-        },
-        {
-          "title": "김길성 구청장 \"남대문서 신당까지 '전통시장 관광벨트' 조성\"",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1212646"
-        },
-        {
-          "title": "방문객 증가 남대문시장, '부익부 빈익빈'",
+          "title": "美의회, 전작권전환 견제…한미 합의해도 '예산동결' 깐깐한 통제(종합)",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/PYH20261206044900013"
+          "url": "https://www.yna.co.kr/view/AKR20261209152151009"
+        },
+        {
+          "title": "미, 군함 해외 건조 가능성 유지…한국 군함 건조 허용카드",
+          "source": "news.sbs.co.kr",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886072&plink=RSSLINK&cooper=GSTAND"
+        },
+        {
+          "title": "美의회 전작권전환 견제…’불륜’ 젠슨 황 연봉 1달러",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261210090451rwb"
         }
       ]
     },
     {
-      "keyword": "노화",
-      "traffic": "500+",
-      "started": "2026-12-08T22:40:00+00:00",
+      "keyword": "세계 경제",
+      "traffic": "100+",
+      "started": "2026-12-09T23:40:00+00:00",
       "news": [
         {
-          "title": "‘저속노화’위한 단백질 섭취법…“아침 식사가 중요해” [닥터한방]",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8731181"
+          "title": "日 명목 GDP 700조 엔 첫 돌파 예상",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/world/article/6872039_36925.html"
         },
         {
-          "title": "식사량 충분해도 탄수화물·단백질·지방 비율 안 맞으면 노쇠 가능성↑",
+          "title": "한때 2위가 어쩌다…엔저·저성장에 발목잡힌 日, 내년 GDP 세계 6위로 하락 전망[나우, 어스]",
+          "source": "헤럴드경제",
+          "url": "https://biz.heraldcorp.com/article/10964311"
+        },
+        {
+          "title": "日 명목 GDP 700조엔 첫 돌파 예상…달러 기준 순위 6위 그칠 듯",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261209044300073"
+        }
+      ]
+    },
+    {
+      "keyword": "훈련기",
+      "traffic": "200+",
+      "started": "2026-12-09T23:40:00+00:00",
+      "news": [
+        {
+          "title": "영국 공군 노후 훈련기 최대 50대 교체 추진에 KAI T-50·TF-50 수주전 합류",
+          "source": "글로벌이코노믹",
+          "url": "https://www.g-enews.com/article/World/2026/12/202612070555374183fbbec65dfb_1"
+        },
+        {
+          "title": "베트남에서 제작된 최신 훈련기를 자세히 살펴보겠습니다.",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/can-canh-nhung-chiec-may-bay-huan-luyen-hien-dai-san-xuat-tai-viet-nam"
+        },
+        {
+          "title": "2026년 베트남 국제 방산전시회: 베트남에서 제작된 TP-150 항공기 3대가 전시될 예정입니다.",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/trien-lam-quoc-phong-quoc-te-viet-nam-2026-se-trung-bay-3-may-bay-made-in-vietnam-tp-150"
+        }
+      ]
+    },
+    {
+      "keyword": "노동자",
+      "traffic": "100+",
+      "started": "2026-12-09T23:20:00+00:00",
+      "news": [
+        {
+          "title": "스타벅스 노조, 정용진 향해 “야구선수에 308억 투자…노동자엔 참담함 안겨”",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/economy/economy_general/1291274.html"
+        },
+        {
+          "title": "‘22억 계약→타율 최하위’ 김재환, 삼성이 보상선수로 뽑는다면 손해…지명타자 중복, SSG만 좋아할텐데",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/10/202612100358778691O"
+        },
+        {
+          "title": "[엠빅뉴스] [자막] 울먹이며 사과한 구자욱... 바라보는 박진만 감독",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/original/mbig/6872152_29041.html"
+        }
+      ]
+    },
+    {
+      "keyword": "김세의",
+      "traffic": "1000+",
+      "started": "2026-12-09T23:10:00+00:00",
+      "news": [
+        {
+          "title": "보석 석방되자 후원금부터 챙긴 김세의…은현장이 준비해둔 ‘한 수’",
+          "source": "주간경향",
+          "url": "https://weekly.khan.co.kr/article/202612082122001"
+        },
+        {
+          "title": "\"1천만 원까지?\" 슈퍼챗 켠 김세의‥다시 구속?",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871702_37012.html"
+        },
+        {
+          "title": "공소청, '쯔양 명예훼손' 김세의 구속영장 발부 요청",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0103_202612072316074226"
+        }
+      ]
+    },
+    {
+      "keyword": "온누리상품권",
+      "traffic": "2000+",
+      "started": "2026-12-09T23:10:00+00:00",
+      "news": [
+        {
+          "title": "디지털 온누리상품권 10% 특별 할인…이달 10~31일까지",
+          "source": "정책브리핑",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977582&pWise=sub&pWiseSub=C3"
+        },
+        {
+          "title": "“최대 17만원 절약”…오늘부터 온누리상품권 ‘꿀혜택’, 한도·종료 확인해야",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261210/135173870/1"
+        },
+        {
+          "title": "3차 석유 최고가격, 11일 오후 6시 발표…12일 0시부터 적용",
           "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=02525606645676552&mediaCodeNo=257"
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02020486645676880&mediaCodeNo=257"
+        }
+      ]
+    },
+    {
+      "keyword": "마라톤",
+      "traffic": "100+",
+      "started": "2026-12-09T23:10:00+00:00",
+      "news": [
+        {
+          "title": "’하프마라톤 1시간대’라더니…완주 전 시계 멈춘 인플루언서",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261209162501JjK"
         },
         {
-          "title": "\"노인 여성 3명 중 2명 단백질 부족\"…가정의학과 교수가 경고한 근감소증",
+          "title": "\"2시간 안에 완주했다\"…하프마라톤 기록 부풀린 싱가포르 인플루언서 결국 사과",
           "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261206_0003897512"
+          "url": "https://www.newsis.com/view/NISX20261209_0003901865"
+        },
+        {
+          "title": "\"2시간 벽 깼다\" 자랑한 45만 인플루언서…결승선 통과 전 시계 멈춰 '논란'",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/world/2026/12/09/2026120906213646239"
+        }
+      ]
+    },
+    {
+      "keyword": "에릭 센",
+      "traffic": "2000+",
+      "started": "2026-12-09T23:00:00+00:00",
+      "news": [
+        {
+          "title": "손흥민의 옛 동료 에릭센, 34세에 은퇴 선언…덴마크 축구 전설의 작별",
+          "source": "제민일보",
+          "url": "http://www.jemin.com/news/articleView.html?idxno=851035"
+        },
+        {
+          "title": "심정지로 두 번 쓰러졌던 ‘손흥민 절친’ 에릭센, 현역 은퇴",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/international/international_general/2026/12/10/RVQO47XR5VD65P45GWB5LZVVTY/"
+        },
+        {
+          "title": "심장이 두 번 멈춰도 달렸던 '기적의 아이콘' 에릭센, 축구화 벗는다",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/sports/overseas-soccer/6382022"
+        }
+      ]
+    },
+    {
+      "keyword": "동복댐",
+      "traffic": "100+",
+      "started": "2026-12-09T23:00:00+00:00",
+      "news": [
+        {
+          "title": "경남도, 섬진강 물 호남 반도체 산단 공급 추진에 대책 건의",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261209123300052"
+        },
+        {
+          "title": "화순 동복댐 증축 주변지역 인구 증가에 위장전입 논란",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1214439"
+        },
+        {
+          "title": "삼전닉스에 세금으로 과잉 충성할 이유 없다",
+          "source": "OhmyNews",
+          "url": "https://www.ohmynews.com/NWS_Web/Series/series_premium_pg.aspx?CNTN_CD=A0003291766"
         }
       ]
     }
