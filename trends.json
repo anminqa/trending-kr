@@ -1,224 +1,208 @@
 {
-  "updated": "2026-12-11T00:46:08.326670+00:00",
+  "updated": "2026-12-12T00:38:22.488348+00:00",
   "source": "Google Trends (KR)",
   "items": [
     {
-      "keyword": "휴머노이드",
-      "traffic": "500+",
-      "started": "2026-12-10T23:40:00+00:00",
+      "keyword": "고현정",
+      "traffic": "1000+",
+      "started": "2026-12-11T23:20:00+00:00",
       "news": [
         {
-          "title": "현대모비스, 이제는 전동화 회복·로보틱스 확장 부각될 때-한화",
-          "source": "마켓인",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01758086645677536"
-        },
-        {
-          "title": "삼성 휴머노이드 예고에 로봇주 '들썩'…\"급등주 추격은 자제해야\"",
+          "title": "고현정 너무 앙상한 다리…2박3일 여행인데 옷 한가득",
           "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261210_0003903100"
+          "url": "https://www.newsis.com/view/NISX20261211_0003906144"
         },
         {
-          "title": "다올證 “현대모비스, 피지컬AI 수혜주로 재부각될 것…목표가 66만원으로 하향\"",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/stock/stock_general/2026/12/10/RJLYNLJZXRGK3KBEI6D5XWKTFM/"
-        }
-      ]
-    },
-    {
-      "keyword": "대관령",
-      "traffic": "100+",
-      "started": "2026-12-10T23:20:00+00:00",
-      "news": [
-        {
-          "title": "'붉은 양의 해', 대관령 초원 양 떼 도심서 만난다",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261210171900017"
+          "title": "고현정, 결국 바닥에 주저앉아 오열..여행 비용까지 스태프들이 다 냈다",
+          "source": "스포츠조선",
+          "url": "https://www.sportschosun.com/entertainment/2026-12-11/202612110100071230005502"
         },
         {
-          "title": "삼양라운드힐, 국립과천과학관에 양 7마리 대여…동물 체험 운영",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261210000456"
-        },
-        {
-          "title": "삼양라운드힐, 국립과천과학관에 양 7마리 지원…생태 체험 협력",
-          "source": "로이슈",
-          "url": "https://www.lawissue.co.kr/view.php?ud=202612102309444835204ead0791_12"
-        }
-      ]
-    },
-    {
-      "keyword": "위례신도시",
-      "traffic": "200+",
-      "started": "2026-12-10T23:10:00+00:00",
-      "news": [
-        {
-          "title": "강남·송파·판교 잇는 위례… \"자연을 품은 도심 속 정상\"",
+          "title": "고현정, 제주 2박 3일 여행인데 바지만 최소 5개",
           "source": "조선일보",
-          "url": "https://www.chosun.com/special/special_section/2026/12/10/M2WYOR4NMZFERLTSZKFLMUPRCA/"
-        },
-        {
-          "title": "청약통장 없이 위례 중대형 주거시설..호반써밋 에디션 위례 오늘 청약",
-          "source": "한국정경신문",
-          "url": "https://kpenews.com/View.aspx?No=4348535"
-        },
-        {
-          "title": "호반건설, ‘호반써밋 에디션 위례’ 하우징 갤러리 개관… 8일 청약 접수 돌입",
-          "source": "퍼블릭뉴스통신",
-          "url": "http://www.ttlnews.com/news/articleView.html?idxno=3169959"
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/11/GYYDONJWHBRDANRTMI2TCMDCMY/"
         }
       ]
     },
     {
-      "keyword": "엔스케일",
-      "traffic": "200+",
-      "started": "2026-12-10T23:00:00+00:00",
+      "keyword": "상장",
+      "traffic": "500+",
+      "started": "2026-12-11T23:20:00+00:00",
       "news": [
         {
-          "title": "머스크 \"AI 부채 위기 이미 와\"…필리지수 1.8%↓",
-          "source": "연합인포맥스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449063"
+          "title": "매출 1000억도 ‘주저’ 다산제약, 상장 도전 또 미룬다",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01646566645677864&mediaCodeNo=257"
         },
         {
-          "title": "美 AI 데이터센터 또 건설 중단…\"대거 망할 것\" 머스크 경고 현실화?",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/world/2026/12/11/2026121109103252910"
+          "title": "상장 첫날부터 일냈다…폭락장 뚫고 239% 폭등 [종목+]",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2026121145866"
         },
         {
-          "title": "\"자금조달 난항 엔스케일, 데이터센터 부지 매각도 검토\"",
+          "title": "[IPO챗] 연말 IPO 한파 속 내주 제논 등 4개사 공모주 청약",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261211022100009"
+          "url": "https://www.yna.co.kr/view/AKR20261209134251008"
         }
       ]
     },
     {
-      "keyword": "오늘 날씨",
+      "keyword": "유해란",
       "traffic": "200+",
-      "started": "2026-12-10T23:00:00+00:00",
+      "started": "2026-12-11T23:20:00+00:00",
       "news": [
         {
-          "title": "[오늘 날씨] 전국 겨울비 대부분 그쳐…아침 최저 0도",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/society/2026/12/11/2026121017221357535"
+          "title": "김주형-유해란, 혼성 골프대회 손턴 인비테이셔널 첫날 공동 3위",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261212010000007"
         },
         {
-          "title": "역대 가장 긴 겨울비 끝났나…눈·비 뒤 기온 뚝",
+          "title": "김주형·유해란, 그랜트 손턴 인비테이셔널 첫날 공동 3위…선두와 1타 차",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261212074402N1L"
+        },
+        {
+          "title": "[그랜트 손튼] 세컨드 샷 하는 앨리슨 리",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3779810"
+        }
+      ]
+    },
+    {
+      "keyword": "손흥민",
+      "traffic": "5000+",
+      "started": "2026-12-11T23:10:00+00:00",
+      "news": [
+        {
+          "title": "손흥민과 울고 웃었던 요리스, 20년 선수생활 마침표",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261212050737cFw"
+        },
+        {
+          "title": "[오피셜] 결국 ‘공식발표’ 손흥민과 ‘11년 인연’ 마침표, 토트넘 레전드 GK 요리스, LAFC에서 현역 은...",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612120332003"
+        },
+        {
+          "title": "도스 산토스 때문에 2년차 시즌 망한 손흥민, LAFC 새로 부임한 낭시 감독과 호흡은 어떨까?",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/10/202612101756777996O"
+        }
+      ]
+    },
+    {
+      "keyword": "옷",
+      "traffic": "200+",
+      "started": "2026-12-11T23:00:00+00:00",
+      "news": [
+        {
+          "title": "\"1600만원 샤넬 왜 사요\"…MZ 열광한 '10만원짜리 옷' [트렌드+]",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612101845g"
+        },
+        {
+          "title": "올겨울엔 멋 부리려면 코트보다 이런 패딩이에요!",
+          "source": "Vogue korea",
+          "url": "https://www.vogue.co.kr/2026/12/08/%EC%98%AC%EA%B2%A8%EC%9A%B8%EC%97%94-%EB%A9%8B-%EB%B6%80%EB%A6%AC%EB%A0%A4%EB%A9%B4-%EC%BD%94%ED%8A%B8%EB%B3%B4%EB%8B%A4-%EC%9D%B4%EB%9F%B0-%ED%8C%A8%EB%94%A9%EC%9D%B4%EC%97%90%EC%9A%94/"
+        },
+        {
+          "title": "단독) 30만원 이하부터 250만원 이상까지…겨울 패딩에 등장한 브랜드 계급도",
+          "source": "한국미디어일보",
+          "url": "https://www.koreamedia.net/news/view.asp?idx=24449&msection=4&ssection=141"
+        }
+      ]
+    },
+    {
+      "keyword": "이소희",
+      "traffic": "500+",
+      "started": "2026-12-11T22:50:00+00:00",
+      "news": [
+        {
+          "title": "이소희 백하나에게 달려와 덜컥 안긴 상대 팀…웃음바다 된 믹스트존 현장?",
           "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8736027"
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737044"
         },
         {
-          "title": "강원 산간에 80㎝ 폭설...설경 속 주민들 피해 걱정",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_ln/0115_202612102244200966"
-        }
-      ]
-    },
-    {
-      "keyword": "코요태",
-      "traffic": "1000+",
-      "started": "2026-12-10T22:50:00+00:00",
-      "news": [
-        {
-          "title": "코요태 신지, 지간신경종 치료 근황…“어릴 때 건강 관리 잘해야”",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_sn/0117_202612101545486206"
-        },
-        {
-          "title": "지간신경종 앓는 신지, 팔목에 시퍼런 멍…링거까지",
+          "title": "배드민턴 백하나-이소희, 왕중왕전 준결승 진출…3연패 도전 계속",
           "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261210_0003903269"
+          "url": "https://www.newsis.com/view/NISX20261212_0003906234"
         },
         {
-          "title": "'지간신경종 투병' 신지, 링거로 손목 멍들었다더니…사진 속 화사한 여신 미모 '눈길'",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/11/GA4GMYTGG5RGGOJYGA3DONBTMQ/"
+          "title": "'세계 1위' 서승재·김원호, 월드투어 파이널스 3연승으로 준결승행",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/sports/article/6872713_36946.html"
         }
       ]
     },
     {
-      "keyword": "삼성 갤럭시 z 시리즈",
+      "keyword": "충주시",
       "traffic": "100+",
-      "started": "2026-12-10T22:50:00+00:00",
+      "started": "2026-12-11T22:50:00+00:00",
+      "news": []
+    },
+    {
+      "keyword": "vix",
+      "traffic": "500+",
+      "started": "2026-12-11T22:40:00+00:00",
       "news": [
         {
-          "title": "갤 폴드8, 아이폰 듀오와 대결서 완승",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Economy/article/all/20261210/135179772/2"
+          "title": "VIX Rises to 21.65... Market Focuses on Volatility Amid AI Trading Reversal",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/editions/english/post/1158161"
         },
         {
-          "title": "아이폰 이용자도 “갤폴드8이 더 낫다”···소비자 평가서 ‘아이폰 듀오’ 재친 ‘갤럭시 Z폴드8’",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612101548001"
+          "title": "‘Fear Gauge’ Spikes as Markets Test Correction Levels",
+          "source": "Barron's",
+          "url": "https://www.barrons.com/livecoverage/stock-market-news-today-121126/card/wall-street-selloff-stokes-fear-gauge-spike-as-markets-test-correction-levels-LqmgqBtfVMSV1xWiHI5A"
         },
         {
-          "title": "삼성 갤럭시Z폴드8, 소비자 평가 12개 항목서 아이폰 듀오 앞서",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261210000444"
+          "title": "Market's selloff has investors more scared than they've been in three weeks, according to 'fear gauge'",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-investors-digest-fed-hawkish-outlook-cpi-costco/card/market-s-selloff-has-investors-more-scared-than-they-ve-been-in-three-weeks-according-to-fear-gauge--tJeCuYLJhVCcwUnaRTvO"
         }
       ]
     },
     {
-      "keyword": "철도",
+      "keyword": "나스닥 100",
+      "traffic": "200+",
+      "started": "2026-12-11T22:40:00+00:00",
+      "news": [
+        {
+          "title": "앤트로픽 나스닥100 입성…'25% 집중 투자' 국내 ETF 주목",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/stock/2026/12/11/2026121111064045159"
+        },
+        {
+          "title": "Anthropic, 12일 오전 Russell 지수 편입…패시브 매수 기대",
+          "source": "Investing.com 한국어",
+          "url": "https://kr.investing.com/news/stock-market-news/article-2207983"
+        },
+        {
+          "title": "미국 5개주, 앤트로픽 지수편입 연기요청…“변동성 커 연기금 위험”",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20124952"
+        }
+      ]
+    },
+    {
+      "keyword": "압구정 현대아파트",
       "traffic": "1000+",
-      "started": "2026-12-10T22:40:00+00:00",
+      "started": "2026-12-11T22:30:00+00:00",
       "news": [
         {
-          "title": "양산~부산 이동 편해진다…도시철도 양산선 31일 개통",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612110846001"
+          "title": "60억 갔던 압구정 현대가 38억…‘급급매’ 속출 중인 강남3구",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11638170"
         },
         {
-          "title": "부산 노포∼양산 북정 25분 주파…도시철도 양산선 31일 개통",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261211019100051"
+          "title": "“서울 아파트값 하락 전환은 일시 조정… 상승 사이클은 이제 절반 도달”",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261212/135187887/1"
         },
         {
-          "title": "부산시 도시철도 양산선 31일 개통…15년의 노력 결실",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261211000032"
-        }
-      ]
-    },
-    {
-      "keyword": "백화점",
-      "traffic": "100+",
-      "started": "2026-12-10T22:40:00+00:00",
-      "news": [
-        {
-          "title": "롯데백화점, 오프프라이스 '마크오프' 론칭…의왕 아울렛에 첫 매장",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261210000154"
-        },
-        {
-          "title": "이월·재고 상품이 주력 상품으로…유통업계 ‘오프프라이스’ 승부수",
-          "source": "에너지경제신문",
-          "url": "https://m.ekn.kr/view.php?key=20261210020201445"
-        },
-        {
-          "title": "명품부터 빈티지까지 최대 90% 할인…롯데百, ‘마크오프’ 첫선",
-          "source": "지디넷코리아",
-          "url": "https://zdnet.co.kr/view/?no=20261210134218"
-        }
-      ]
-    },
-    {
-      "keyword": "europa league",
-      "traffic": "100+",
-      "started": "2026-12-10T22:30:00+00:00",
-      "news": [
-        {
-          "title": "Celtic's Yang Hyun-jun Scores 3rd Goal of Season and Wins Decisive Penalty in Europa League Comeback Win",
-          "source": "news.sbs.co.kr",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008888031"
-        },
-        {
-          "title": "Yang Hyun-jun scores and wins penalty as Celtic claim third straight Europa League win",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/en/en-sports/2026/12/11/JAL7EH47C5FVLASC2H3DDDYSUE/"
-        },
-        {
-          "title": "Omonia Nicosia 2-3 Celtic - Europa League - Kasper Hogh ends goal drought with winner - report, reaction & stats",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/c9p83rpmn50et"
+          "title": "이제 집 살 타이밍 시작? 2주 연속 하락한 서울 아파트값",
+          "source": "네이버페이 머니스토리",
+          "url": "https://story.pay.naver.com/content/4190_3_C1"
         }
       ]
     }
