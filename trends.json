@@ -1,224 +1,224 @@
 {
-  "updated": "2026-12-13T00:50:43.844964+00:00",
+  "updated": "2026-12-14T00:43:26.934566+00:00",
   "source": "Google Trends (KR)",
   "items": [
     {
-      "keyword": "불",
-      "traffic": "100+",
-      "started": "2026-12-12T23:40:00+00:00",
+      "keyword": "골드뱅킹",
+      "traffic": "200+",
+      "started": "2026-12-13T23:40:00+00:00",
       "news": [
         {
-          "title": "새벽 광주 고시원서 화재…15명 대피",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261213006800054"
+          "title": "“올 한해, 믿었던 금에 뒤통수 맞았습니다”…내년엔 반등 가능할까",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/stock/12233076"
         },
         {
-          "title": "광주 북구 고시원서 불…15명 대피·인명피해 없어",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261213082150b4E"
+          "title": "금값, 101만원→58만원 '뚝'…증권가 꼽은 '저점 시기'는",
+          "source": "마켓인",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01266086645678520"
         },
         {
-          "title": "광주 북구 고시원서 불…15명 대피·인명피해 없어",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261213_0003906563"
+          "title": "KRX 금값 11일 1g 15만 6,960원…세계금협회는 내년 금리 경로별로 나눠 전망",
+          "source": "제민일보",
+          "url": "http://www.jemin.com/news/articleView.html?idxno=851693"
         }
       ]
     },
     {
-      "keyword": "학교",
-      "traffic": "100+",
-      "started": "2026-12-12T23:40:00+00:00",
+      "keyword": "유담",
+      "traffic": "200+",
+      "started": "2026-12-13T23:40:00+00:00",
       "news": [
         {
-          "title": "인천 유네스코학교 교사들, 칼빈매니토바국제학교서 세계시민교육 사례 나눠",
+          "title": "\"유승민 딸, 인천대 임용 당시 부정청탁 확인\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10000280_37012.html"
+        },
+        {
+          "title": "감사원 “인천대 유담 교수 채용 과정서 공정성 훼손”",
           "source": "기호일보",
-          "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043876"
+          "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044017"
         },
         {
-          "title": "박상원, 우간다 초등학교 건립 지원…기업인들과 5억원 후원",
+          "title": "감사원 “유승민, 딸 교수 채용 과정서 청탁금지법 위반”",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612140810001"
+        }
+      ]
+    },
+    {
+      "keyword": "박기량",
+      "traffic": "2000+",
+      "started": "2026-12-13T23:30:00+00:00",
+      "news": [
+        {
+          "title": "SK ‘득점왕 출신’ 신인 고찬유 났다…선두 정관장 꺾고 2연승",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8737406"
+        },
+        {
+          "title": "'잠실 워니' SK 통산 최다 득점자 우뚝…SK, 선두 정관장 격파(종합)",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261211065100371"
+          "url": "https://www.yna.co.kr/view/AKR20261213038451007"
         },
         {
-          "title": "월드비전, 박상원 친선대사 등 5억 원 후원…우간다 학교 지원",
-          "source": "국제뉴스",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780329"
+          "title": "[사진]치어리더 박기량,'미소가 아름다워'",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/sports/sports_photo/2026/12/13/GMZDKOBRHA4WKOJWGRSDINZZGE/"
         }
       ]
     },
     {
-      "keyword": "김수민 아나운서",
+      "keyword": "수도권 광역급행철도",
       "traffic": "100+",
-      "started": "2026-12-12T23:40:00+00:00",
+      "started": "2026-12-13T23:30:00+00:00",
       "news": [
         {
-          "title": "김수민 전 아나, 고아성 “결혼이 목표인 사람 불편” 발언에 “결혼 시기·질투하는 친구도 많아” 반박",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612130051003"
+          "title": "중부권 동서횡단철도 국가계획안 반영 (이 와중에 탕정 84㎡ 8.50억 신고가, 아산 중위의 2.7배",
+          "source": "네이버 프리미엄콘텐츠",
+          "url": "https://contents.premium.naver.com/plaform/bg/contents/261213222614757lh"
         },
         {
-          "title": "고아성 \"배우 '쓴다'는 말에 긁혀, 우리가 이용당하는 사람이냐\"",
-          "source": "스포츠조선",
-          "url": "https://www.sportschosun.com/entertainment/2026-12-12/202612120100072390005586"
+          "title": "서산~울진 99분 단축…중부권 동서횡단철도 ‘7조3000억 사업’ 조기 착공 전략 나왔다",
+          "source": "녹색경제신문",
+          "url": "https://www.greened.kr/news/articleView.html?idxno=357290"
         },
         {
-          "title": "고아성 “결혼 목표면 친구 못 해” 소신에…‘24세 결혼’ 김수민 “왕따 기시감”",
-          "source": "스포츠서울",
-          "url": "https://www.sportsseoul.com/news/read/1656121"
-        }
-      ]
-    },
-    {
-      "keyword": "노화",
-      "traffic": "1000+",
-      "started": "2026-12-12T23:20:00+00:00",
-      "news": [
-        {
-          "title": "맛있어서 매일 아침 퍼먹었는데 “노화 느려져”…美 연구진이 발견한 뜻밖의 음식 [헬시타임]",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20125881"
-        },
-        {
-          "title": "같은 초가공식품인데… 요거트 먹으면 ‘느리게’ 늙고 소시지 먹으면 ‘빠르게’ 늙는다",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/It/article/all/20261211/135180005/2"
-        },
-        {
-          "title": "[건강포커스] “초가공 동물성 식품·가당 음료, 생물학적 노화 가속과 연관”",
-          "source": "미주한국일보",
-          "url": "https://www.koreatimes.com/article/11635085"
-        }
-      ]
-    },
-    {
-      "keyword": "태양의 후예",
-      "traffic": "100+",
-      "started": "2026-12-12T23:20:00+00:00",
-      "news": [
-        {
-          "title": "‘태양의 후예’ 샀던 중국판 넷플릭스의 추락[딥다이브]",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Economy/article/all/20261211/135187118/1"
-        },
-        {
-          "title": "‘미스터 션샤인’ 김은숙 작가, 청년의 꿈과 건강을 응원하다",
-          "source": "파이낸스뉴스 I 파이낸스뉴스TV",
-          "url": "https://www.fnnews1.com/news/articleView.html?idxno=109262"
-        },
-        {
-          "title": "태양의 후예, 미스트 션샤인, 김은숙 작가, 꿈수저장학금서 오라넥스 구강유산균’ 후원",
-          "source": "한경일보",
-          "url": "https://www.hkilbo.kr/news/articleView.html?idxno=153580"
-        }
-      ]
-    },
-    {
-      "keyword": "치어리더",
-      "traffic": "1000+",
-      "started": "2026-12-12T23:10:00+00:00",
-      "news": [
-        {
-          "title": "[AI프리뷰] 13일 KBL KCC-한국가스공사전, 연승 가스공사 KCC전 고비",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261212000069"
-        },
-        {
-          "title": "'겁 없는 신인' 이주영 돌풍…\"MVP 이정현 넘고 싶다\"",
-          "source": "SBS 뉴스",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889399"
-        },
-        {
-          "title": "[영상] 이 선수가 5순위?…눈부신 새내기 이주영",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8736484"
-        }
-      ]
-    },
-    {
-      "keyword": "백지영",
-      "traffic": "500+",
-      "started": "2026-12-12T23:10:00+00:00",
-      "news": [
-        {
-          "title": "정석원, 1년 기른 수염 싹 밀었는데…♥백지영 “다시 기르자”",
-          "source": "스포츠동아",
-          "url": "https://sports.donga.com/ent/article/all/20261212/135188167/1"
-        },
-        {
-          "title": "정석원, ♥백지영 달라진 모습에 서운함 토로 \"자신감 떨어지고 불편해\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/12/G5SDCY3FMFRDKNLBMQYTCNTCMY/"
-        },
-        {
-          "title": "백지영, ‘마약 논란’ ♥정석원 품더니..더 애틋해졌다 “마음 아프고 시린 날에도..”",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261212141439099"
-        }
-      ]
-    },
-    {
-      "keyword": "al-nassr vs al shabab fc standings",
-      "traffic": "100+",
-      "started": "2026-12-12T23:10:00+00:00",
-      "news": [
-        {
-          "title": "Rare scene and a sarcastic remark: Ronaldo collects special award in Al-Shabab derby",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en/news/rare-scene-and-a-sarcastic-remark-ronaldo-collects-special-award-in-al-shabab-derby/blt603f8e8902796bf2"
-        },
-        {
-          "title": "Saudi Pro League: Samu Costa sores the winning goal for Al-Nassr",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/videos/c6ly5lpkq581o"
-        },
-        {
-          "title": "Cristiano Ronaldo 11 goals from 1,000, but tensions flare with Ali Al-Bulaihi: their history",
-          "source": "شبكة تواصل الإخبارية",
-          "url": "https://twaslnews1.twaslnews.com/9413075/"
-        }
-      ]
-    },
-    {
-      "keyword": "홍주연",
-      "traffic": "200+",
-      "started": "2026-12-12T23:00:00+00:00",
-      "news": [
-        {
-          "title": "홍주연 아나운서 \"제주 출신이라는 자부심...편안한 아나운서로 기억되고파\"",
-          "source": "헤드라인제주",
-          "url": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603720"
-        },
-        {
-          "title": "대구가톨릭평화방송 오나경 아나운서, `2026 아나운서 대상` 라디오 진행상",
-          "source": "매일신문",
-          "url": "https://www.imaeil.com/page/view/2026121017145574485"
-        },
-        {
-          "title": "김보민 아나운서, ‘2026 한국아나운서대상’ 수상",
-          "source": "JTBC",
-          "url": "https://news.jtbc.co.kr/article/NB12331719"
-        }
-      ]
-    },
-    {
-      "keyword": "홍창기 보상 선수",
-      "traffic": "200+",
-      "started": "2026-12-12T23:00:00+00:00",
-      "news": [
-        {
-          "title": "선수 10명 몸값이 '817억'…프로야구 사상 첫 'FA 1000억 시대' 열리나",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/sports/baseball/6384519"
-        },
-        {
-          "title": "100억 톱타자 영입 460만 달러 외인 3총사 재계약, KIA 우승 후보 1순위일까",
+          "title": "'기흥~오산 분당선 연장' 5차 철도망 반영…與손명수 \"추진 박차\"",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/12/202612121029778374O"
+          "url": "https://www.mt.co.kr/politics/2026/12/13/2026121311402973159"
+        }
+      ]
+    },
+    {
+      "keyword": "변호사",
+      "traffic": "5000+",
+      "started": "2026-12-13T23:30:00+00:00",
+      "news": [
+        {
+          "title": "대법원장 탄핵, 여론은 이렇다",
+          "source": "법률신문",
+          "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231025"
         },
         {
-          "title": "[영상] 구자욱 308억·홍창기 100억 원…FA 시장 인플레이션?",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8736535"
+          "title": "'조희대 탄핵심판' 재판관 전체 회의...이 시각 헌법재판소 [현장영상+]",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0103_202612140847094080"
+        },
+        {
+          "title": "출근하는 김상환 헌재소장",
+          "source": "뉴시스",
+          "url": "https://mobile.newsis.com/photo/NISI20261214_0021567191"
+        }
+      ]
+    },
+    {
+      "keyword": "전원주",
+      "traffic": "1000+",
+      "started": "2026-12-13T23:20:00+00:00",
+      "news": [
+        {
+          "title": "\"돈밖에 모른다고 욕먹었는데\"...연예계 대표 '짠순이' 전원주의 파격 변신",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612111618086299"
+        },
+        {
+          "title": "'휘청' 부축받던 전원주 근황...\"펑펑 누리고 사셔라\" 누리꾼 응원",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/07/2026120714002011115"
+        },
+        {
+          "title": "“30년은 젊어 보이네” 전원주, 5개월만 유튜브 복귀…AI 아바타로 ‘제2의 전성기’ 선언",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612111625003"
+        }
+      ]
+    },
+    {
+      "keyword": "맥스 할로웨이",
+      "traffic": "500+",
+      "started": "2026-12-13T23:20:00+00:00",
+      "news": [
+        {
+          "title": "‘파격 결단’ 맥그리거 “다시 싸우자” 제안에도 거절…“타이틀전 뛰고 싶다” 할로웨이 공언",
+          "source": "일간스포츠",
+          "url": "https://isplus.com/article/view/isp202612130022"
+        },
+        {
+          "title": "UFC 335 올리베이라·로페스 BMF 타이틀전…티빙 13일 오전 8시 30분 편성",
+          "source": "제민일보",
+          "url": "http://www.jemin.com/news/articleView.html?idxno=851501"
+        },
+        {
+          "title": "페레이라, 파블로비치 제압…UFC 헤비급 첫 승 신고",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261213_0003906921"
+        }
+      ]
+    },
+    {
+      "keyword": "환율",
+      "traffic": "1000+",
+      "started": "2026-12-13T23:20:00+00:00",
+      "news": [
+        {
+          "title": "\"1500원 넘던 게 엊그제인데\"…환율 전망 '대반전' [노정동의 어쩌다 투자자]",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2026121144836"
+        },
+        {
+          "title": "NDF, 1,324.20/ 1,324.60원…2.10원↓(재송)",
+          "source": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449355"
+        },
+        {
+          "title": "달러 강세에도 원화는 왜 강세인가…반도체 수출의 힘",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261212046500002"
+        }
+      ]
+    },
+    {
+      "keyword": "리 메이저스",
+      "traffic": "200+",
+      "started": "2026-12-13T23:10:00+00:00",
+      "news": [
+        {
+          "title": "'600만불의 사나이' 리 메이저스 별세…韓안방극장 평정한 액션스타",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261214001100075"
+        },
+        {
+          "title": "‘600만불의 사나이’ 리 메이저스 별세···한국 안방극장서 선풍적 인기",
+          "source": "주간경향",
+          "url": "https://weekly.khan.co.kr/article/202612140859001"
+        },
+        {
+          "title": "'600만 불의 사나이' 미국 배우 리 메이저스 별세",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0104_202612140202401345"
+        }
+      ]
+    },
+    {
+      "keyword": "가덕도신공항",
+      "traffic": "200+",
+      "started": "2026-12-13T23:10:00+00:00",
+      "news": [
+        {
+          "title": "가덕신공항 제2활주로·노선, 수도권이 관여? 독립성 근거 둬야",
+          "source": "국제신문",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261214.22002004256"
+        },
+        {
+          "title": "[전문가 기고] 가덕도 신공항, 정치적 명분 넘어 경제성 따져야",
+          "source": "아주경제",
+          "url": "https://www.ajunews.com/view/20261213094503045"
+        },
+        {
+          "title": "김해공항 슬롯 188회 늘려도 증편은 고작 10%",
+          "source": "부산일보",
+          "url": "https://mobile.busan.com/view/busan/view.php?code=2026120918374482246"
         }
       ]
     }
