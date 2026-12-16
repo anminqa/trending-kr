@@ -1,224 +1,192 @@
 {
-  "updated": "2026-12-15T00:51:11.690669+00:00",
+  "updated": "2026-12-16T00:41:39.896695+00:00",
   "source": "Google Trends (KR)",
   "items": [
     {
-      "keyword": "트레이드",
-      "traffic": "1000+",
-      "started": "2026-12-14T23:40:00+00:00",
-      "news": [
-        {
-          "title": "'충격' 샌프란시스코 이정후, 결국 트레이드 후보로 떠올랐다... \"가능성 매우 높아보여, 다른 팀서 가치 더 클 것\"",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/15/2026121507135432395"
-        },
-        {
-          "title": "'대충격' 이정후, 터질 것이 터졌다!…美 유력지 '2027시즌 SF 개막 로스터' 예상서 제외→진짜 트레이드? \"LEE 다른 팀에서 훨씬 큰 가치\"",
-          "source": "www.xportsnews.com",
-          "url": "https://www.xportsnews.com/article/2229017"
-        },
-        {
-          "title": "선구안 개선·초반 활약 필요…과제 안은 빅리거들",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261207235205RbV"
-        }
-      ]
-    },
-    {
-      "keyword": "청담동",
-      "traffic": "200+",
-      "started": "2026-12-14T23:40:00+00:00",
-      "news": [
-        {
-          "title": "[단독] 아파트 지상 출입 막고 \"손수레 써\"…택배기사들 ‘분통’",
-          "source": "JTBC",
-          "url": "https://news.jtbc.co.kr/article/NB12332955"
-        },
-        {
-          "title": "배달 갑질 논란 청담동 아파트, 아예 ‘감시 초소’까지 설치",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Society/article/all/20261215/135200694/1"
-        },
-        {
-          "title": "'오토바이 출입 제한' 청담르엘, 정문에 경비 초소까지 세웠다 [어떻게 생각하세요]",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612150632140998"
-        }
-      ]
-    },
-    {
-      "keyword": "gc녹십자",
-      "traffic": "1000+",
-      "started": "2026-12-14T23:40:00+00:00",
-      "news": [
-        {
-          "title": "녹취 유출 당일, 대표 직무정지…GC녹십자 조직문화·내부관리 ’시험대’ By FinancialPost",
-          "source": "Investing.com 한국어",
-          "url": "https://kr.investing.com/news/stock-market-news/article-2209604"
-        },
-        {
-          "title": "GC녹십자 계열사 대표, 직원 폭언·욕설 논란",
-          "source": "연합인포맥스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449510"
-        },
-        {
-          "title": "직원에 “XXX” 등 상습 욕설·폭언 파문...GC녹십자엠에스 대표 직무정지",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261214580591"
-        }
-      ]
-    },
-    {
-      "keyword": "김종국",
-      "traffic": "100+",
-      "started": "2026-12-14T23:30:00+00:00",
-      "news": [
-        {
-          "title": "62억 집도 현금으로 산 김종국 “9살 연하 아내에 재산 공개”",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/broadcasting-service/12233534"
-        },
-        {
-          "title": "김종국, 결혼 후에 이 정도까지 달라졌다고? \"재산 오픈했다…은행 앱도 사용 시작\" (옥문아)",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/tv/2026/12/14/MFSTIYRZMUZTAZRXGFRDQY3DHA/"
-        },
-        {
-          "title": "\"물티슈 아껴 62억 현금 플렉스\"…김종국 신혼집 '논현동 아펠바움'",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261211_0003905353"
-        }
-      ]
-    },
-    {
-      "keyword": "굿파트너",
-      "traffic": "2000+",
-      "started": "2026-12-14T23:20:00+00:00",
-      "news": [
-        {
-          "title": "[MY PICK] 장나라의 MY PICK☆",
-          "source": "씨네21",
-          "url": "https://cine21.com/news/view/?mag_id=111475"
-        },
-        {
-          "title": "굿파트너2 : 지승현, 유나의 ‘아빠 실격’이라는 단호한 문자 내용에 충격과 함께 무너지는 마음",
-          "source": "programs.sbs.co.kr",
-          "url": "https://programs.sbs.co.kr/drama/goodpartner2/clip/88592/OC484966244?div=dramasectionmain_clip"
-        },
-        {
-          "title": "오해 오열까지…'굿파트너2' 이도윤이 이끈 '반전 서사'",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261214000008"
-        }
-      ]
-    },
-    {
-      "keyword": "해병대",
+      "keyword": "규제",
       "traffic": "500+",
-      "started": "2026-12-14T22:50:00+00:00",
+      "started": "2026-12-15T23:30:00+00:00",
       "news": [
         {
-          "title": "타타대우모빌리티, 백령도 찾아 해병대 군용차량 무상정비",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612150931127964"
+          "title": "G20 막판까지 '분열' 얼룩‥잠시 뒤 미중 정상회담",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10000863_37012.html"
         },
         {
-          "title": "타타대우모빌리티, 백령도서 해병대 군용 차량 정비 지원…“해병대원 헌신에 감사”",
-          "source": "헤럴드경제",
-          "url": "https://mbiz.heraldcorp.com/article/10969475"
-        },
-        {
-          "title": "[SW포커스] 허인서 성장 이끈 ‘선배의 힘’… FA 최재훈이 그려갈 다음 챕터는",
-          "source": "스포츠월드",
-          "url": "https://www.sportsworldi.com/newsView/20261213504425"
-        }
-      ]
-    },
-    {
-      "keyword": "고용노동부",
-      "traffic": "100+",
-      "started": "2026-12-14T22:50:00+00:00",
-      "news": [
-        {
-          "title": "K-뉴딜 아카데미, 직접 다녀보니 어땠을까? - 영상 | 멀티미디어",
-          "source": "대한민국 정책브리핑",
-          "url": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148977880"
-        },
-        {
-          "title": "노동부, 취업지원 '청년 플레이그라운드' 운영기관 모집",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1216688"
-        },
-        {
-          "title": "정부 직무훈련 받고도 취업 실패한 청년…6개월 추가지원",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261214_0003907619"
-        }
-      ]
-    },
-    {
-      "keyword": "표절",
-      "traffic": "500+",
-      "started": "2026-12-14T22:40:00+00:00",
-      "news": [
-        {
-          "title": "'하얀겨울' 이민규, 표절논란에 활동중단까지..알고보니 '피해자' 였다 ('물어보살')",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/14/MQ3TANDGGM4GKOLDGVQTGNJRME/"
-        },
-        {
-          "title": "부산 식당 일하던 ‘하얀 겨울’ 이민규…30억 손실 딛고 한일 신곡 도전",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/entertain/12233966"
-        },
-        {
-          "title": "사업 실패로 무려 '-30억' 손해..이민규 \"하얀겨울 이후, 가수재기 원해\" ('물어보살')",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261214042846365"
-        }
-      ]
-    },
-    {
-      "keyword": "법원행정처",
-      "traffic": "200+",
-      "started": "2026-12-14T22:40:00+00:00",
-      "news": [
-        {
-          "title": "[속보] 헌재 \"조희대 탄핵심판 수명재판관에 정형식·정계선\"",
+          "title": "시진핑 \"AI, 부유국 전유물 돼선 안돼…美와 AI 대화채널 구축\"(종합)",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261214161800004"
+          "url": "https://www.yna.co.kr/view/AKR20261216006951071"
         },
         {
-          "title": "소년범 기준 낮춘 정부…보호시설 태부족",
-          "source": "인천일보",
-          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339362"
-        },
-        {
-          "title": "미스터 달팽이(이공명)",
-          "source": "경인일보",
-          "url": "https://www.kyeongin.com/article/1776684"
-        }
-      ]
-    },
-    {
-      "keyword": "대한항공",
-      "traffic": "1000+",
-      "started": "2026-12-14T22:30:00+00:00",
-      "news": [
-        {
-          "title": "대한항공, 대한민국 착한 기부대상 대통령 표창",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261215036300003"
-        },
-        {
-          "title": "대한항공, ‘2026 대한민국 착한 기부대상’ 대통령 표창…“나눔·기부 통한 사회적 책임 실천”",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Economy/article/all/20261215/135201455/1"
-        },
-        {
-          "title": "‘대한민국 착한 기부대상’에 가수 이적 등 선정",
+          "title": "미, G20 ‘도럴 선언’ 공개···사상 처음 사라진 기후변화, 브라질은 서명 거부",
           "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612142019005"
+          "url": "https://www.khan.co.kr/article/202612160621001"
+        }
+      ]
+    },
+    {
+      "keyword": "네이버 버드",
+      "traffic": "100+",
+      "started": "2026-12-15T23:30:00+00:00",
+      "news": [
+        {
+          "title": "카카오페이, 메타 ‘뮤즈’ 韓 결제 파트너로 낙점",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/stock/finance/2026/12/15/YCUYKBB2NNCEVPMQNYMDWCNGYI/"
+        },
+        {
+          "title": "검색부터 예약·구매까지…네이버, AI에이전트 '버드' 공식 출시",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261216034900017"
+        },
+        {
+          "title": "메타 뮤즈 상륙에도 피클 질주…나흘간 이용자 더 늘었다",
+          "source": "지디넷코리아",
+          "url": "https://zdnet.co.kr/view/?no=20261214153550"
+        }
+      ]
+    },
+    {
+      "keyword": "대한민국의 전시작전권 전환",
+      "traffic": "200+",
+      "started": "2026-12-15T23:20:00+00:00",
+      "news": []
+    },
+    {
+      "keyword": "박기량",
+      "traffic": "200+",
+      "started": "2026-12-15T23:20:00+00:00",
+      "news": [
+        {
+          "title": "[사진]문경은 감독, '엄지척'",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/sports/sports_photo/2026/12/15/GE3DKN3FMMZDOMZYMVRWINZRGY/"
+        },
+        {
+          "title": "[사진]안영준, '김선형 고생했어요'",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/15/202612152107774409O"
+        },
+        {
+          "title": "[사진]포터, '정창영 머리에 공'",
+          "source": "OSEN",
+          "url": "http://www.osen.co.kr/article/G1112923757"
+        }
+      ]
+    },
+    {
+      "keyword": "재벌",
+      "traffic": "100+",
+      "started": "2026-12-15T23:10:00+00:00",
+      "news": [
+        {
+          "title": "이재용 자녀 이원주, 삼성 아닌 구글 택했다…美 본사 입사",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20125879"
+        },
+        {
+          "title": "[분석] 이재용·최태원·정의선·구광모 4대 그룹 병역 계보… 2·3세와 확 달라진 4세의 선택 '면제 오명 벗는 재벌가'",
+          "source": "녹색경제신문",
+          "url": "https://www.greened.kr/news/articleView.html?idxno=357455"
+        },
+        {
+          "title": "삼성 장녀 구글행·SK 차녀 창업… 대기업 3·4세 '경영 수업 공식'이 바뀐다",
+          "source": "글로벌이코노믹",
+          "url": "https://www.g-enews.com/article/World/2026/12/202612151342066795fbbec65dfb_1"
+        }
+      ]
+    },
+    {
+      "keyword": "cgv",
+      "traffic": "500+",
+      "started": "2026-12-15T23:10:00+00:00",
+      "news": []
+    },
+    {
+      "keyword": "김준호",
+      "traffic": "1000+",
+      "started": "2026-12-15T22:50:00+00:00",
+      "news": [
+        {
+          "title": "김준호, 子 출산 앞두고 큰일 날 뻔..“조카들 놀아주다 머리로 넘어져” (기유TV)",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/15/ME4GCNJRGAYDGNTBMQZGMNDDGU/"
+        },
+        {
+          "title": "김준호♥김지민, 출산 두 달 앞두고 친정 KBS 나들이…김종국에 ‘임신 꿀팁’ 전수",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20126920"
+        },
+        {
+          "title": "김준호, 내기 골프 논란→‘1박 2일’ 하차 7년 만에 ‘깜짝’ (옥문아)",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/ent/article/all/20261215/135204032/1"
+        }
+      ]
+    },
+    {
+      "keyword": "정성호",
+      "traffic": "200+",
+      "started": "2026-12-15T22:50:00+00:00",
+      "news": [
+        {
+          "title": "경기도 내년 장기요양비 부담 1조원 전망…추미애 \"국비 투입을\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261215165900061"
+        },
+        {
+          "title": "경기도 열린도지사실",
+          "source": "경기도청",
+          "url": "https://www.gg.go.kr/governor/user/governor/TB00000026/BR00000125?currentPage=1"
+        },
+        {
+          "title": "국가는 급여 기준 정하고 지자체는 비용 부담…장기요양급여 제도 개선 촉구",
+          "source": "경기일보",
+          "url": "https://www.kyeonggi.com/article/20261215580567"
+        }
+      ]
+    },
+    {
+      "keyword": "정수빈",
+      "traffic": "100+",
+      "started": "2026-12-15T22:40:00+00:00",
+      "news": [
+        {
+          "title": "18년 원클럽맨에게 들이댄 '가두리 시장 논리'…두산, 페어플레이어 정수빈에 그러면 안 된다",
+          "source": "마니아타임즈",
+          "url": "https://www.maniareport.com/view.php?ud=20261215080034577691b55a0d56_19"
+        },
+        {
+          "title": "정수빈vs박민우, 흑백 하트 격돌",
+          "source": "스타뉴스",
+          "url": "https://www.starnewskorea.com/media/shorts/25248"
+        },
+        {
+          "title": "[사진]한화 허인서, '신인으로 포수 골든글러브 수상의 기쁨'",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/sports_photo/2026/12/08/MZSDSMLCGI4GGZJWGEZTSYJUGA/"
+        }
+      ]
+    },
+    {
+      "keyword": "vix",
+      "traffic": "200+",
+      "started": "2026-12-15T22:40:00+00:00",
+      "news": [
+        {
+          "title": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html"
+        },
+        {
+          "title": "Buyer Spends More Than $220,000 on 'Armageddon' VIX Calls on Quiet Friday",
+          "source": "TradingView",
+          "url": "https://www.tradingview.com/news/binance_news:413cf69db094b:0-buyer-spends-more-than-220-000-on-armageddon-vix-calls-on-quiet-friday/"
+        },
+        {
+          "title": "The 'VIX' just did something it hasn't done in 40 years",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html"
         }
       ]
     }
