@@ -1,192 +1,203 @@
 {
-  "updated": "2026-12-16T00:41:39.896695+00:00",
+  "updated": "2026-12-17T00:11:45.142104+00:00",
   "source": "Google Trends (KR)",
   "items": [
     {
-      "keyword": "규제",
-      "traffic": "500+",
-      "started": "2026-12-15T23:30:00+00:00",
-      "news": [
-        {
-          "title": "G20 막판까지 '분열' 얼룩‥잠시 뒤 미중 정상회담",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10000863_37012.html"
-        },
-        {
-          "title": "시진핑 \"AI, 부유국 전유물 돼선 안돼…美와 AI 대화채널 구축\"(종합)",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261216006951071"
-        },
-        {
-          "title": "미, G20 ‘도럴 선언’ 공개···사상 처음 사라진 기후변화, 브라질은 서명 거부",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612160621001"
-        }
-      ]
-    },
-    {
-      "keyword": "네이버 버드",
+      "keyword": "스페이스 엑스 스타링크",
       "traffic": "100+",
-      "started": "2026-12-15T23:30:00+00:00",
+      "started": "2026-12-16T23:00:00+00:00",
       "news": [
         {
-          "title": "카카오페이, 메타 ‘뮤즈’ 韓 결제 파트너로 낙점",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/stock/finance/2026/12/15/YCUYKBB2NNCEVPMQNYMDWCNGYI/"
+          "title": "스페이스X, 스타링크 위성 1000기 궤도서 내린다…이유는?",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/It/article/all/20261216/135211082/2"
         },
         {
-          "title": "검색부터 예약·구매까지…네이버, AI에이전트 '버드' 공식 출시",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261216034900017"
-        },
-        {
-          "title": "메타 뮤즈 상륙에도 피클 질주…나흘간 이용자 더 늘었다",
+          "title": "스페이스X, 스타링크 위성 1000기 궤도서 내린다…왜? [우주로 간다]",
           "source": "지디넷코리아",
-          "url": "https://zdnet.co.kr/view/?no=20261214153550"
+          "url": "https://zdnet.co.kr/view/?no=20261215153758"
         }
       ]
     },
     {
-      "keyword": "대한민국의 전시작전권 전환",
-      "traffic": "200+",
-      "started": "2026-12-15T23:20:00+00:00",
-      "news": []
-    },
-    {
-      "keyword": "박기량",
-      "traffic": "200+",
-      "started": "2026-12-15T23:20:00+00:00",
+      "keyword": "제32보병사단",
+      "traffic": "100+",
+      "started": "2026-12-16T23:00:00+00:00",
       "news": [
         {
-          "title": "[사진]문경은 감독, '엄지척'",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/sports/sports_photo/2026/12/15/GE3DKN3FMMZDOMZYMVRWINZRGY/"
+          "title": "참군인 대상 陸32사 김유빈 군무원…훈련중 부상전우 돕다 큰 부상",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261216_0003911762"
         },
         {
-          "title": "[사진]안영준, '김선형 고생했어요'",
+          "title": "32사단 김유빈 주무관 참군인 대상 포상금 전액 기탁 '잔잔한 감동'",
+          "source": "프레시안",
+          "url": "https://www.pressian.com/pages/articles/2026121614432103490"
+        },
+        {
+          "title": "전우 돕다 다친 해병대 부사관, 이번엔 '참군인 대상' 포상금 전액 쾌척",
+          "source": "중도일보",
+          "url": "https://m.joongdo.co.kr/view.php?key=20261216010005863"
+        }
+      ]
+    },
+    {
+      "keyword": "이혼",
+      "traffic": "100+",
+      "started": "2026-12-16T22:50:00+00:00",
+      "news": [
+        {
+          "title": "'지연과 이혼' 황재균, 2년 만의 핑크빛?",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261217_0003912292"
+        },
+        {
+          "title": "황재균, 체지방 3.9%까지 뺐다가…\"보디프로필 절대 반대, 몸 이상해졌다\" ('라스')",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/MM2DQZRSMNSDIYJQMJQTSOBZMY/"
+        },
+        {
+          "title": "'라디오스타' 황재균, 류현진·배지현 부부싸움 끼어든 사연",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/15/202612152107774409O"
-        },
-        {
-          "title": "[사진]포터, '정창영 머리에 공'",
-          "source": "OSEN",
-          "url": "http://www.osen.co.kr/article/G1112923757"
+          "url": "https://www.mt.co.kr/entertainment/2026/12/16/2026121620007248922"
         }
       ]
     },
     {
-      "keyword": "재벌",
+      "keyword": "lng선",
       "traffic": "100+",
-      "started": "2026-12-15T23:10:00+00:00",
+      "started": "2026-12-16T22:50:00+00:00",
       "news": [
         {
-          "title": "이재용 자녀 이원주, 삼성 아닌 구글 택했다…美 본사 입사",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20125879"
+          "title": "한화오션, 중형 가스운반선 시장 22년 만에 재진입",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740896&ref=A"
         },
         {
-          "title": "[분석] 이재용·최태원·정의선·구광모 4대 그룹 병역 계보… 2·3세와 확 달라진 4세의 선택 '면제 오명 벗는 재벌가'",
-          "source": "녹색경제신문",
-          "url": "https://www.greened.kr/news/articleView.html?idxno=357455"
+          "title": "“한화오션, LNG선 수주 잭팟…실적 개선·가격 협상력 ‘두 토끼’”",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1218050"
         },
         {
-          "title": "삼성 장녀 구글행·SK 차녀 창업… 대기업 3·4세 '경영 수업 공식'이 바뀐다",
-          "source": "글로벌이코노믹",
-          "url": "https://www.g-enews.com/article/World/2026/12/202612151342066795fbbec65dfb_1"
+          "title": "LNG선 초호황에 … 韓 기술 눈독들이는 美·日",
+          "source": "뉴데일리 경제",
+          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650135.html"
         }
       ]
     },
     {
-      "keyword": "cgv",
-      "traffic": "500+",
-      "started": "2026-12-15T23:10:00+00:00",
+      "keyword": "이현중",
+      "traffic": "100+",
+      "started": "2026-12-16T22:50:00+00:00",
+      "news": [
+        {
+          "title": "이현중, NBA 향한 진짜 오디션 시작",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612162033015"
+        },
+        {
+          "title": "日도 감탄한 이현중의 한 마디 \"모든 일에는 이유가 있다\"→단단한 멘탈 집중 조명",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/17/2026121621114876854"
+        },
+        {
+          "title": "[스포츠 영상] 오늘도 13득점‥이현중 '쇼케이스 기대하세요'",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001126_37004.html"
+        }
+      ]
+    },
+    {
+      "keyword": "수성구",
+      "traffic": "200+",
+      "started": "2026-12-16T22:40:00+00:00",
+      "news": [
+        {
+          "title": "대구 수성구 군부대 후적지 79만평 대변신…의료·교육·복합타운 조성 추진",
+          "source": "아이뉴스24",
+          "url": "http://www.inews24.com/view/2038199"
+        },
+        {
+          "title": "대구시의회까지 가세…대구 군부대 이전·후적지 개발 속도전",
+          "source": "쿠키뉴스",
+          "url": "https://www.kukinews.com/article/view/kuk202612160216"
+        },
+        {
+          "title": "김태우 대구시의원. 군부대 이전·후적지 활용 방안 모색",
+          "source": "데일리대구경북뉴스",
+          "url": "https://www.dailydgnews.com/news/article.html?no=272706"
+        }
+      ]
+    },
+    {
+      "keyword": "비용",
+      "traffic": "100+",
+      "started": "2026-12-16T22:40:00+00:00",
       "news": []
     },
     {
-      "keyword": "김준호",
-      "traffic": "1000+",
-      "started": "2026-12-15T22:50:00+00:00",
-      "news": [
-        {
-          "title": "김준호, 子 출산 앞두고 큰일 날 뻔..“조카들 놀아주다 머리로 넘어져” (기유TV)",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/15/ME4GCNJRGAYDGNTBMQZGMNDDGU/"
-        },
-        {
-          "title": "김준호♥김지민, 출산 두 달 앞두고 친정 KBS 나들이…김종국에 ‘임신 꿀팁’ 전수",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20126920"
-        },
-        {
-          "title": "김준호, 내기 골프 논란→‘1박 2일’ 하차 7년 만에 ‘깜짝’ (옥문아)",
-          "source": "스포츠동아",
-          "url": "https://sports.donga.com/ent/article/all/20261215/135204032/1"
-        }
-      ]
-    },
-    {
-      "keyword": "정성호",
-      "traffic": "200+",
-      "started": "2026-12-15T22:50:00+00:00",
-      "news": [
-        {
-          "title": "경기도 내년 장기요양비 부담 1조원 전망…추미애 \"국비 투입을\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261215165900061"
-        },
-        {
-          "title": "경기도 열린도지사실",
-          "source": "경기도청",
-          "url": "https://www.gg.go.kr/governor/user/governor/TB00000026/BR00000125?currentPage=1"
-        },
-        {
-          "title": "국가는 급여 기준 정하고 지자체는 비용 부담…장기요양급여 제도 개선 촉구",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261215580567"
-        }
-      ]
-    },
-    {
-      "keyword": "정수빈",
+      "keyword": "제야의 종",
       "traffic": "100+",
-      "started": "2026-12-15T22:40:00+00:00",
+      "started": "2026-12-16T22:40:00+00:00",
       "news": [
         {
-          "title": "18년 원클럽맨에게 들이댄 '가두리 시장 논리'…두산, 페어플레이어 정수빈에 그러면 안 된다",
-          "source": "마니아타임즈",
-          "url": "https://www.maniareport.com/view.php?ud=20261215080034577691b55a0d56_19"
+          "title": "양산시, ‘제야의 종’ 올해부터 안 울린다",
+          "source": "부산일보",
+          "url": "https://www.busan.com/view/busan/view.php?code=2026121610062382140"
         },
         {
-          "title": "정수빈vs박민우, 흑백 하트 격돌",
-          "source": "스타뉴스",
-          "url": "https://www.starnewskorea.com/media/shorts/25248"
+          "title": "천성산 해맞이공원 갈등, 새해 행사로 번져",
+          "source": "양산신문",
+          "url": "https://www.yangsanilbo.com/news/articleView.html?idxno=129493"
         },
         {
-          "title": "[사진]한화 허인서, '신인으로 포수 골든글러브 수상의 기쁨'",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/sports_photo/2026/12/08/MZSDSMLCGI4GGZJWGEZTSYJUGA/"
+          "title": "익산시, 31일 문화예술의 거리서 '제야의 종 타종행사'",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261216160600055"
         }
       ]
     },
     {
-      "keyword": "vix",
-      "traffic": "200+",
-      "started": "2026-12-15T22:40:00+00:00",
+      "keyword": "고소영",
+      "traffic": "1000+",
+      "started": "2026-12-16T22:30:00+00:00",
       "news": [
         {
-          "title": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html"
+          "title": "고소영, 뺑소니 피해 고백 “꽝 하더니 기억 안 나”",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Entertainment/article/all/20261216/135207919/1"
         },
         {
-          "title": "Buyer Spends More Than $220,000 on 'Armageddon' VIX Calls on Quiet Friday",
-          "source": "TradingView",
-          "url": "https://www.tradingview.com/news/binance_news:413cf69db094b:0-buyer-spends-more-than-220-000-on-armageddon-vix-calls-on-quiet-friday/"
+          "title": "'억대 광고퀸' 고소영, 알고보니 '뺑소니' 피해자였다..아찔한 사고 고백 [핫피플]",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/16/GFSTOZDFHA3DMMLDMU3DGMLEMM/"
         },
         {
-          "title": "The 'VIX' just did something it hasn't done in 40 years",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html"
+          "title": "고소영 \"직접 운전해 스케줄 다녀…매니저 기다리게 하는 게 미안해\"",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/entertain/celebrity-topic/6389326"
+        }
+      ]
+    },
+    {
+      "keyword": "카를로스 알카라스",
+      "traffic": "200+",
+      "started": "2026-12-16T22:30:00+00:00",
+      "news": [
+        {
+          "title": "“시너보다 알카라스와 경기하는 게 낫다”…홀거 루네 “알카라스 백핸드 높은 쪽이 공략 포인트”",
+          "source": "테니스코리아",
+          "url": "https://www.tennis.co.kr/news/articleView.html?idxno=54491"
+        },
+        {
+          "title": "알카라스·시너, 부상에 750만 달러 보너스 놓쳤다",
+          "source": "테니스코리아",
+          "url": "https://www.tennis.co.kr/news/articleView.html?idxno=54502"
+        },
+        {
+          "title": "카를로스 알카라스의 역설",
+          "source": "Laodong.vn",
+          "url": "https://ko.laodong.vn/tennis/nghich-ly-cua-carlos-alcaraz-1817830.ldo"
         }
       ]
     }
