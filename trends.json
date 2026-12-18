@@ -1,203 +1,224 @@
 {
-  "updated": "2026-12-17T00:11:45.142104+00:00",
+  "updated": "2026-12-18T00:07:22.512244+00:00",
   "source": "Google Trends (KR)",
   "items": [
     {
-      "keyword": "스페이스 엑스 스타링크",
-      "traffic": "100+",
-      "started": "2026-12-16T23:00:00+00:00",
+      "keyword": "마이크론 테크놀로지",
+      "traffic": "2000+",
+      "started": "2026-12-17T23:00:00+00:00",
       "news": [
         {
-          "title": "스페이스X, 스타링크 위성 1000기 궤도서 내린다…이유는?",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/It/article/all/20261216/135211082/2"
+          "title": "700억달러 기대했는데…마이크론, 깜짝 실적에도 주가는 하락",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612187634i"
         },
         {
-          "title": "스페이스X, 스타링크 위성 1000기 궤도서 내린다…왜? [우주로 간다]",
-          "source": "지디넷코리아",
-          "url": "https://zdnet.co.kr/view/?no=20261215153758"
-        }
-      ]
-    },
-    {
-      "keyword": "제32보병사단",
-      "traffic": "100+",
-      "started": "2026-12-16T23:00:00+00:00",
-      "news": [
-        {
-          "title": "참군인 대상 陸32사 김유빈 군무원…훈련중 부상전우 돕다 큰 부상",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261216_0003911762"
-        },
-        {
-          "title": "32사단 김유빈 주무관 참군인 대상 포상금 전액 기탁 '잔잔한 감동'",
-          "source": "프레시안",
-          "url": "https://www.pressian.com/pages/articles/2026121614432103490"
-        },
-        {
-          "title": "전우 돕다 다친 해병대 부사관, 이번엔 '참군인 대상' 포상금 전액 쾌척",
-          "source": "중도일보",
-          "url": "https://m.joongdo.co.kr/view.php?key=20261216010005863"
-        }
-      ]
-    },
-    {
-      "keyword": "이혼",
-      "traffic": "100+",
-      "started": "2026-12-16T22:50:00+00:00",
-      "news": [
-        {
-          "title": "'지연과 이혼' 황재균, 2년 만의 핑크빛?",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261217_0003912292"
-        },
-        {
-          "title": "황재균, 체지방 3.9%까지 뺐다가…\"보디프로필 절대 반대, 몸 이상해졌다\" ('라스')",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/MM2DQZRSMNSDIYJQMJQTSOBZMY/"
-        },
-        {
-          "title": "'라디오스타' 황재균, 류현진·배지현 부부싸움 끼어든 사연",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/16/2026121620007248922"
-        }
-      ]
-    },
-    {
-      "keyword": "lng선",
-      "traffic": "100+",
-      "started": "2026-12-16T22:50:00+00:00",
-      "news": [
-        {
-          "title": "한화오션, 중형 가스운반선 시장 22년 만에 재진입",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740896&ref=A"
-        },
-        {
-          "title": "“한화오션, LNG선 수주 잭팟…실적 개선·가격 협상력 ‘두 토끼’”",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1218050"
-        },
-        {
-          "title": "LNG선 초호황에 … 韓 기술 눈독들이는 美·日",
-          "source": "뉴데일리 경제",
-          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650135.html"
-        }
-      ]
-    },
-    {
-      "keyword": "이현중",
-      "traffic": "100+",
-      "started": "2026-12-16T22:50:00+00:00",
-      "news": [
-        {
-          "title": "이현중, NBA 향한 진짜 오디션 시작",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612162033015"
-        },
-        {
-          "title": "日도 감탄한 이현중의 한 마디 \"모든 일에는 이유가 있다\"→단단한 멘탈 집중 조명",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/17/2026121621114876854"
-        },
-        {
-          "title": "[스포츠 영상] 오늘도 13득점‥이현중 '쇼케이스 기대하세요'",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001126_37004.html"
-        }
-      ]
-    },
-    {
-      "keyword": "수성구",
-      "traffic": "200+",
-      "started": "2026-12-16T22:40:00+00:00",
-      "news": [
-        {
-          "title": "대구 수성구 군부대 후적지 79만평 대변신…의료·교육·복합타운 조성 추진",
-          "source": "아이뉴스24",
-          "url": "http://www.inews24.com/view/2038199"
-        },
-        {
-          "title": "대구시의회까지 가세…대구 군부대 이전·후적지 개발 속도전",
-          "source": "쿠키뉴스",
-          "url": "https://www.kukinews.com/article/view/kuk202612160216"
-        },
-        {
-          "title": "김태우 대구시의원. 군부대 이전·후적지 활용 방안 모색",
-          "source": "데일리대구경북뉴스",
-          "url": "https://www.dailydgnews.com/news/article.html?no=272706"
-        }
-      ]
-    },
-    {
-      "keyword": "비용",
-      "traffic": "100+",
-      "started": "2026-12-16T22:40:00+00:00",
-      "news": []
-    },
-    {
-      "keyword": "제야의 종",
-      "traffic": "100+",
-      "started": "2026-12-16T22:40:00+00:00",
-      "news": [
-        {
-          "title": "양산시, ‘제야의 종’ 올해부터 안 울린다",
-          "source": "부산일보",
-          "url": "https://www.busan.com/view/busan/view.php?code=2026121610062382140"
-        },
-        {
-          "title": "천성산 해맞이공원 갈등, 새해 행사로 번져",
-          "source": "양산신문",
-          "url": "https://www.yangsanilbo.com/news/articleView.html?idxno=129493"
-        },
-        {
-          "title": "익산시, 31일 문화예술의 거리서 '제야의 종 타종행사'",
+          "title": "마이크론 매출 366%↑ 역대 최대…\"내년 HBM 완판\"",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261216160600055"
+          "url": "https://www.yna.co.kr/view/AKR20261218016700009"
+        },
+        {
+          "title": "'반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대'",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001482_37012.html"
         }
       ]
     },
     {
-      "keyword": "고소영",
-      "traffic": "1000+",
-      "started": "2026-12-16T22:30:00+00:00",
+      "keyword": "규탄",
+      "traffic": "500+",
+      "started": "2026-12-17T23:00:00+00:00",
       "news": [
         {
-          "title": "고소영, 뺑소니 피해 고백 “꽝 하더니 기억 안 나”",
+          "title": "새벽 3시, 2166명 뜻 모았다…고대 학생총회 ‘규탄’ 결의",
+          "source": "JTBC",
+          "url": "https://news.jtbc.co.kr/article/NB12333586"
+        },
+        {
+          "title": "고대 학생총회 새벽 종료…‘曺탄핵 규탄’ 98.4% 찬성으로 의결",
           "source": "동아일보",
-          "url": "https://www.donga.com/news/Entertainment/article/all/20261216/135207919/1"
+          "url": "https://www.donga.com/news/Politics/article/all/20261218/135223135/2"
         },
         {
-          "title": "'억대 광고퀸' 고소영, 알고보니 '뺑소니' 피해자였다..아찔한 사고 고백 [핫피플]",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/16/GFSTOZDFHA3DMMLDMU3DGMLEMM/"
-        },
-        {
-          "title": "고소영 \"직접 운전해 스케줄 다녀…매니저 기다리게 하는 게 미안해\"",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/entertain/celebrity-topic/6389326"
+          "title": "고려대 '조희대 탄핵 규탄' 결의‥\"과도한 국회 권한\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001454_37012.html"
         }
       ]
     },
     {
-      "keyword": "카를로스 알카라스",
-      "traffic": "200+",
-      "started": "2026-12-16T22:30:00+00:00",
+      "keyword": "김병주",
+      "traffic": "1000+",
+      "started": "2026-12-17T23:00:00+00:00",
       "news": [
         {
-          "title": "“시너보다 알카라스와 경기하는 게 낫다”…홀거 루네 “알카라스 백핸드 높은 쪽이 공략 포인트”",
-          "source": "테니스코리아",
-          "url": "https://www.tennis.co.kr/news/articleView.html?idxno=54491"
+          "title": "공소청 사건심의위, '홈플러스 사태' MBK 김병주 회장 기소 권고",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217188400004"
         },
         {
-          "title": "알카라스·시너, 부상에 750만 달러 보너스 놓쳤다",
-          "source": "테니스코리아",
-          "url": "https://www.tennis.co.kr/news/articleView.html?idxno=54502"
+          "title": "해 넘기는 MBK 제재…홈플러스 사태 악화가 영향 줄까",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261217_0003913795"
         },
         {
-          "title": "카를로스 알카라스의 역설",
-          "source": "Laodong.vn",
-          "url": "https://ko.laodong.vn/tennis/nghich-ly-cua-carlos-alcaraz-1817830.ldo"
+          "title": "공소청 사건심의위, MBK 김병주 기소 권고…피해자 측 \"신속한 처분을\"(종합)",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612172230251116"
+        }
+      ]
+    },
+    {
+      "keyword": "가상자산",
+      "traffic": "500+",
+      "started": "2026-12-17T22:50:00+00:00",
+      "news": [
+        {
+          "title": "한국첨단소재, 양자내성 보안 넘어 가상자산 지갑 권한 감시까지",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612180819405336"
+        },
+        {
+          "title": "가상자산 지갑 승인만으로 자산 탈취...악성 토큰 사용 권한 관리 시급",
+          "source": "지티티코리아",
+          "url": "https://www.gttkorea.com/news/articleView.html?idxno=28029"
+        },
+        {
+          "title": "바이비트, 이더리움 지갑 탈취 의심 거래 1562건 분석",
+          "source": "토큰포스트",
+          "url": "https://www.tokenpost.kr/news/blockchain/456457"
+        }
+      ]
+    },
+    {
+      "keyword": "환희",
+      "traffic": "200+",
+      "started": "2026-12-17T22:50:00+00:00",
+      "news": [
+        {
+          "title": "결혼 못 한 이유?...\"환희-브라이언, 부부 궁합 이혼도 못해\"",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121708512226850"
+        },
+        {
+          "title": "환희母, 아들과 궁합 보다가 눈물 “같이 살면 안 돼” (살림남)",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/ent/article/all/20261217/135218838/1"
+        },
+        {
+          "title": "환희, 브라이언과 '열애설' 해명했는데…무속인 \"남녀 부부 궁합, 이혼도 못 해\"",
+          "source": "SPOTV NEWS",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025564"
+        }
+      ]
+    },
+    {
+      "keyword": "한화그룹",
+      "traffic": "100+",
+      "started": "2026-12-17T22:50:00+00:00",
+      "news": [
+        {
+          "title": "한화그룹, 10억원 지역화폐로 경남 '골목상권 살리기'",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261217_0003913038"
+        },
+        {
+          "title": "한화, 경남에 지역 화폐 10억 지원",
+          "source": "경남매일",
+          "url": "https://www.gnmaeil.com/news/articleView.html?idxno=601179"
+        },
+        {
+          "title": "한화그룹, 경남 취약계층에 지역화폐 10억 지원…골목상권도 활성화",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/local/busan-gyeongnam/6389754"
+        }
+      ]
+    },
+    {
+      "keyword": "임금",
+      "traffic": "2000+",
+      "started": "2026-12-17T22:40:00+00:00",
+      "news": [
+        {
+          "title": "숙련도·성과 따라 차등 보상…노동부 임금체계 개선 우수기업 6곳",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217114800530"
+        },
+        {
+          "title": "조선 숙련공엔 수당, IT 직원은 직접 승급 신청…임금체계 바꾸는 기업들",
+          "source": "아시아투데이",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010007486"
+        },
+        {
+          "title": "'연공' 대신 '직무·성과' 보상…임금체계 개선 6곳 우수기업",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261217_0003912503"
+        }
+      ]
+    },
+    {
+      "keyword": "운세",
+      "traffic": "2000+",
+      "started": "2026-12-17T22:40:00+00:00",
+      "news": [
+        {
+          "title": "[김나인의 주말의 운세] 12월 18일(금)~12월 20일(일)(오늘의 띠별 운세, 생년월일 운세)",
+          "source": "경인일보",
+          "url": "https://www.kyeongin.com/article/1776988"
+        },
+        {
+          "title": "[오늘의 운세] 2026년 12월 18일 별자리 운세",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01374326645679832&mediaCodeNo=257"
+        },
+        {
+          "title": "김원상의 오늘의 운세 12월 18일(음력 11월 10일)",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=852523"
+        }
+      ]
+    },
+    {
+      "keyword": "셀트리온",
+      "traffic": "100+",
+      "started": "2026-12-17T22:40:00+00:00",
+      "news": [
+        {
+          "title": "셀트리온 '앱토즈마' 美 수요 증가로 공급 제한…이탈리아 긴급 수입",
+          "source": "메디코파마",
+          "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70971"
+        },
+        {
+          "title": "[바이오스냅] 셀트리온, 안과질환 치료제 '아이덴젤트' 브라질 출시",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217156700017"
+        },
+        {
+          "title": "자가면역·항암제 이어 안과질환까지 … 셀트리온, 브라질서 '아이덴젤트' 출시",
+          "source": "뉴데일리 경제",
+          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750245.html"
+        }
+      ]
+    },
+    {
+      "keyword": "s&p 500",
+      "traffic": "500+",
+      "started": "2026-12-17T22:40:00+00:00",
+      "news": [
+        {
+          "title": "Wall Street Surges as AI Investment Expansion News Boosts Confidence",
+          "source": "SBS 뉴스",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008898853"
+        },
+        {
+          "title": "US stocks rise as chip and tech shares rebound",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/en/en-international/2026/12/18/4LETBBZZDRDUBE24RTGHDT6NR4/"
+        },
+        {
+          "title": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
         }
       ]
     }
