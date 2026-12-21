@@ -1,33 +1,11 @@
 {
-  "updated": "2026-12-20T02:23:34.688366+00:00",
+  "updated": "2026-12-21T02:40:17.310166+00:00",
   "source": "Google Trends (KR)",
   "items": [
     {
-      "keyword": "중간고사",
-      "traffic": "1000+",
-      "started": "2026-12-20T01:10:00+00:00",
-      "news": [
-        {
-          "title": "연대 중간고사 1·2등 학생, 감독 강화 기말고사선 함께 꼴찌…“커닝 의심”",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Society/article/all/20261220/135230562/1"
-        },
-        {
-          "title": "“중간고사 1·2등이 기말에는 나란히 꼴찌”…연세대서 무슨 일이?",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/society/12238495"
-        },
-        {
-          "title": "[사건현장] 'AI 함정 문제'로 커닝 잡았다?…학교 측 \"사실 아냐\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/MYH20261217011900038"
-        }
-      ]
-    },
-    {
-      "keyword": "산타랠리",
+      "keyword": "산타",
       "traffic": "200+",
-      "started": "2026-12-20T01:10:00+00:00",
+      "started": "2026-12-21T01:10:00+00:00",
       "news": [
         {
           "title": "[뉴욕증시-주간전망] 산타 랠리 기대 속 PCE 인플레 지표 주목",
@@ -35,190 +13,196 @@
           "url": "https://www.yna.co.kr/view/AKR20261220005900009"
         },
         {
-          "title": "[이슈+] 美·日 증시 반등하는데 코스피 ‘롤러코스터’…연말 ‘산타랠리’ 올까",
+          "title": "연말 산타랠리, 코스닥이 웃을까…“20년간 17번 코스닥 앞서”[하나증권]",
           "source": "에너지경제신문",
-          "url": "https://www.ekn.kr/web/view.php?key=20261219027145669"
+          "url": "https://m.ekn.kr/view.php?key=20261221024335933"
         },
         {
-          "title": "\"내년에 큰 기회 올 것\"…전문가가 짚은 산타랠리 이후 진짜 투자 기회",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261219_0003915902"
+          "title": "[뉴욕채권-주간] '수요 과열' 우려하는 연준…근원 물가 꿈틀댈까",
+          "source": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450511"
         }
       ]
     },
     {
-      "keyword": "스포츠조선",
+      "keyword": "현대차",
       "traffic": "200+",
-      "started": "2026-12-20T01:00:00+00:00",
+      "started": "2026-12-21T01:00:00+00:00",
       "news": [
         {
-          "title": "'결혼' 맹승지♥︎피부과 의사, 남매처럼 닮았네 \"많이 들어\"..하관운명설",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/MY3DQNRXGQ2TCZJXGFSTOZBYGU/"
+          "title": "한 번 충전에 최대 1130㎞ ‘부릉’ 휠체어 탄 채 달린다…현대차, 국내 첫 ‘수소 저상 광역버스’ 출시",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612210910001"
         },
         {
-          "title": "의사♥40세 개그우먼, 결혼한다..'하관운명설' 반응 폭발 \"닮았나요?\"",
-          "source": "스포츠조선",
-          "url": "https://www.sportschosun.com/entertainment/2026-12-19/202612190100109810008429"
+          "title": "'1회 충전 최대 1130km 주행' 현대차, 일렉시티 수소전기 광역버스 출시",
+          "source": "다나와 자동차",
+          "url": "https://auto.danawa.com/news/6090244"
         },
         {
-          "title": "‘연하 의사♥’ 맹승지, 결혼도 전에 얼굴이 판박이…남매라 해도 믿겠네",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612191134003"
+          "title": "BYD는 전기버스 시장 확대, 현대차는 수소로 대응",
+          "source": "녹색경제신문",
+          "url": "https://www.greened.kr/news/articleView.html?idxno=358061"
         }
       ]
     },
     {
-      "keyword": "김예건",
-      "traffic": "2000+",
-      "started": "2026-12-20T00:30:00+00:00",
-      "news": [
-        {
-          "title": "'김예건 후반 교체' 즈베즈다, UCL 2-1 역전승…'조규성 선발' 미트윌란 무승부",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261218000183"
-        },
-        {
-          "title": "韓 축구 '18세 초신성' 최악의 소식! 김예건 벌써 퇴출?…\"성인·유럽 축구에 익숙하지 않아\" 반년 만에 쫓겨날 위기→\"새 팀 찾는 중\"",
-          "source": "엑스포츠뉴스",
-          "url": "https://www.xportsnews.com/article/2230425"
-        },
-        {
-          "title": "“성인 무대에서 필요한 힘도, 진지함도 부족하다” 韓 축구 기대주 김예건 향한 혹평…35분 만에 드리블 공동 1위에도 쓴소리",
-          "source": "인터풋볼",
-          "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=700968"
-        }
-      ]
-    },
-    {
-      "keyword": "박지성",
+      "keyword": "조원태",
       "traffic": "100+",
-      "started": "2026-12-20T00:20:00+00:00",
+      "started": "2026-12-21T00:50:00+00:00",
       "news": [
         {
-          "title": "\"박지성, 한국식 좀비인가\"…아르헨서 뭉친 3총사에 열광",
-          "source": "SBS 뉴스",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901226"
+          "title": "370억 빌려 한진칼 최대주주 되찾은 조원태 : '3%룰'에 호반 이사회 진입 문 넓어졌다",
+          "source": "허프포스트코리아",
+          "url": "https://www.huffingtonpost.kr/article/263060"
         },
         {
-          "title": "‘박지성·메시 한 팀’ 테베스 은퇴 경기 ‘아디오스 아파치’ 전체 명단 확정",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=853135"
+          "title": "[2차 상법 개정 3개월] 한진 조원태 회장 개정 상법으로 우호 지분 영향력 약화...주주총회 넘을 수 있나",
+          "source": "SR타임스",
+          "url": "http://www.srtimes.kr/news/articleView.html?idxno=220547"
         },
         {
-          "title": "'대한민국 축구 역사에 이런 조합이 있었나' 박지성이 뿌리고 메시가 마무리한다...亞 유일 초대받은 해버지, 생애 최초 '축구의 신'과 한솥밥",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/world-football/2026/12/19/MI3DQYJXMJSTCM3CGAZDINBVHA/"
+          "title": "[초점] 산업은행 한진칼 지분 유지…'산은그룹' 출구 고민",
+          "source": "자본시장뉴스",
+          "url": "https://www.jabon.co.kr/news/articleView.html?idxno=10239"
         }
       ]
     },
     {
-      "keyword": "윤석화",
-      "traffic": "200+",
-      "started": "2026-12-20T00:10:00+00:00",
+      "keyword": "제네시스 gv90",
+      "traffic": "1000+",
+      "started": "2026-12-21T00:40:00+00:00",
       "news": [
         {
-          "title": "윤석화, 오늘 1주기…\"일주일을 살더라도 나답게\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261219_0003915811"
+          "title": "이재용 회장의 새 차 '제네시스 GV90'…현대차 주가도 '훨훨'",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2026122120416"
         },
         {
-          "title": "'1세대 연극 배우' 윤석화, 뇌종양으로 사망한지 벌써 1년…그리운 이름",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/entertain/celebrity-topic/6392255"
+          "title": "웅장하지만 섬세한 몸놀림 … 문 열면 ‘프라이빗 라운지’로 변신",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11640090"
         },
         {
-          "title": "“한 시대의 공연계를 이끈 예술가”…故 윤석화, 오늘 1주기",
+          "title": "중고 팰리세이드 타던 이재용, 이번엔 1억 넘는 `이 차` 계약…정의선 웃었다",
+          "source": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026122106270853974"
+        }
+      ]
+    },
+    {
+      "keyword": "이진우",
+      "traffic": "20000+",
+      "started": "2026-12-21T00:30:00+00:00",
+      "news": [
+        {
+          "title": "‘리트 만점’ 故 이진우 저서 AI 검사해 보니…전체 96%, 문답은 100%",
+          "source": "주간조선",
+          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60920"
+        },
+        {
+          "title": "그것이 알고싶다 1516회 다시보기 : 비상한 천재의 추락 - 리트 만점자 AI 부정행위 의혹",
+          "source": "programs.sbs.co.kr",
+          "url": "https://programs.sbs.co.kr/culture/unansweredquestions/vod/55075/22000641411"
+        },
+        {
+          "title": "리트냥이, 저서도 AI로 딸칵?…교수 “사용 확률 96%, 매우 높아”",
           "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/hot-issues/12238249"
+          "url": "https://www.mk.co.kr/news/society/12238858"
         }
       ]
     },
     {
-      "keyword": "아틀레티코 마드리드",
-      "traffic": "500+",
-      "started": "2026-12-20T00:00:00+00:00",
+      "keyword": "총학생회",
+      "traffic": "2000+",
+      "started": "2026-12-21T00:20:00+00:00",
       "news": [
         {
-          "title": "[오피셜]초대박 '공식발표'! 아틀레티코 마드리드, '역대급 유관력' 이강인 덕분에 꽃길 걷는다…코파 델 레이 16강서 3부 팀과 격돌",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/world-football/2026/12/19/MI3DOYZXMVTGEODCMVQWCZRYMI/"
+          "title": "“민주화 쟁취한 여권이 깬 민주적 절차”…대학 총궐기가 던진 3가지 질문",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/society/society_general/1292871.html"
         },
         {
-          "title": "\"이강인, 그리즈만 축구화나 닦을 수준\" 선 넘은 스페인의 모욕...그런데 마냥 흘려들을 수만은 없는 이유",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/19/202612181923774681O"
+          "title": "“민주주의 성장통? 자해 행위…‘함께 싸우겠다’도 사양” [지금뉴스]",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8744087"
         },
         {
-          "title": "‘충격!’ 이강인 ‘홈런’ 날린 후 선발 제외 위기···西 매체 “깜짝 선발 명단 변화 준비” 셀타 비고전 벤치...",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612200606003"
+          "title": "김상욱 \"조희대 탄핵, 정치도구로 쓰면 안 돼‥진영 싸움 무기 전락\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/politics/article/10002011_36911.html"
         }
       ]
     },
     {
-      "keyword": "키움 히어로즈",
-      "traffic": "5000+",
-      "started": "2026-12-19T23:50:00+00:00",
-      "news": [
-        {
-          "title": "55억원에 응원가까지…FA 시장 외면했던 키움, 김호령 간절히 원했",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=01384166645680488&mediaCodeNo=257"
-        },
-        {
-          "title": "'44억과 67억 사이' 34세 중견수 기준선은 나왔다…'C등급 매력까지' KIA 잔류? 전격 이적?",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/20/GM2WINZRGAZDCMRYMVSTCN3GGY/"
-        },
-        {
-          "title": "키움, FA 외야수 김호령 잡았다…4년 총액 55억 원 계약",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Sports/article/all/20261220/135231094/1"
-        }
-      ]
-    },
-    {
-      "keyword": "lg에너지솔루션",
+      "keyword": "한국산업인력공단",
       "traffic": "200+",
-      "started": "2026-12-19T23:50:00+00:00",
+      "started": "2026-12-21T00:10:00+00:00",
       "news": [
         {
-          "title": "LG에너지솔루션, 폴란드 ESS 1GWh 돌파…공정률 80% 시운전 돌입",
-          "source": "글로벌이코노믹",
-          "url": "https://www.g-enews.com/article/World/2026/12/2026122007165118702bd56fbc3c_1"
+          "title": "산업인력공단 사이트도 해킹‥8만839명 개인정보 유출",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10001935_36918.html"
         },
         {
-          "title": "LG에너지솔루션, 日 이스즈 배터리 공급액 3806억원 공개",
-          "source": "아이뉴스24",
-          "url": "http://www.inews24.com/view/2039107"
+          "title": "산업인력공단서 8만839명 개인정보 유출…주소·전화번호 등",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261220054800530"
         },
         {
-          "title": "김동명 LG에너지솔루션 사장, 이스즈 배터리 계약 3806억 공개",
-          "source": "CEO저널",
-          "url": "https://www.ceojhn.com/news/articleView.html?idxno=11649"
+          "title": "국가직무능력표준·직무능력은행 회원 8만여명 휴대전화번호 등 유출",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/society/labor/1292866.html"
         }
       ]
     },
     {
-      "keyword": "김길리",
-      "traffic": "100+",
-      "started": "2026-12-19T23:40:00+00:00",
+      "keyword": "인벤",
+      "traffic": "200+",
+      "started": "2026-12-21T00:10:00+00:00",
+      "news": []
+    },
+    {
+      "keyword": "인터엑스",
+      "traffic": "500+",
+      "started": "2026-12-21T00:00:00+00:00",
       "news": [
         {
-          "title": "최민정·김길리 나선 성남시청, 회장배 쇼트트랙 여자 계주 2위",
+          "title": "유난히 추웠던 연말 공모주 시장…인터엑스 등 4곳 상장하며 마무리",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/stock/2026/12/20/2026121813360287335"
+        },
+        {
+          "title": "[특징주] 인터엑스, 코스닥 입성 첫날 장 초반 160%대 급등",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261219057800007"
+          "url": "https://www.yna.co.kr/view/AKR20261221033100008"
         },
         {
-          "title": "고양시청·화성시청, 회장배 전국쇼트트랙대회 동반 우승",
-          "source": "기호일보",
-          "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044638"
+          "title": "인터엑스, 대기업서 검증된 '풀스택 AI 자율제조'로 코스닥 입성…“글로벌 시장 선도할 것”",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261220000048"
+        }
+      ]
+    },
+    {
+      "keyword": "안랩",
+      "traffic": "200+",
+      "started": "2026-12-21T00:00:00+00:00",
+      "news": [
+        {
+          "title": "특징주, 안랩-정보보안 테마 상승세에 9.6% ↑",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1220890"
         },
         {
-          "title": "‘김길리 3000m 우승’ 회장배 쇼트트랙…최민정은 1000m 동메달·계주 은메달",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=853398"
+          "title": "석 달 만에 주가 7배 뛰었다…연말 증시 달군 '이 종목'",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2026122119586"
+        },
+        {
+          "title": "'안철수 테마주'에서 '해킹 수혜주'로…안랩, 사상 첫 30만원 돌파[급등주 지금은]",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261218_0003915654"
         }
       ]
     }
