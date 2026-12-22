@@ -1,208 +1,219 @@
 {
-  "updated": "2026-12-21T02:40:17.310166+00:00",
+  "updated": "2026-12-22T04:14:09.367708+00:00",
   "source": "Google Trends (KR)",
   "items": [
     {
-      "keyword": "산타",
-      "traffic": "200+",
-      "started": "2026-12-21T01:10:00+00:00",
-      "news": [
-        {
-          "title": "[뉴욕증시-주간전망] 산타 랠리 기대 속 PCE 인플레 지표 주목",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261220005900009"
-        },
-        {
-          "title": "연말 산타랠리, 코스닥이 웃을까…“20년간 17번 코스닥 앞서”[하나증권]",
-          "source": "에너지경제신문",
-          "url": "https://m.ekn.kr/view.php?key=20261221024335933"
-        },
-        {
-          "title": "[뉴욕채권-주간] '수요 과열' 우려하는 연준…근원 물가 꿈틀댈까",
-          "source": "연합인포맥스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450511"
-        }
-      ]
-    },
-    {
-      "keyword": "현대차",
-      "traffic": "200+",
-      "started": "2026-12-21T01:00:00+00:00",
-      "news": [
-        {
-          "title": "한 번 충전에 최대 1130㎞ ‘부릉’ 휠체어 탄 채 달린다…현대차, 국내 첫 ‘수소 저상 광역버스’ 출시",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612210910001"
-        },
-        {
-          "title": "'1회 충전 최대 1130km 주행' 현대차, 일렉시티 수소전기 광역버스 출시",
-          "source": "다나와 자동차",
-          "url": "https://auto.danawa.com/news/6090244"
-        },
-        {
-          "title": "BYD는 전기버스 시장 확대, 현대차는 수소로 대응",
-          "source": "녹색경제신문",
-          "url": "https://www.greened.kr/news/articleView.html?idxno=358061"
-        }
-      ]
-    },
-    {
-      "keyword": "조원태",
+      "keyword": "수출규제",
       "traffic": "100+",
-      "started": "2026-12-21T00:50:00+00:00",
+      "started": "2026-12-22T03:10:00+00:00",
       "news": [
         {
-          "title": "370억 빌려 한진칼 최대주주 되찾은 조원태 : '3%룰'에 호반 이사회 진입 문 넓어졌다",
-          "source": "허프포스트코리아",
-          "url": "https://www.huffingtonpost.kr/article/263060"
-        },
-        {
-          "title": "[2차 상법 개정 3개월] 한진 조원태 회장 개정 상법으로 우호 지분 영향력 약화...주주총회 넘을 수 있나",
-          "source": "SR타임스",
-          "url": "http://www.srtimes.kr/news/articleView.html?idxno=220547"
-        },
-        {
-          "title": "[초점] 산업은행 한진칼 지분 유지…'산은그룹' 출구 고민",
-          "source": "자본시장뉴스",
-          "url": "https://www.jabon.co.kr/news/articleView.html?idxno=10239"
-        }
-      ]
-    },
-    {
-      "keyword": "제네시스 gv90",
-      "traffic": "1000+",
-      "started": "2026-12-21T00:40:00+00:00",
-      "news": [
-        {
-          "title": "이재용 회장의 새 차 '제네시스 GV90'…현대차 주가도 '훨훨'",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026122120416"
-        },
-        {
-          "title": "웅장하지만 섬세한 몸놀림 … 문 열면 ‘프라이빗 라운지’로 변신",
-          "source": "문화일보",
-          "url": "https://www.munhwa.com/article/11640090"
-        },
-        {
-          "title": "중고 팰리세이드 타던 이재용, 이번엔 1억 넘는 `이 차` 계약…정의선 웃었다",
-          "source": "매일신문",
-          "url": "https://www.imaeil.com/page/view/2026122106270853974"
-        }
-      ]
-    },
-    {
-      "keyword": "이진우",
-      "traffic": "20000+",
-      "started": "2026-12-21T00:30:00+00:00",
-      "news": [
-        {
-          "title": "‘리트 만점’ 故 이진우 저서 AI 검사해 보니…전체 96%, 문답은 100%",
-          "source": "주간조선",
-          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60920"
-        },
-        {
-          "title": "그것이 알고싶다 1516회 다시보기 : 비상한 천재의 추락 - 리트 만점자 AI 부정행위 의혹",
-          "source": "programs.sbs.co.kr",
-          "url": "https://programs.sbs.co.kr/culture/unansweredquestions/vod/55075/22000641411"
-        },
-        {
-          "title": "리트냥이, 저서도 AI로 딸칵?…교수 “사용 확률 96%, 매우 높아”",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/society/12238858"
-        }
-      ]
-    },
-    {
-      "keyword": "총학생회",
-      "traffic": "2000+",
-      "started": "2026-12-21T00:20:00+00:00",
-      "news": [
-        {
-          "title": "“민주화 쟁취한 여권이 깬 민주적 절차”…대학 총궐기가 던진 3가지 질문",
-          "source": "한겨레",
-          "url": "https://www.hani.co.kr/arti/society/society_general/1292871.html"
-        },
-        {
-          "title": "“민주주의 성장통? 자해 행위…‘함께 싸우겠다’도 사양” [지금뉴스]",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8744087"
-        },
-        {
-          "title": "김상욱 \"조희대 탄핵, 정치도구로 쓰면 안 돼‥진영 싸움 무기 전락\"",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/politics/article/10002011_36911.html"
-        }
-      ]
-    },
-    {
-      "keyword": "한국산업인력공단",
-      "traffic": "200+",
-      "started": "2026-12-21T00:10:00+00:00",
-      "news": [
-        {
-          "title": "산업인력공단 사이트도 해킹‥8만839명 개인정보 유출",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/society/article/10001935_36918.html"
-        },
-        {
-          "title": "산업인력공단서 8만839명 개인정보 유출…주소·전화번호 등",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261220054800530"
-        },
-        {
-          "title": "국가직무능력표준·직무능력은행 회원 8만여명 휴대전화번호 등 유출",
-          "source": "한겨레",
-          "url": "https://www.hani.co.kr/arti/society/labor/1292866.html"
-        }
-      ]
-    },
-    {
-      "keyword": "인벤",
-      "traffic": "200+",
-      "started": "2026-12-21T00:10:00+00:00",
-      "news": []
-    },
-    {
-      "keyword": "인터엑스",
-      "traffic": "500+",
-      "started": "2026-12-21T00:00:00+00:00",
-      "news": [
-        {
-          "title": "유난히 추웠던 연말 공모주 시장…인터엑스 등 4곳 상장하며 마무리",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/stock/2026/12/20/2026121813360287335"
-        },
-        {
-          "title": "[특징주] 인터엑스, 코스닥 입성 첫날 장 초반 160%대 급등",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261221033100008"
-        },
-        {
-          "title": "인터엑스, 대기업서 검증된 '풀스택 AI 자율제조'로 코스닥 입성…“글로벌 시장 선도할 것”",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261220000048"
-        }
-      ]
-    },
-    {
-      "keyword": "안랩",
-      "traffic": "200+",
-      "started": "2026-12-21T00:00:00+00:00",
-      "news": [
-        {
-          "title": "특징주, 안랩-정보보안 테마 상승세에 9.6% ↑",
+          "title": "美의회, 대중 첨단 AI칩 수출통제법 가결…中 대응조치 예고(종합)",
           "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1220890"
+          "url": "https://stock.mk.co.kr/news/view/1221754"
         },
         {
-          "title": "석 달 만에 주가 7배 뛰었다…연말 증시 달군 '이 종목'",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026122119586"
+          "title": "美의회 ’中반도체 고사 법안’ 통과…“강력 규제“",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261222121032TRB"
         },
         {
-          "title": "'안철수 테마주'에서 '해킹 수혜주'로…안랩, 사상 첫 30만원 돌파[급등주 지금은]",
+          "title": "中 관영매체 \"미국의 대중국 제재는 '종이 호랑이'\"",
+          "source": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450821"
+        }
+      ]
+    },
+    {
+      "keyword": "조희대",
+      "traffic": "10000+",
+      "started": "2026-12-22T02:50:00+00:00",
+      "news": [
+        {
+          "title": "부산대 \"마! 함 해보입시다... 바다가 한강에 질 수 없어\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/national/regional/2026/12/22/LGVWUECVNBBATN46ZOSMZCATOU/"
+        },
+        {
+          "title": "법학교수회도 탄핵 반대 성명 \"젊은 세대 용기가 우리를 부끄럽게 해\"",
+          "source": "JTBC",
+          "url": "https://news.jtbc.co.kr/article/NB12334211"
+        },
+        {
+          "title": "학생총회에 여당 내 의견 분분‥\"조희대 비판 없어\"·\"정치개혁 필요\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/politics/article/10002297_36911.html"
+        }
+      ]
+    },
+    {
+      "keyword": "신용회복위원회",
+      "traffic": "500+",
+      "started": "2026-12-22T02:50:00+00:00",
+      "news": [
+        {
+          "title": "서민금융 복합지원에 주거복지서비스 연계…월 50만 원 신용카드 추진도",
+          "source": "대한민국 정책브리핑",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978411"
+        },
+        {
+          "title": "서금원-신복위, 용인서민금융통합지원센터 개소…경기 동남부권 원스톱 상담",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261222000220"
+        },
+        {
+          "title": "신용카드 못 만드는 서민에… ‘월 50만원’ 소액 카드 발급",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261221/135241887/2"
+        }
+      ]
+    },
+    {
+      "keyword": "유품 정리",
+      "traffic": "5000+",
+      "started": "2026-12-22T02:20:00+00:00",
+      "news": [
+        {
+          "title": "딱 2개 팔았는데 1억4840만원…집주인 사망 후 유품 정리하다 발견한 15상자",
+          "source": "아시아경제",
+          "url": "https://view.asiae.co.kr/article/2026122209294450081"
+        },
+        {
+          "title": "유품 정리 중 발견한 미개봉 이것 15상자…상자당 8천만원[아하일본]",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11640366"
+        }
+      ]
+    },
+    {
+      "keyword": "국무회의",
+      "traffic": "500+",
+      "started": "2026-12-22T02:20:00+00:00",
+      "news": [
+        {
+          "title": "[속보] 이 대통령 “어떤 가시밭길도 피하지 않고…공직자 총력 기울여야”",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612221023001"
+        },
+        {
+          "title": "李 “외교엔 갈등 있기 마련...‘왜 부당 요구 당했나’ 공격은 국익부합 안해”",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/politics/politics_general/2026/12/22/RACFMP6WGBE6TKJVBATRMDWPIA/"
+        },
+        {
+          "title": "[속보]李 국무회의서 ‘대학가 탄핵 규탄’ 언급 안 해…“모두의 AI, 안보자산”",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Politics/article/all/20261222/135244758/1"
+        }
+      ]
+    },
+    {
+      "keyword": "축구 감독",
+      "traffic": "200+",
+      "started": "2026-12-22T02:20:00+00:00",
+      "news": [
+        {
+          "title": "마르티네스 전 포르투갈 축구대표팀 감독, 미국 새 사령탑 선임",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261222012500007"
+        },
+        {
+          "title": "'한국 국대 사령탑 관심' 마르티네스 감독, 결국 美 지휘봉 잡았다 \"월드컵 우승 목표... 매우 기쁘다\"",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/22/2026122208040841567"
+        },
+        {
+          "title": "명장 로베르토 마르티네스, 美 축구 대표팀 지휘봉 잡는다",
+          "source": "아시아투데이",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261222010008977"
+        }
+      ]
+    },
+    {
+      "keyword": "강원 fc",
+      "traffic": "200+",
+      "started": "2026-12-22T02:00:00+00:00",
+      "news": [
+        {
+          "title": "'도움 해트트릭' 강원 모재현, K리그 11월 '이달의 선수상' 수상",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261221117900007"
+        },
+        {
+          "title": "올해 마지막 이달의 선수상 받은 모재현, ‘경호볼’ 강원에선 김대원만큼 중요한 에이스였다",
+          "source": "스포츠서울",
+          "url": "https://www.sportsseoul.com/news/read/1658060"
+        },
+        {
+          "title": "서울 안데르손, 11월 K리그 ‘안심을 마시다 동원샘물 이달의 골’ 수상",
+          "source": "아시아뉴스통신",
+          "url": "https://m.anewsa.com/article_sub3.php?number=3230259&type=&mobile="
+        }
+      ]
+    },
+    {
+      "keyword": "경기도",
+      "traffic": "100+",
+      "started": "2026-12-22T02:00:00+00:00",
+      "news": [
+        {
+          "title": "경기교육청, 사립학교 인조 잔디·창틀 재활용해 2억 원 절감",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8745195"
+        },
+        {
+          "title": "경기도교육청, 사립학교 시설사업 개선…2억 원 절감",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/local/gyeonggi/6395082"
+        },
+        {
+          "title": "안민석표 사립학교 시설행정 혁신...폐자재 999t 재활용해 2억원 절감",
+          "source": "아주경제",
+          "url": "https://www.ajunews.com/view/20261222111653762"
+        }
+      ]
+    },
+    {
+      "keyword": "대구신문",
+      "traffic": "2000+",
+      "started": "2026-12-22T01:40:00+00:00",
+      "news": [
+        {
+          "title": "\"한은 지방이전 신중\"… 정부, 한달전 사실상 반대",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/economy/economy_general/2026/12/22/ALIQ7FZQVRGEXL63J4GIJH5YLY/"
+        },
+        {
+          "title": "(보도설명) 재경부는 한국은행 이전 법안 관련정부의 공공기관 이전계획과 연계하여검토가 필요하다는 의견을 낸 바 있습니다.",
+          "source": "대한민국 정책브리핑",
+          "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978435"
+        },
+        {
+          "title": "[지지대] 한국은행 이전? 중앙은행 독립성은 어디에 두나",
+          "source": "경기일보",
+          "url": "https://www.kyeonggi.com/article/20261221580356"
+        }
+      ]
+    },
+    {
+      "keyword": "박군",
+      "traffic": "1000+",
+      "started": "2026-12-22T01:40:00+00:00",
+      "news": [
+        {
+          "title": "한영, 시험관 중단…8살 연하 남편 박군 \"도저히 못 보겠더라\"",
           "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261218_0003915654"
+          "url": "https://www.newsis.com/view/NISX20261221_0003918355"
+        },
+        {
+          "title": "박군 “母, 15살 암투병에 소년 가장…3일 일하고 1만2000원 받아”",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Culture/article/all/20261222/135244629/1"
+        },
+        {
+          "title": "박군, 곰팡이 핀 김치 먹던 시절 고백 \"15살에 소년가장 됐다\"",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/22/2026122203222037094"
         }
       ]
     }
