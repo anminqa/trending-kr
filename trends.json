@@ -1,226 +1,210 @@
 {
-  "updated": "2026-12-23T03:39:30.882841+00:00",
+  "updated": "2026-12-24T03:42:23.270132+00:00",
   "source": "Google Trends (KR)",
   "items": [
     {
-      "keyword": "통장",
+      "keyword": "사업",
       "traffic": "500+",
-      "started": "2026-12-23T02:30:00+00:00",
+      "started": "2026-12-24T02:30:00+00:00",
       "news": [
         {
-          "title": "NH농협은행, 고금리 파킹통장 출시…1억까지 연 2% 이자",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261222_0003919022"
-        },
-        {
-          "title": "[경제스냅] NH농협은행, 연 2.0% 파킹통장 'NH머니플러스박스' 출시",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1221755"
-        },
-        {
-          "title": "NH농협은행, 연 2% 파킹통장 NH머니플러스박스 출시",
-          "source": "로이슈",
-          "url": "https://www.lawissue.co.kr/view.php?ud=2026122211312151069817d053b9_12"
-        }
-      ]
-    },
-    {
-      "keyword": "구축함",
-      "traffic": "1000+",
-      "started": "2026-12-23T02:10:00+00:00",
-      "news": [
-        {
-          "title": "남양주시, 해군 다산정약용함에 선생 영정 전달",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261223063200060"
-        },
-        {
-          "title": "‘다산의 이름’ 품은 최첨단 이지스함… 남양주시, ‘다산정약용함’ 출항에 힘 보탰다",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261223580108"
-        },
-        {
-          "title": "국산 전투함 50년 신화… HD현대중공업, 美 마스가 주춧돌로 세계 해양방산 정조준",
-          "source": "아시아투데이",
-          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261222010008931"
-        }
-      ]
-    },
-    {
-      "keyword": "clint eastwood",
-      "traffic": "1000+",
-      "started": "2026-12-23T01:50:00+00:00",
-      "news": [
-        {
-          "title": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
-        },
-        {
-          "title": "Clint Eastwood, ‘Dirty Harry’ Star and Oscar-Winning Director, Dies at 96",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/"
-        },
-        {
-          "title": "Breaking: Clint Eastwood Dies at 96, Hollywood Legend and Four-Time Academy Award Winner",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/23/AJYHEAB7ONGD7J4F55OTUQ7FME/"
-        }
-      ]
-    },
-    {
-      "keyword": "클린트 이스트우드",
-      "traffic": "2000+",
-      "started": "2026-12-23T01:40:00+00:00",
-      "news": [
-        {
-          "title": "아카데미 감독상 2번이나 수상... ‘할리우드의 거인’ 클린트 이스트우드 별세",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/culture-life/culture_general/2026/12/23/YQEGSPHTPZEUXB6JWBK4LUP2HQ/"
-        },
-        {
-          "title": "클린트 이스트우드 별세…향년 96세",
-          "source": "국제신문",
-          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0400&key=20261223.99099007680"
-        },
-        {
-          "title": "[속보]‘거장’ 클린트 이스트우드 별세…향년 96세",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612231050011"
-        }
-      ]
-    },
-    {
-      "keyword": "롯데리아",
-      "traffic": "200+",
-      "started": "2026-12-23T01:40:00+00:00",
-      "news": [
-        {
-          "title": "7년간 탈의실 불법 촬영‥'가족 관계'라 묵살?",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10002225_37012.html"
-        },
-        {
-          "title": "롯데리아, '7년 탈의실 몰카' 점포 전수조사…전국 매장 점검 나선다",
-          "source": "연합인포맥스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450806"
-        },
-        {
-          "title": "알바생 탈의 장면 찍었는데…14년 함께한 점주가 봐줬나",
-          "source": "SBS 뉴스",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902174"
-        }
-      ]
-    },
-    {
-      "keyword": "사관학교",
-      "traffic": "100+",
-      "started": "2026-12-23T01:40:00+00:00",
-      "news": [
-        {
-          "title": "사관학교 공청회서 잇단 통합 반대 목소리 “역사 훼손 말라”",
-          "source": "경남도민일보",
-          "url": "https://www.idomin.com/news/articleView.html?idxno=2022765"
-        },
-        {
-          "title": "미래 전쟁의 승패, 사관학교에서 시작된다! [기고]",
-          "source": "한국일보",
-          "url": "https://www.hankookilbo.com/news/article/A2026122113360005745"
-        },
-        {
-          "title": "국방위, 국군사관학교 설치 공청회 '국민의힘 불참'",
+          "title": "제천시, 의림지 모노레일 조성·운영 BOT 방식으로 추진",
           "source": "뉴스1",
-          "url": "https://www.news1.kr/photos/8274344"
+          "url": "https://www.news1.kr/local/sejong-chungbuk/6397796"
+        },
+        {
+          "title": "[동정] 이상천 제천시장",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3789893"
+        },
+        {
+          "title": "제천시, 의림지 모노레일 조성사업 사업협약 체결",
+          "source": "시사일보",
+          "url": "http://www.koreasisailbo.com/2523460"
         }
       ]
     },
     {
-      "keyword": "페어차일드",
-      "traffic": "500+",
-      "started": "2026-12-23T01:30:00+00:00",
-      "news": [
-        {
-          "title": "프로야구 한화, WBC 대만 대표 외야수 페어차일드 영입",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261223077600007"
-        },
-        {
-          "title": "20홈런 페라자도 결국 떠났다…한화의 마지막 퍼즐, 새 외국인 타자는 대체 누구?",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/sports/baseball/2026/12/23/GMYGKZTGMZRTAOJZMFTDEYJUMM/"
-        },
-        {
-          "title": "한화, ’대만 국가대표’ 스튜어트 페어차일드 영입",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR2026122310491734E"
-        }
-      ]
-    },
-    {
-      "keyword": "카를로스 카라스코",
-      "traffic": "1000+",
-      "started": "2026-12-23T01:20:00+00:00",
-      "news": [
-        {
-          "title": "'LG 재계약 불가 통보' ML 112승 투수 대만행 아직 확정 아니다, 대체 왜?",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/23/HE4DIYJXHEYTIOBYHAYGINBRGE/"
-        },
-        {
-          "title": "'내년 만40세' 前LG 카라스코 대만行 임박?…美매체 \"CPBL 북부구단과 합의 근접\"",
-          "source": "스포츠조선",
-          "url": "https://www.sportschosun.com/baseball/2026-12-21/202612210100118870009094"
-        },
-        {
-          "title": "'굿바이 KBO' ML 112승-60승 투수들 나란히 대만으로 \"카라스코 계약 합의 근접, 클레빈저도 의향 있다\"",
-          "source": "SPOTV NEWS",
-          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025880"
-        }
-      ]
-    },
-    {
-      "keyword": "원자력",
-      "traffic": "1000+",
-      "started": "2026-12-23T01:20:00+00:00",
-      "news": [
-        {
-          "title": "[인사] 한국수력원자력",
-          "source": "전기신문",
-          "url": "https://www.electimes.com/news/articleView.html?idxno=376400"
-        },
-        {
-          "title": "이돈국 월성원전 신임 본부장 취임… ＂안전 최우선 가치로＂",
-          "source": "울산종합일보",
-          "url": "https://ujnews.co.kr/news/newsview.php?ncode=1065591635332262"
-        },
-        {
-          "title": "이돈국 월성원자력본부장 취임…\"안전 최우선으로\"",
-          "source": "한국일보",
-          "url": "https://www.hankookilbo.com/news/article/A2026122210370004669"
-        }
-      ]
-    },
-    {
-      "keyword": "헌법",
+      "keyword": "셀트리온",
       "traffic": "200+",
-      "started": "2026-12-23T01:20:00+00:00",
+      "started": "2026-12-24T02:20:00+00:00",
       "news": [
         {
-          "title": "조희대 측 \"대법관 5명 증인 세우는 나라 어디있나\"...국회 증인 신청에 반발",
-          "source": "JTBC",
-          "url": "https://news.jtbc.co.kr/article/NB12334432"
+          "title": "셀트리온 주가 2,500원 상승 후 장마감",
+          "source": "아시아뉴스통신",
+          "url": "https://m.anewsa.com/article_sub3.php?number=3231454&type=&mobile="
         },
         {
-          "title": "'曺대법원장 탄핵심판 전망' 인용 26.1%·기각 46.5%·각하 17%[KSOI]",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261223070100001"
+          "title": "셀트리온 주가 상승 중",
+          "source": "아시아뉴스통신",
+          "url": "https://m.anewsa.com/article_sub3.php?number=3231208&type=&mobile="
         },
         {
-          "title": "헌재, 조희대 탄핵심판 양측에 \"28일까지 상대 주장·증거에 의견 내라\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/national/court_law/2026/12/23/SZRKVU3FGBFAFPWUGYK2ROUSBE/"
+          "title": "셀트리온 21만5500원…자사주 활용 방안 내년 주총으로",
+          "source": "잡포스트",
+          "url": "https://www.job-post.co.kr/news/articleView.html?idxno=247382"
         }
       ]
+    },
+    {
+      "keyword": "사모펀드",
+      "traffic": "100+",
+      "started": "2026-12-24T02:20:00+00:00",
+      "news": [
+        {
+          "title": "한국 내수 떠나는 PEF들…조 단위 베팅의 결말은 '0원' 평가",
+          "source": "인베스트조선",
+          "url": "https://www.investchosun.com/site/data/html_dir/2026/12/23/2026122380172.html"
+        },
+        {
+          "title": "맘스터치 매각 흥행 조짐…원매자 추가 참전에 본입찰 연기",
+          "source": "마켓인",
+          "url": "https://marketin.edaily.co.kr/News/Read?newsId=03955686645681472"
+        },
+        {
+          "title": "\"햄버거 가격 1% 인상, 기업가치 최대 900억 뛴다\"…사모펀드發 물가인상 우려",
+          "source": "아시아경제",
+          "url": "https://view.asiae.co.kr/article/2026122216065168888"
+        }
+      ]
+    },
+    {
+      "keyword": "최태원",
+      "traffic": "10000+",
+      "started": "2026-12-24T02:00:00+00:00",
+      "news": [
+        {
+          "title": "최태원, 노소영에 9,440억 원 지급 확정‥'세기의 이혼' 재산분할 상고 기각",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10002894_36918.html"
+        },
+        {
+          "title": "[속보] 대법 \"최태원, 노소영에 재산분할 9440억 원 지급\" 확정",
+          "source": "JTBC",
+          "url": "https://news.jtbc.co.kr/article/NB12334627"
+        },
+        {
+          "title": "[속보] 대법 \"최태원, 노소영에 9440억 줘야\" 재산분할 확정",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/national/court_law/2026/12/24/WF6OIPGCYVBQZPXPJR42U6WP4A/"
+        }
+      ]
+    },
+    {
+      "keyword": "국민연금공단",
+      "traffic": "5000+",
+      "started": "2026-12-24T02:00:00+00:00",
+      "news": [
+        {
+          "title": "‘신청해야 받는’ 국민연금 바뀐다…수급연령 되면 자동지급",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04168886645681472&mediaCodeNo=257"
+        },
+        {
+          "title": "국민연금 '노령연금 자동지급' 시범사업 종료…내년 본사업",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261223_0003921015"
+        },
+        {
+          "title": "“국민연금, 따로 신청 안 해도 통장에 쏙” 자동지급 서비스 추진",
+          "source": "이투데이",
+          "url": "https://bravo.etoday.co.kr/view/atc_view/20803"
+        }
+      ]
+    },
+    {
+      "keyword": "중국인",
+      "traffic": "1000+",
+      "started": "2026-12-24T02:00:00+00:00",
+      "news": [
+        {
+          "title": "\"월세로 날린 돈만 6000만원\"…중국인들이 몰려든 韓 동네는 [차이나 워치]",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612239122i"
+        },
+        {
+          "title": "관광공사, 2029년까지 방한객 수도권·지역 방문 비중 5대5 목표",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261224032500030"
+        },
+        {
+          "title": "11월까지 2115만명 한국 찾았다…카드 결제액 20조원 육박",
+          "source": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2664837"
+        }
+      ]
+    },
+    {
+      "keyword": "천소윤",
+      "traffic": "2000+",
+      "started": "2026-12-24T01:40:00+00:00",
+      "news": [
+        {
+          "title": "'왜이렇게 예뻐요?' 천소윤 치어리더, 배구장 녹이는 완벽 미모 [치얼UP영상]",
+          "source": "네이트",
+          "url": "https://sports.news.nate.com/view/20261223n26357"
+        },
+        {
+          "title": "천소윤 치어리더 ‘승리에 기쁨 가득’[엑's HD포토]",
+          "source": "www.xportsnews.com",
+          "url": "https://www.xportsnews.com/article/2230308"
+        },
+        {
+          "title": "[ST포토] 치어리더 김나희, 매력적인 미소",
+          "source": "네이트",
+          "url": "https://sports.news.nate.com/view/20261218n28958"
+        }
+      ]
+    },
+    {
+      "keyword": "헌법재판소",
+      "traffic": "1000+",
+      "started": "2026-12-24T01:40:00+00:00",
+      "news": [
+        {
+          "title": "조희대측 \"재판관 기피신청 보류…직무정지 가처분은 추후 결론\"(종합)",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261224056951004"
+        },
+        {
+          "title": "조희대 측, 재판관 기피 신청 보류…’대법관 증인’ 공방",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261224114115qzR"
+        },
+        {
+          "title": "국회 측, 조희대 탄핵심판 증인 32명 신청‥\"한덕수, 전·현직 대법관 6명 포함\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10002658_36918.html"
+        }
+      ]
+    },
+    {
+      "keyword": "배현진",
+      "traffic": "200+",
+      "started": "2026-12-24T01:40:00+00:00",
+      "news": [
+        {
+          "title": "[속보] 배현진, 당원권 정지 1년 징계 무효 소송 1심 승소",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/politics/assembly/2026/12/24/B3NQQFUWVVEQZKPPCNMZIXMK2Y/"
+        },
+        {
+          "title": "배현진, ‘당원권 정지’ 무효…“장동혁 정치적 숙청에 사망선고”",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Politics/article/all/20261224/135260607/1"
+        },
+        {
+          "title": "배현진, 징계 무효 판결에 \"장동혁 지도부 일괄 사퇴하라\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261224072800001"
+        }
+      ]
+    },
+    {
+      "keyword": "혼외자",
+      "traffic": "200+",
+      "started": "2026-12-24T01:30:00+00:00",
+      "news": []
     }
   ]
 }
