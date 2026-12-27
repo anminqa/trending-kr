@@ -1,224 +1,208 @@
 {
-  "updated": "2026-12-26T03:22:52.235328+00:00",
+  "updated": "2026-12-27T02:51:36.082992+00:00",
   "source": "Google Trends (KR)",
   "items": [
     {
-      "keyword": "충북혁신도시",
+      "keyword": "배윤정",
       "traffic": "500+",
-      "started": "2026-12-26T02:00:00+00:00",
+      "started": "2026-12-27T01:30:00+00:00",
       "news": [
         {
-          "title": "주민 설득해 지은 1630억 청사... 5년 만에 公기관 모두 지방으로",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/national/welfare-medical/2026/12/26/6IIK5SVQ55ANVLCOPR5AIBGB2Q/"
-        },
-        {
-          "title": "與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261225047800001"
-        },
-        {
-          "title": "말 한마디에도 밤잠 설치더니…삭발한 '한은맨' 국회 뒤집나 [여의도는 지금]",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612252503i"
-        }
-      ]
-    },
-    {
-      "keyword": "미국 이민세관단속국",
-      "traffic": "100+",
-      "started": "2026-12-26T02:00:00+00:00",
-      "news": [
-        {
-          "title": "ICE, 미 시민권자 6,835명 체포",
-          "source": "미주한국일보",
-          "url": "https://www.koreatimes.com/article/11636801"
-        },
-        {
-          "title": "차량번호판으로 이민 기록까지 조회 … ICE 첨단 감시 단속 확대",
-          "source": "라디오코리아",
-          "url": "https://www.radiokorea.com/news/article.php?uid=513539"
-        },
-        {
-          "title": "트럼프 행정부가 공항에서 이민자들을 억류하기 위해 승객 데이터를 사용한 혐의로 소송을 당하고 있다.",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/chinh-quyen-trump-bi-kien-vi-dung-du-lieu-hanh-khach-bat-giu-nguoi-nhap-cu-tai-san-bay"
-        }
-      ]
-    },
-    {
-      "keyword": "김송",
-      "traffic": "2000+",
-      "started": "2026-12-26T01:40:00+00:00",
-      "news": [
-        {
-          "title": "‘강원래♥’ 김송, 9시간 대수술 후 “생존 신고”…퉁퉁 부은 얼굴, 대체 무슨 일?",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20130714"
-        },
-        {
-          "title": "\"완벽하네\" 김송, 얼굴·목까지...9시간 걸려 받은 성형수술 뭐길래 '깜짝' [헬스톡]",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612241352483295"
-        },
-        {
-          "title": "배윤정 이어 김송도 9시간 안면거상 대수술..이중 턱+목 주름 '완전 삭제'[Oh!쎈 이슈]",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/24/MYZTMNDGHBRTEOJQGJSTCZRTMU/"
-        }
-      ]
-    },
-    {
-      "keyword": "강남세브란스병원",
-      "traffic": "500+",
-      "started": "2026-12-26T01:40:00+00:00",
-      "news": [
-        {
-          "title": "이대목동·강남세브란스병원은 왜 탈락했나…상급종합병원 지정평가 뜯어보니",
-          "source": "MEDI:GATE NEWS",
-          "url": "https://m.medigatenews.com/news/978431142"
-        },
-        {
-          "title": "차그룹·인제대 ‘웃고’ 이대·연대 ‘답답’",
-          "source": "데일리메디",
-          "url": "https://www.dailymedi.com/news/news_view.php?wr_id=944068"
-        },
-        {
-          "title": "제주 첫 상급종합병원에 ‘제주대병원’ 지정",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8748455"
-        }
-      ]
-    },
-    {
-      "keyword": "인천대학교 송도캠퍼스",
-      "traffic": "1000+",
-      "started": "2026-12-26T01:30:00+00:00",
-      "news": [
-        {
-          "title": "[속보]인천대 학생총회서 ‘유승민 딸’ 교수 임용 문제 안건으로 다룬다",
-          "source": "문화일보",
-          "url": "https://www.munhwa.com/article/11641259"
-        },
-        {
-          "title": "부정청탁 맞지만 임용은 그대로?…유담 교수직 유지에 인천대 ‘규탄 총회’ 소집",
-          "source": "JTBC",
-          "url": "https://news.jtbc.co.kr/article/NB12334803"
-        },
-        {
-          "title": "6위가 2위로 바뀐 교수 임용, 청년들에게 공정을 말할 자격이 있는가",
-          "source": "시사매거진",
-          "url": "https://www.sisamagazine.co.kr/article/1000000001954"
-        }
-      ]
-    },
-    {
-      "keyword": "경비",
-      "traffic": "1000+",
-      "started": "2026-12-26T01:30:00+00:00",
-      "news": [
-        {
-          "title": "내년부터 군부대 경비에 민간 투입…육군 학교기관 2곳 시범사업",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261225064100504"
-        },
-        {
-          "title": "“군 위병소 경계근무 갔다올게”…내년부터 민간인도 투입한다는데, 이유가",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/politics/12243151"
-        },
-        {
-          "title": "육군, 내년부터 부대 경비에 민간 인력 시범 투입",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/policy/politics/2026/12/25/DLZEYYQDBZDFVOEY7ZU5JOJNKQ/"
-        }
-      ]
-    },
-    {
-      "keyword": "관광객",
-      "traffic": "500+",
-      "started": "2026-12-26T01:30:00+00:00",
-      "news": [
-        {
-          "title": "\"꼭 다시 올래요\"…관광객 3천만 시대 앞당긴다",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/MYH20261225007200038"
-        },
-        {
-          "title": "방한객 2000만 시대 … 네이버, 지도 앞세워 외국인 소비 잡는다",
-          "source": "뉴데일리 경제",
-          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450130.html"
-        },
-        {
-          "title": "관광공사, 2029년까지 방한객 수도권·지역 방문 비중 5대5 목표",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1223369"
-        }
-      ]
-    },
-    {
-      "keyword": "노홍철",
-      "traffic": "200+",
-      "started": "2026-12-26T01:30:00+00:00",
-      "news": [
-        {
-          "title": "MC몽이 14억 손해본 가로수길 빌딩 산 노홍철..'매달 이자 5000만원' 극복전략?",
-          "source": "땅집고",
-          "url": "https://realty.chosun.com/site/data/html_dir/2026/12/24/2026122401732.html"
-        },
-        {
-          "title": "노홍철 152억 가로수길 빌딩 숙박업 도전 수지타산 분석",
-          "source": "기독일보",
-          "url": "https://www.christiandaily.co.kr/news/169539"
-        },
-        {
-          "title": "노홍철 152억 매입 가로수길 빌딩…호텔 전환 추진",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1197847"
-        }
-      ]
-    },
-    {
-      "keyword": "방시혁",
-      "traffic": "100+",
-      "started": "2026-12-26T01:30:00+00:00",
-      "news": [
-        {
-          "title": "‘1억 넣었으면 5천만원 됐다’…방시혁도 ‘2조’ 증발, 하이브 반토막 어쩌다 [종목Pick]",
-          "source": "헤럴드경제",
-          "url": "https://biz.heraldcorp.com/article/10979883"
-        },
-        {
-          "title": "주식부호 100인 재산 18조↑… 삼성 이재용 회장 ‘39조’ 1위 [경제 레이더]",
-          "source": "세계일보",
-          "url": "https://www.segye.com/newsView/20261223516050"
-        },
-        {
-          "title": "주식부호 18조 늘었다지만…삼성가 빼면 3조 감소",
-          "source": "일간투데이",
-          "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=812794"
-        }
-      ]
-    },
-    {
-      "keyword": "이투스교육",
-      "traffic": "200+",
-      "started": "2026-12-26T01:10:00+00:00",
-      "news": [
-        {
-          "title": "‘일타강사’ 이지영 인강 중단 예고에 이투스 사과…“수험생에 혼란 끼쳐”",
+          "title": "13㎏ 감량에 안면거상 효과…배윤정 만난 가인 “언니 예뻐졌다”",
           "source": "동아일보",
-          "url": "https://www.donga.com/news/Society/article/all/20261225/135266523/1"
+          "url": "https://www.donga.com/news/Culture/article/all/20261226/135268655/1"
         },
         {
-          "title": "27조 원 사교육 시장의 민낯, 교육은 언제부터 장사가 되었나",
-          "source": "시사매거진",
-          "url": "https://www.sisamagazine.co.kr/article/1000000001953"
+          "title": "'프로포폴 자숙' 가인, \"병원 갔더니 아니었다\"..루머 직접 해명 ('가족같은 브아걸')",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/GY2DSOJUGA2TCY3EGY4DGMJWHE/"
         },
         {
-          "title": "’패스’가 뭐길래…’일타 강사’ 이지영, 이투스 강의 중단 예고",
+          "title": "가인의 무쌍 스모키 메이크업이 다시 주목받는 이유",
+          "source": "하퍼스 바자 코리아",
+          "url": "https://www.harpersbazaar.co.kr/article/1915539"
+        }
+      ]
+    },
+    {
+      "keyword": "김어준",
+      "traffic": "500+",
+      "started": "2026-12-27T01:30:00+00:00",
+      "news": [
+        {
+          "title": "박원석 “김어준, 대학생 시위 ‘배후 조종’ 빌드업…지금 그 방송 나가면 안 돼”",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612261136001"
+        },
+        {
+          "title": "김어준 \"학총, 끼리끼리 모여 투표\"…여론조사에선 학생층 ‘탄핵 찬성’ 12% 불과",
+          "source": "JTBC",
+          "url": "https://news.jtbc.co.kr/article/NB12334826"
+        },
+        {
+          "title": "대학가 때린 범여 운동권에... 野 \"민주화 경력이 평생 벼슬이냐\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/politics/assembly/2026/12/25/OEX3V6CKARFUPNEZHN24HJJ6D4/"
+        }
+      ]
+    },
+    {
+      "keyword": "로버트 다우니 주니어",
+      "traffic": "200+",
+      "started": "2026-12-27T01:30:00+00:00",
+      "news": [
+        {
+          "title": "로버트 다우니 주니어, 닥터 둠의 크리스마스 리스트에 세 명의 피터 파커를 올리다",
+          "source": "Hypebeast.KR",
+          "url": "https://hypebeast.kr/2026/12/robert-downey-jr-doctor-doom-christmas-list-three-spider-men"
+        },
+        {
+          "title": "로버트 다우니 주니어, 닥터 둠 목록 공개…시크릿 워즈 히어로 암시",
+          "source": "필더무비",
+          "url": "https://feeelthemovie.kr/report/article/190547/"
+        },
+        {
+          "title": "“죽은 아이언맨이 돌아온다?”… 로다주, ‘아이언맨 4’ 복귀설 ‘술렁’",
+          "source": "스포츠서울",
+          "url": "https://www.sportsseoul.com/news/read/1658432"
+        }
+      ]
+    },
+    {
+      "keyword": "네이버클라우드",
+      "traffic": "200+",
+      "started": "2026-12-27T01:20:00+00:00",
+      "news": [
+        {
+          "title": "[단독] 네이버 클라우드 사이버 공격‥고객사 정보 유출",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003220_37004.html"
+        },
+        {
+          "title": "성탄절 전후 잇단 해킹 피해…공공·민간 가리지 않았다",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261227000066"
+        },
+        {
+          "title": "NHN이어 네이버클라우드까지...금융권 CSP 안전성평가 실효성 논란",
+          "source": "지디넷코리아",
+          "url": "https://zdnet.co.kr/view/?no=20261225205751"
+        }
+      ]
+    },
+    {
+      "keyword": "보일러",
+      "traffic": "500+",
+      "started": "2026-12-27T01:20:00+00:00",
+      "news": [
+        {
+          "title": "삼성전자, 고효율 가정용 히트펌프 EHS 올인원 국내 출시",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261227015300003"
+        },
+        {
+          "title": "냉방하며 버린 열로 온수까지…삼성전자, 실외기 한 대로 끝낸 'EHS 올인원' 출시",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261227000020"
+        },
+        {
+          "title": "삼성전자, 에어컨+보일러 'EHS 올인원' 국내 출시",
+          "source": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451366"
+        }
+      ]
+    },
+    {
+      "keyword": "기안84",
+      "traffic": "1000+",
+      "started": "2026-12-27T01:10:00+00:00",
+      "news": []
+    },
+    {
+      "keyword": "트와이스",
+      "traffic": "100+",
+      "started": "2026-12-27T01:10:00+00:00",
+      "news": [
+        {
+          "title": "[포토] 나연, 한 컷",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/GY2GENBRGRRTSZBXHE2GKOBSGQ/"
+        },
+        {
+          "title": "[영상] 나연, '신동엽 vs 성시경' 밸런스 게임 그 결과는…?(KBS 연예대상)",
+          "source": "iMBC 연예",
+          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/529493"
+        },
+        {
+          "title": "힐링 미모 나연",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISI20261226_0021580338"
+        }
+      ]
+    },
+    {
+      "keyword": "하계 올림픽 탁구 혼합 복식",
+      "traffic": "500+",
+      "started": "2026-12-27T01:00:00+00:00",
+      "news": [
+        {
+          "title": "세계 1위 임종훈-신유빈, 탁구 종합선수권 4강 진출",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Sports/article/all/20261226/135269279/1"
+        },
+        {
+          "title": "'역시 삐약이다!' 혼합복식 세계 1위 임종훈-신유빈, 4강 안착...종합탁구선수권 2연패 순항!",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/sports_general/2026/12/26/GQ4GCZTCGBTDKMLGMEYGMNDFMU/"
+        },
+        {
+          "title": "‘세계 1위’ 임종훈-신유빈, 종합탁구선수권 혼합복식 4강…대회 2연패 순항",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855391"
+        }
+      ]
+    },
+    {
+      "keyword": "폭음",
+      "traffic": "100+",
+      "started": "2026-12-27T00:50:00+00:00",
+      "news": [
+        {
+          "title": "술, 자주 조금? 가끔 많이?…\"둘 다 나쁘지만 굳이 고르자면\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261225023000530"
+        },
+        {
+          "title": "술 마실 때 물 한 잔, 다음 날 해장국 한 그릇…정말 효과 있을까",
           "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR202612251204143C8"
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261223135505o76"
+        },
+        {
+          "title": "술, '조금씩 자주'vs'가끔 폭음'…어떤 게 더 안 좋을까?",
+          "source": "KBC광주방송",
+          "url": "https://www.ikbc.co.kr/article/view/kbc202612260005"
+        }
+      ]
+    },
+    {
+      "keyword": "박정우",
+      "traffic": "5000+",
+      "started": "2026-12-27T00:40:00+00:00",
+      "news": [
+        {
+          "title": "\"보여드리겠다\" 199일 첫 1군 완주, 백업청산 공언...호령존 없는 KIA 새 희망, 11년차 박정우의 시간이 오나요",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/baseball/2026/12/27/GRRGMMTFMFRWEZBYGI2TSZBTHA/"
+        },
+        {
+          "title": "박정우, KIA 새 중견수 경쟁에 도전장",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1199864"
+        },
+        {
+          "title": "'충격 이적' KIA 구상 뒤엎나, 당돌한 각오 일찍이 외쳤다…\"감독님, 단단히 잘못 보셨어요\"",
+          "source": "스포츠조선",
+          "url": "https://www.sportschosun.com/baseball/2026-12-25/202612250100148410011162"
         }
       ]
     }
