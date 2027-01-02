@@ -1,176 +1,224 @@
 {
-  "updated": "2027-01-01T04:01:50.426221+00:00",
+  "updated": "2027-01-02T03:42:03.060445+00:00",
   "source": "Google Trends (KR)",
   "items": [
     {
-      "keyword": "경북대학교 대구캠퍼스",
+      "keyword": "국채",
       "traffic": "100+",
-      "started": "2027-01-01T02:50:00+00:00",
-      "news": []
-    },
-    {
-      "keyword": "lpga",
-      "traffic": "200+",
-      "started": "2027-01-01T02:40:00+00:00",
+      "started": "2027-01-02T02:30:00+00:00",
       "news": [
         {
-          "title": "Jeeno Thitikul, Nelly Korda and the LPGA’s New Money Era",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/golf/articles/jeeno-thitikul-nelly-korda-lpga-225639203.html"
-        },
-        {
-          "title": "The race for this top LPGA money milestone has only just begun",
-          "source": "Golf Digest",
-          "url": "https://www.golfdigest.com/story/lpga-tour-prize-money-payouts-2026-how-much-every-player-made-earned"
-        },
-        {
-          "title": "2026 LPGA Tour Money List: How Much Every Player Earned and Who Beat Nelly Korda for No. 1",
-          "source": "ziregolf.com",
-          "url": "https://ziregolf.com/2026-lpga-tour-money-list/"
-        }
-      ]
-    },
-    {
-      "keyword": "배현진",
-      "traffic": "200+",
-      "started": "2027-01-01T02:30:00+00:00",
-      "news": [
-        {
-          "title": "장동혁 \"징계소송, 대법 판단 받을 것…비대위 요구 근거 가져와야\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20270101032700001"
-        },
-        {
-          "title": "국힘, 배현진 ‘당원권 정지 무효’ 1심 판결에 항소",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Politics/article/all/20261231/135298628/2"
-        },
-        {
-          "title": "국힘, 배현진 징계 무효 1심 판결에 항소‥\"사법부 과도한 개입\"",
+          "title": "이란 공격설·관세에 미국 국채금리 급등‥27년 만에 연말 최고치 전망",
           "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/politics/article/10004510_36911.html"
+          "url": "https://imnews.imbc.com/news/2027/world/article/10004588_36925.html"
+        },
+        {
+          "title": "주식 포기하고 베팅한 안전자산의 배신…'6년째 하락' 국채, 속타는 서학개미",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20270101000061"
+        },
+        {
+          "title": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2027010152391"
         }
       ]
     },
     {
-      "keyword": "폭설",
-      "traffic": "100+",
-      "started": "2027-01-01T02:20:00+00:00",
+      "keyword": "불",
+      "traffic": "500+",
+      "started": "2027-01-02T02:20:00+00:00",
       "news": [
         {
-          "title": "[2026 EDITION – MOVIES] 11월 , 12월",
-          "source": "씨네21",
-          "url": "https://cine21.com/news/view/?mag_id=111575"
-        },
-        {
-          "title": "2027년 1월 1일 뭐 볼까...김윤석·구교환 '폭설'부터 픽사 '소울'까지",
-          "source": "국제뉴스",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797902"
-        },
-        {
-          "title": "새해 첫날 쿠팡플레이서 ‘폭설’…와우회원 3일 한정 이벤트",
-          "source": "제주교통복지신문",
-          "url": "https://www.jejutwn.com/news/article.html?no=466286"
-        }
-      ]
-    },
-    {
-      "keyword": "발전",
-      "traffic": "200+",
-      "started": "2027-01-01T02:10:00+00:00",
-      "news": [
-        {
-          "title": "신인천-개별요금, 부산-직도입…남부발전 LNG 새판 짰다",
-          "source": "전기신문",
-          "url": "https://www.electimes.com/news/articleView.html?idxno=376894"
-        },
-        {
-          "title": "“전력공급 안정화 역할 기대”…남부발전, 대형 가스복합 2기 연료공급 전환",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/business/12247633"
-        },
-        {
-          "title": "부산복합 직도입·개별요금제…남부발전 3600㎿ 연료 조달 전환",
-          "source": "베타뉴스",
-          "url": "https://www.betanews.net/article/view/beta202701010020"
-        }
-      ]
-    },
-    {
-      "keyword": "장윤기",
-      "traffic": "200+",
-      "started": "2027-01-01T02:10:00+00:00",
-      "news": []
-    },
-    {
-      "keyword": "채널a",
-      "traffic": "100+",
-      "started": "2027-01-01T02:00:00+00:00",
-      "news": []
-    },
-    {
-      "keyword": "해양 오염",
-      "traffic": "100+",
-      "started": "2027-01-01T02:00:00+00:00",
-      "news": [
-        {
-          "title": "“닦아도 닦아도 안떨어져” 바다 덮친 기름에 제주 어민들 한숨",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Society/article/all/20261231/135300723/2"
-        },
-        {
-          "title": "[르포] \"다 굶겠어요\"…새해 밝았지만 기름 덮친 제주 어촌마을 시름",
+          "title": "한밤중 평택 3층짜리 상가주택서 불…1명 부상·6명 대피",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20270101033600056"
+          "url": "https://www.yna.co.kr/view/AKR20270102027100061"
         },
         {
-          "title": "치워도 치워도 밀려든다‥강풍에 방제 '난항'",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004556_37004.html"
+          "title": "평택 노래방서 불…5명 다쳐",
+          "source": "인천일보",
+          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340621"
+        },
+        {
+          "title": "경기 평택시 노래방서 불…대피 중 1명 추락",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8754425"
         }
       ]
     },
     {
-      "keyword": "조세",
-      "traffic": "1000+",
-      "started": "2027-01-01T01:50:00+00:00",
-      "news": [
-        {
-          "title": "월세 공제 늘고 원천징수 줄고…새해 달라지는 세금",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101062710aBd"
-        },
-        {
-          "title": "[포토]수도권 집 팔고 지방 이사하면 양도소득세 최대 5억원 감면",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=02952006645684096&mediaCodeNo=257"
-        },
-        {
-          "title": "[함영진의 부동산화수분] 새해 부동산 절세 키워드 ‘거주’…'양도세·종부세' 기준 바뀐다",
-          "source": "주간한국",
-          "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7201163"
-        }
-      ]
-    },
-    {
-      "keyword": "김상환",
+      "keyword": "자산",
       "traffic": "2000+",
-      "started": "2027-01-01T01:30:00+00:00",
+      "started": "2027-01-02T02:10:00+00:00",
       "news": [
         {
-          "title": "‘조희대 탄핵’ 맡은 김상환 헌재소장 “첨예한 사건일수록 깊이 숙고”",
+          "title": "가상자산 과세 2년 유예했지만…1일부터 거래정보 국세청 제출 시작",
+          "source": "제민일보",
+          "url": "http://www.jemin.com/news/articleView.html?idxno=856748"
+        },
+        {
+          "title": "[2026결산②] 가상자산 과세 네번째 유예",
+          "source": "디지털애셋",
+          "url": "https://www.digitalasset.works/news/articleView.html?idxno=45228"
+        },
+        {
+          "title": "UAE 거래소 새해부터 세무정보 수집…2028년 첫 교환",
+          "source": "코인리더스",
+          "url": "https://www.coinreaders.com/282264"
+        }
+      ]
+    },
+    {
+      "keyword": "이수정",
+      "traffic": "200+",
+      "started": "2027-01-02T02:10:00+00:00",
+      "news": [
+        {
+          "title": "'이재명 아들 군면제' 허위글 올린 이수정 경기대 교수 해임",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261230068800061"
+        },
+        {
+          "title": "\"9분 만에 삭제한 글 하나로 내 인생 박탈\"...해임 통보받은 이수정, 결국 칼 빼들었다",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202701012224110925"
+        },
+        {
+          "title": "'李대통령 아들 병역면제 허위 글' 이수정 \"9분 만에 삭제한 글로 인생 박탈\"",
+          "source": "프레시안",
+          "url": "https://www.pressian.com/pages/articles/2027010111125109975"
+        }
+      ]
+    },
+    {
+      "keyword": "강성연",
+      "traffic": "100+",
+      "started": "2027-01-02T02:10:00+00:00",
+      "news": [
+        {
+          "title": "'재혼' 강성연, 훌쩍 큰 두 아들 사이에서 밝은 미소",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261230_0003929429"
+        },
+        {
+          "title": "“결국 지나가는 거였다” 강성연, ♥의사 남편에 기댄 채 환한 미소",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/ent/article/all/20261230/135288655/1"
+        },
+        {
+          "title": "'의사♥' 강성연, 건강이상 근황..\"지독한 염증수치와 싸워\" 수척해진 얼굴",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261224153146001"
+        }
+      ]
+    },
+    {
+      "keyword": "광명시",
+      "traffic": "200+",
+      "started": "2027-01-02T02:00:00+00:00",
+      "news": [
+        {
+          "title": "롯데 옮기면 프로야구 5개 팀이 돔 안방",
+          "source": "국제신문",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20270101.22002010432"
+        },
+        {
+          "title": "스포츠·공연 복합형 돔구장 건립 후보지, 부산·인천 선정",
+          "source": "대한민국 정책브리핑",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979126&pWise=main&pWiseMain=A5"
+        },
+        {
+          "title": "북항에 대형 돔구장 건립…사업비 등 관건",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8753696"
+        }
+      ]
+    },
+    {
+      "keyword": "신지애",
+      "traffic": "100+",
+      "started": "2027-01-02T02:00:00+00:00",
+      "news": [
+        {
+          "title": "신지애 대기록에 자극받은 일본 골프 스타…\"나도 할 수 있지 않을까\" 영구 시드 획득 의지",
+          "source": "SPOTV NEWS",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028109"
+        },
+        {
+          "title": "[방민준의 골프세상] 신지애를 다시 읽다!",
+          "source": "골프한국",
+          "url": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022931"
+        },
+        {
+          "title": "못하는 게 없는 무결점 선수…女 챔피언들이 인정한 골프 달인은 김민솔",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/sports/12246729"
+        }
+      ]
+    },
+    {
+      "keyword": "부사관",
+      "traffic": "200+",
+      "started": "2027-01-02T01:50:00+00:00",
+      "news": [
+        {
+          "title": "하사 1호봉 월평균 보수 300만 원 넘긴다…동원훈련비도 13만 원",
+          "source": "대한민국 정책브리핑",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979125&pWise=sub&pWiseSub=R6"
+        },
+        {
+          "title": "2박 3일 동원훈련 참가비 약 13만 원…올해부터 바뀌는 병역 제도",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8753591"
+        },
+        {
+          "title": "[새해 달라지는 것 - 국방·병무]초급 장교·부사관 보수, 공무원보다 높은 5.9% ↑",
           "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612311200111"
+          "url": "https://www.khan.co.kr/article/202612312024005"
+        }
+      ]
+    },
+    {
+      "keyword": "추경호",
+      "traffic": "500+",
+      "started": "2027-01-02T01:40:00+00:00",
+      "news": [
+        {
+          "title": "[동정] 추경호 대구광역시장",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798920"
         },
         {
-          "title": "대법원장 권한대행 “사법부 초유 비상상황, 국민 신뢰 회복하겠다”… 헌재소장 ”사회적 갈등, 헌법 중요성 되새겨“",
-          "source": "JTBC",
-          "url": "https://news.jtbc.co.kr/article/NB12335674"
+          "title": "[신년사] 추경호 \"민생경제 살려 살림살이 나아지게 할 것\"",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/local/daegu-gyeongbuk/6402800"
         },
         {
-          "title": "헌법재판소장 \"헌법, 공통 약속·기준‥국민 신뢰, 가장 소중한 가치\"",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/society/article/10004413_36918.html"
+          "title": "[2026 송년사] 추경호 대구시장 “시민이 행복하고 청년이 꿈꾸는 대구 만들겠다”",
+          "source": "천지일보",
+          "url": "https://www.newscj.com/news/articleView.html?idxno=3462172"
+        }
+      ]
+    },
+    {
+      "keyword": "송미령",
+      "traffic": "200+",
+      "started": "2027-01-02T01:40:00+00:00",
+      "news": [
+        {
+          "title": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해로\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261231082300030"
+        },
+        {
+          "title": "[2027 신년사] 농식품부 장관 “농지 조사 후속 조치, 영농 활동 지장 없도록”",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/policy/policy_sub/2027/01/01/EHNYC5HU7VFOTF64BIQDOMC2Z4/"
+        },
+        {
+          "title": "[신년사] 19세기 농정철학 꺼내 든 송미령 장관…“농업환경 변해도 본질 그대로”",
+          "source": "메트로신문",
+          "url": "https://www.metroseoul.co.kr/article/20270101500078"
         }
       ]
     }
